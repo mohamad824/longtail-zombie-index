@@ -1,0 +1,13 @@
+{
+  "name": "longtail-zombie-index",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Long Tail Liquidity Census / Zombie Index — measuring Solana's long-tail pool market from CoinGecko onchain data",
+  "scripts": {
+    "snapshot": "node scripts/snapshot.mjs",
+    "build": "node scripts/build-site.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT"
+}

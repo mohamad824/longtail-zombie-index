@@ -1,0 +1,366 @@
+{
+ "recordedAt": "2026-12-12T12:03:02.164Z",
+ "summary": {
+  "pools": 652,
+  "totalReserveUsd": 170982639.22719496,
+  "totalVolume24hUsd": 966287107.4654609,
+  "medianReserveUsd": 1696.45865,
+  "p25ReserveUsd": 128.6506,
+  "p75ReserveUsd": 21482.2772,
+  "medianVolume24hUsd": 66461.44582148125,
+  "zombie": {
+   "pools": 48,
+   "share": 0.0736196319018405
+  },
+  "thin": {
+   "pools": 461,
+   "share": 0.7070552147239264
+  },
+  "dormant": {
+   "pools": 54,
+   "share": 0.08282208588957055
+  },
+  "concentration": {
+   "top1PctShare": 0.3829473711415592,
+   "top5PctShare": 0.7961311095708546,
+   "top10PctShare": 0.9378288723355699,
+   "giniReserve": 0.9338051063273065
+  },
+  "exitCapacity": [
+   {
+    "sizeUsd": 100,
+    "reserveNeededUsd": 2000,
+    "poolsAble": 297,
+    "shareAble": 0.455521472392638
+   },
+   {
+    "sizeUsd": 1000,
+    "reserveNeededUsd": 20000,
+    "poolsAble": 166,
+    "shareAble": 0.254601226993865
+   },
+   {
+    "sizeUsd": 10000,
+    "reserveNeededUsd": 200000,
+    "poolsAble": 79,
+    "shareAble": 0.12116564417177914
+   }
+  ],
+  "cohorts": [
+   {
+    "id": "<1d",
+    "label": "Under 1 day",
+    "maxDays": 1,
+    "pools": 354,
+    "share": 0.5429447852760736,
+    "zombieShare": 0.014124293785310734,
+    "medianReserveUsd": 1290.18595,
+    "reserveUsd": 3199540.449648416
+   },
+   {
+    "id": "1-7d",
+    "label": "1-7 days",
+    "maxDays": 7,
+    "pools": 63,
+    "share": 0.09662576687116564,
+    "zombieShare": 0,
+    "medianReserveUsd": 2850.4528,
+    "reserveUsd": 24756223.9986
+   },
+   {
+    "id": "7-30d",
+    "label": "7-30 days",
+    "maxDays": 30,
+    "pools": 25,
+    "share": 0.03834355828220859,
+    "zombieShare": 0,
+    "medianReserveUsd": 11143.9412,
+    "reserveUsd": 4315310.0627
+   },
+   {
+    "id": "30-90d",
+    "label": "30-90 days",
+    "maxDays": 90,
+    "pools": 23,
+    "share": 0.0352760736196319,
+    "zombieShare": 0.043478260869565216,
+    "medianReserveUsd": 42125.8163,
+    "reserveUsd": 2478633.829
+   },
+   {
+    "id": "90d+",
+    "label": "90+ days",
+    "maxDays": null,
+    "pools": 187,
+    "share": 0.28680981595092025,
+    "zombieShare": 0.22459893048128343,
+    "medianReserveUsd": 37089.4099,
+    "reserveUsd": 136232930.8872465
+   }
+  ],
+  "dexes": [
+   {
+    "dex": "raydium",
+    "pools": 40,
+    "reserveUsd": 44281577.28640001,
+    "volume24hUsd": 17559774.21426517,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.2589828855522601
+   },
+   {
+    "dex": "orca",
+    "pools": 40,
+    "reserveUsd": 42195894.71980002,
+    "volume24hUsd": 108031492.86220773,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.24678467305520874
+   },
+   {
+    "dex": "raydium-clmm",
+    "pools": 40,
+    "reserveUsd": 35850929.4671,
+    "volume24hUsd": 38793349.17727105,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.20967584562467015
+   },
+   {
+    "dex": "pumpswap",
+    "pools": 153,
+    "reserveUsd": 31506727.275860664,
+    "volume24hUsd": 664288587.2710574,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.18426857497500534
+   },
+   {
+    "dex": "meteora",
+    "pools": 40,
+    "reserveUsd": 13219212.449099997,
+    "volume24hUsd": 70241823.65411235,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.07731318517978208
+   },
+   {
+    "dex": "byreal",
+    "pools": 2,
+    "reserveUsd": 1111326.5141999999,
+    "volume24hUsd": 7147802.389337536,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.006499645339567563
+   },
+   {
+    "dex": "fluxbeam",
+    "pools": 20,
+    "reserveUsd": 709165.9310999998,
+    "volume24hUsd": 411.7968182453,
+    "zombies": 11,
+    "zombieShare": 0.55,
+    "reserveShare": 0.0041475902717684
+   },
+   {
+    "dex": "pancakeswap-v3-solana",
+    "pools": 3,
+    "reserveUsd": 580253.1007000001,
+    "volume24hUsd": 4944798.785926584,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.003393637525555929
+   },
+   {
+    "dex": "zerofi",
+    "pools": 1,
+    "reserveUsd": 422317.008,
+    "volume24hUsd": 4213445.8829758,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.0024699408659778718
+   },
+   {
+    "dex": "meteora-dlmm-pro",
+    "pools": 40,
+    "reserveUsd": 252631.58480000013,
+    "volume24hUsd": 7065162.207082964,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.0014775276948691457
+   },
+   {
+    "dex": "moonshot",
+    "pools": 20,
+    "reserveUsd": 198136.71159999998,
+    "volume24hUsd": 12270.313434307398,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.0011588118682430897
+   },
+   {
+    "dex": "bags-fm",
+    "pools": 21,
+    "reserveUsd": 147508.61599999998,
+    "volume24hUsd": 280476.06450219173,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.000862711072110639
+   },
+   {
+    "dex": "pump-fun",
+    "pools": 75,
+    "reserveUsd": 143039.99977551223,
+    "volume24hUsd": 2088329.0136511484,
+    "zombies": 1,
+    "zombieShare": 0.013333333333333334,
+    "reserveShare": 0.0008365761601413015
+   },
+   {
+    "dex": "meteora-damm-v2",
+    "pools": 42,
+    "reserveUsd": 94263.35217421433,
+    "volume24hUsd": 13401002.441220632,
+    "zombies": 2,
+    "zombieShare": 0.047619047619047616,
+    "reserveShare": 0.0005513036446288615
+   },
+   {
+    "dex": "humidifi",
+    "pools": 1,
+    "reserveUsd": 92849.3577,
+    "volume24hUsd": 15164879.4416879,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.0005430338315027728
+   },
+   {
+    "dex": "meteora-dbc",
+    "pools": 23,
+    "reserveUsd": 51279.25803803491,
+    "volume24hUsd": 375921.60309759167,
+    "zombies": 2,
+    "zombieShare": 0.08695652173913043,
+    "reserveShare": 0.00029990915024944174
+   },
+   {
+    "dex": "letsbonk-fun",
+    "pools": 20,
+    "reserveUsd": 42435.2848,
+    "volume24hUsd": 72812.8769266491,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.00024818475718820594
+   },
+   {
+    "dex": "raydium-launchlab",
+    "pools": 20,
+    "reserveUsd": 41574.9705,
+    "volume24hUsd": 656088.9868672558,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.00024315316857845918
+   },
+   {
+    "dex": "saros-amm",
+    "pools": 20,
+    "reserveUsd": 20449.837800000005,
+    "volume24hUsd": 3701.2111674333,
+    "zombies": 14,
+    "zombieShare": 0.7,
+    "reserveShare": 0.00011960183731184
+   },
+   {
+    "dex": "boop-fun",
+    "pools": 7,
+    "reserveUsd": 12532.575200000001,
+    "volume24hUsd": 4.0912875719,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.00007329735496331421
+   },
+   {
+    "dex": "dexlab",
+    "pools": 20,
+    "reserveUsd": 8533.926546544026,
+    "volume24hUsd": 494.4877300248,
+    "zombies": 18,
+    "zombieShare": 0.9,
+    "reserveShare": 0.000049911070416947315
+   },
+   {
+    "dex": "manifest",
+    "pools": 4,
+    "reserveUsd": 0,
+    "volume24hUsd": 11944478.692833424,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0
+   }
+  ],
+  "reserveBuckets": [
+   {
+    "id": "<$100",
+    "pools": 155,
+    "share": 0.23773006134969324
+   },
+   {
+    "id": "$100-$1k",
+    "pools": 39,
+    "share": 0.0598159509202454
+   },
+   {
+    "id": "$1k-$10k",
+    "pools": 267,
+    "share": 0.40950920245398775
+   },
+   {
+    "id": "$10k-$100k",
+    "pools": 94,
+    "share": 0.1441717791411043
+   },
+   {
+    "id": "$100k-$1M",
+    "pools": 54,
+    "share": 0.08282208588957055
+   },
+   {
+    "id": "$1M+",
+    "pools": 43,
+    "share": 0.06595092024539877
+   }
+  ]
+ },
+ "sensitivity": [
+  {
+   "reserveBelowUsd": 500,
+   "volume24hBelowUsd": 50,
+   "pools": 39,
+   "share": 0.0598159509202454
+  },
+  {
+   "reserveBelowUsd": 1000,
+   "volume24hBelowUsd": 100,
+   "pools": 48,
+   "share": 0.0736196319018405
+  },
+  {
+   "reserveBelowUsd": 5000,
+   "volume24hBelowUsd": 100,
+   "pools": 77,
+   "share": 0.11809815950920245
+  },
+  {
+   "reserveBelowUsd": 10000,
+   "volume24hBelowUsd": 1000,
+   "pools": 115,
+   "share": 0.17638036809815952
+  }
+ ],
+ "insight": [
+  "The median sampled pool holds just $1.7k of reserve, and 70.7% of sampled pools are thin (under $10k reserve).",
+  "Only 25.5% of sampled pools could absorb a $1,000 sell at roughly ≤5% impact under the stated 20× reserve model; for $10,000 it is 12.1%.",
+  "Age is where death shows: 22.5% of sampled pools older than 90 days are zombies, versus 7.4% across the whole sample. The top 1% of pools hold 38.3% of sampled reserve (Gini 0.93)."
+ ],
+ "cardText": "🧟 Solana Long Tail Liquidity Census — Sat, 12 Dec 2026 12:03:02 UTC\n7.4% of 652 sampled pools are zombies (<$1k reserve, <$100/day volume).\nMedian pool reserve: $1.7k; 70.7% of pools are thin (<$10k). Top 1% hold 38.3% of sampled reserve.\nPools able to absorb a $1k sell (~≤5% impact model): 25.5%.\nSample: stratified CoinGecko onchain (GeckoTerminal) snapshot, not a census of all pools. Methodology + data: repo README."
+}

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long Tail Liquidity Census — Solana Zombie Index</title>
+<meta name="description" content="How much of Solana's long-tail pool market is actually alive? A stratified CoinGecko onchain snapshot: zombie share, liquidity concentration, age cohorts, exit capacity.">
+<style>
+:root{--bg:#0b0f0c;--panel:#121a14;--line:#243528;--text:#e8f2e9;--muted:#9db8a4;--accent:#7ee787;--warn:#ffb86b;--bad:#ff7b72}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1020px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:8px 0}
+.kicker{color:var(--accent);text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700}
+.sub{color:var(--muted);max-width:760px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin:28px 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.big{font-size:clamp(52px,9vw,84px);font-weight:800;color:var(--bad);line-height:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:16px 0}
+.stat{font-size:30px;font-weight:750}.label{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+h2{margin:36px 0 12px;font-size:22px}
+.bar-row{display:grid;grid-template-columns:130px 1fr 170px;gap:10px;align-items:center;margin:7px 0;font-size:14px}
+@media(max-width:640px){.bar-row{grid-template-columns:96px 1fr 120px}}
+.bar-track{background:#1b2a1f;border-radius:6px;height:16px;overflow:hidden}
+.bar-fill{display:block;height:100%;background:var(--accent)}
+.bar-value{color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:600}
+.note{color:var(--muted);font-size:14px}.warn{color:var(--warn)}
+button{background:var(--accent);color:#06130a;border:0;border-radius:9px;padding:10px 16px;font-weight:700;cursor:pointer;margin-right:8px}
+button.secondary{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+a{color:var(--accent)}code{background:#1b2a1f;padding:1px 6px;border-radius:5px}
+footer{margin-top:44px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+</style></head><body><div class="wrap">
+<div class="kicker">Long Tail Liquidity Census · Solana</div>
+<h1>How much of Solana's long tail is actually alive?</h1>
+<p class="sub">A stratified snapshot of <strong>652 pools</strong> from CoinGecko onchain data (GeckoTerminal public API), recorded <strong>Sat, 12 Dec 2026 12:03:02 UTC</strong>. Not a per-token score — a measurement of the whole sampled market: zombie share, liquidity concentration, age cohorts, and how much you could actually sell.</p>
+
+<div class="hero">
+  <div class="card"><div class="label">Zombie Index — share of sampled pools</div>
+    <div class="big">7.4%</div>
+    <p class="note">48 of 652 sampled pools hold under <strong>$1,000</strong> reserve <em>and</em> traded under <strong>$100</strong> in 24h. Listed, quotable, and effectively dead.</p></div>
+  <div class="card"><div class="label">What the numbers mean</div>
+    <p>The median sampled pool holds just $1.7k of reserve, and 70.7% of sampled pools are thin (under $10k reserve).</p><p>Only 25.5% of sampled pools could absorb a $1,000 sell at roughly ≤5% impact under the stated 20× reserve model; for $10,000 it is 12.1%.</p><p>Age is where death shows: 22.5% of sampled pools older than 90 days are zombies, versus 7.4% across the whole sample. The top 1% of pools hold 38.3% of sampled reserve (Gini 0.93).</p></div>
+</div>
+
+<div class="grid">
+  <div class="card"><div class="label">Median pool reserve</div><div class="stat">$1.7k</div><div class="note">p25 $129 · p75 $21.5k</div></div>
+  <div class="card"><div class="label">Thin pools (&lt;$10k reserve)</div><div class="stat">70.7%</div><div class="note">461 of 652 sampled pools</div></div>
+  <div class="card"><div class="label">Dormant (&lt;10 tx / 24h)</div><div class="stat">8.3%</div><div class="note">54 of 652 sampled pools</div></div>
+  <div class="card"><div class="label">Sampled reserve / 24h volume</div><div class="stat">$170.98M</div><div class="note">$966.29M traded in 24h across the sample</div></div>
+</div>
+
+<h2>Liquidity concentration</h2>
+<div class="card">
+
+    <div class="bar-row"><span class="bar-label">Top 1% pools</span>
+    <span class="bar-track"><span class="bar-fill" style="width:40.8%"></span></span>
+    <span class="bar-value">38.3% of reserve</span></div>
+    <div class="bar-row"><span class="bar-label">Top 5% pools</span>
+    <span class="bar-track"><span class="bar-fill" style="width:84.9%"></span></span>
+    <span class="bar-value">79.6% of reserve</span></div>
+    <div class="bar-row"><span class="bar-label">Top 10% pools</span>
+    <span class="bar-track"><span class="bar-fill" style="width:100.0%"></span></span>
+    <span class="bar-value">93.8% of reserve</span></div>
+<p class="note">Gini coefficient of pool reserve: <strong>0.934</strong> (0 = perfectly equal, 1 = one pool holds everything).</p>
+</div>
+
+<h2>Exit capacity — could you actually sell?</h2>
+<div class="card"><table><tr><th>Sell size</th><th>Reserve needed (20× model)</th><th>Pools able</th><th>Share</th></tr>
+<tr><td>$100</td><td>$2.0k</td><td>297</td><td>45.6%</td></tr><tr><td>$1.0k</td><td>$20.0k</td><td>166</td><td>25.5%</td></tr><tr><td>$10.0k</td><td>$200.0k</td><td>79</td><td>12.1%</td></tr>
+</table><p class="note">Model, stated plainly: a pool absorbs a sell of size S at roughly ≤5% price impact when its reserve is at least 20×S (constant-product approximation). It is a measuring stick, not a quote.</p></div>
+
+<h2>Zombie share by pool age</h2>
+<div class="card">
+
+    <div class="bar-row"><span class="bar-label">Under 1 day</span>
+    <span class="bar-track"><span class="bar-fill" style="width:6.3%"></span></span>
+    <span class="bar-value">1.4% zombie · 354 pools</span></div>
+    <div class="bar-row"><span class="bar-label">1-7 days</span>
+    <span class="bar-track"><span class="bar-fill" style="width:0.0%"></span></span>
+    <span class="bar-value">0.0% zombie · 63 pools</span></div>
+    <div class="bar-row"><span class="bar-label">7-30 days</span>
+    <span class="bar-track"><span class="bar-fill" style="width:0.0%"></span></span>
+    <span class="bar-value">0.0% zombie · 25 pools</span></div>
+    <div class="bar-row"><span class="bar-label">30-90 days</span>
+    <span class="bar-track"><span class="bar-fill" style="width:19.4%"></span></span>
+    <span class="bar-value">4.3% zombie · 23 pools</span></div>
+    <div class="bar-row"><span class="bar-label">90+ days</span>
+    <span class="bar-track"><span class="bar-fill" style="width:100.0%"></span></span>
+    <span class="bar-value">22.5% zombie · 187 pools</span></div>
+<p class="note">Age = time since pool creation in the snapshot. Older cohorts in a volume-ranked sample are survivors, so read this as "of the pools still visible, how many are dead" — not a launch survival rate.</p></div>
+
+<h2>Reserve distribution</h2>
+<div class="card">
+    <div class="bar-row"><span class="bar-label">&lt;$100</span>
+    <span class="bar-track"><span class="bar-fill" style="width:58.1%"></span></span>
+    <span class="bar-value">23.8% · 155 pools</span></div>
+    <div class="bar-row"><span class="bar-label">$100-$1k</span>
+    <span class="bar-track"><span class="bar-fill" style="width:14.6%"></span></span>
+    <span class="bar-value">6.0% · 39 pools</span></div>
+    <div class="bar-row"><span class="bar-label">$1k-$10k</span>
+    <span class="bar-track"><span class="bar-fill" style="width:100.0%"></span></span>
+    <span class="bar-value">41.0% · 267 pools</span></div>
+    <div class="bar-row"><span class="bar-label">$10k-$100k</span>
+    <span class="bar-track"><span class="bar-fill" style="width:35.2%"></span></span>
+    <span class="bar-value">14.4% · 94 pools</span></div>
+    <div class="bar-row"><span class="bar-label">$100k-$1M</span>
+    <span class="bar-track"><span class="bar-fill" style="width:20.2%"></span></span>
+    <span class="bar-value">8.3% · 54 pools</span></div>
+    <div class="bar-row"><span class="bar-label">$1M+</span>
+    <span class="bar-track"><span class="bar-fill" style="width:16.1%"></span></span>
+    <span class="bar-value">6.6% · 43 pools</span></div></div>
+
+<h2>By venue (top 12 by sampled reserve)</h2>
+<div class="card"><table><tr><th>DEX</th><th>Pools</th><th>Reserve</th><th>Share</th><th>Zombie share</th></tr>
+<tr><td>raydium</td><td>40</td><td>$44.28M</td><td>25.9%</td><td>0.0%</td></tr><tr><td>orca</td><td>40</td><td>$42.20M</td><td>24.7%</td><td>0.0%</td></tr><tr><td>raydium-clmm</td><td>40</td><td>$35.85M</td><td>21.0%</td><td>0.0%</td></tr><tr><td>pumpswap</td><td>153</td><td>$31.51M</td><td>18.4%</td><td>0.0%</td></tr><tr><td>meteora</td><td>40</td><td>$13.22M</td><td>7.7%</td><td>0.0%</td></tr><tr><td>byreal</td><td>2</td><td>$1.11M</td><td>0.6%</td><td>0.0%</td></tr><tr><td>fluxbeam</td><td>20</td><td>$709.2k</td><td>0.4%</td><td>55.0%</td></tr><tr><td>pancakeswap-v3-solana</td><td>3</td><td>$580.3k</td><td>0.3%</td><td>0.0%</td></tr><tr><td>zerofi</td><td>1</td><td>$422.3k</td><td>0.2%</td><td>0.0%</td></tr><tr><td>meteora-dlmm-pro</td><td>40</td><td>$252.6k</td><td>0.1%</td><td>0.0%</td></tr><tr><td>moonshot</td><td>20</td><td>$198.1k</td><td>0.1%</td><td>0.0%</td></tr><tr><td>bags-fm</td><td>21</td><td>$147.5k</td><td>0.1%</td><td>0.0%</td></tr>
+</table></div>
+
+<h2>Is the headline threshold-dependent?</h2>
+<div class="card"><table><tr><th>Zombie definition</th><th>Pools</th><th>Share</th></tr>
+<tr><td>reserve &lt; $500 and 24h volume &lt; $50</td><td>39</td><td>6.0%</td></tr><tr><td>reserve &lt; $1.0k and 24h volume &lt; $100</td><td>48</td><td>7.4%</td></tr><tr><td>reserve &lt; $5.0k and 24h volume &lt; $100</td><td>77</td><td>11.8%</td></tr><tr><td>reserve &lt; $10.0k and 24h volume &lt; $1.0k</td><td>115</td><td>17.6%</td></tr>
+</table><p class="note">The story does not hinge on one cutoff: even the strictest definition leaves a large dead tail, and loosening it only grows.</p></div>
+
+<h2>Share this census</h2>
+<div class="card">
+<p class="note">Generate a report card from this exact snapshot.</p>
+<button id="pngBtn">Download report card (PNG)</button>
+<button class="secondary" id="copyBtn">Copy summary text</button>
+<span class="note" id="copyMsg"></span>
+<canvas id="cardCanvas" width="1200" height="630" style="display:none"></canvas>
+</div>
+
+<h2>Methodology &amp; honest limits</h2>
+<div class="card">
+<p><strong>Sample, not census.</strong> Stratified sample, NOT a census of all Solana pools: global top-200 by 24h volume + 60 newest + per-DEX top pools by 24h volume (major venues 40 each, smaller venues 20 each), deduplicated by pool address. Keyless pagination caps each feed at 10 pages.</p>
+<p><strong>Definitions.</strong> Zombie = reserve &lt; $1,000 and 24h volume &lt; $100. Thin = reserve &lt; $10,000. Dormant = fewer than 10 transactions in 24h. Exit capacity uses the 20× reserve model above.</p>
+<p><strong>Bias, stated:</strong> volume-ranked feeds over-represent active pools, so the true zombie share across <em>all</em> Solana pools is very likely <span class="warn">higher</span> than this sample shows. Per-DEX strata pull in smaller venues to partly offset that. Pools are counted, not tokens — one token can have several pools. Reserve is as reported by the provider at snapshot time.</p>
+<p><strong>Provenance.</strong> Provider: GeckoTerminal public API (CoinGecko onchain data, keyless). Recorded Sat, 12 Dec 2026 12:03:02 UTC from 39 endpoints. Raw snapshot and re-runnable pipeline are in the repository; every number on this page is computed from that file by tested code.</p>
+</div>
+
+<footer>Data: CoinGecko onchain data via the GeckoTerminal public API. Built for the Long Tail hackathon (Analytics, Data &amp; Media track). Read-only measurement — no token is scored, ranked, or recommended here.</footer>
+</div>
+<script>
+const cardLines = ["🧟 Solana Long Tail Liquidity Census — Sat, 12 Dec 2026 12:03:02 UTC","7.4% of 652 sampled pools are zombies (<$1k reserve, <$100/day volume).","Median pool reserve: $1.7k; 70.7% of pools are thin (<$10k). Top 1% hold 38.3% of sampled reserve.","Pools able to absorb a $1k sell (~≤5% impact model): 25.5%.","Sample: stratified CoinGecko onchain (GeckoTerminal) snapshot, not a census of all pools. Methodology + data: repo README."];
+document.getElementById("copyBtn").onclick = async () => {
+  await navigator.clipboard.writeText(cardLines.join("\n"));
+  document.getElementById("copyMsg").textContent = "Copied.";
+};
+document.getElementById("pngBtn").onclick = () => {
+  const c = document.getElementById("cardCanvas"), x = c.getContext("2d");
+  x.fillStyle = "#0b0f0c"; x.fillRect(0, 0, 1200, 630);
+  x.fillStyle = "#7ee787"; x.font = "700 30px sans-serif";
+  x.fillText("SOLANA LONG TAIL LIQUIDITY CENSUS", 60, 90);
+  x.fillStyle = "#ff7b72"; x.font = "800 150px sans-serif";
+  x.fillText("7.4%", 56, 260);
+  x.fillStyle = "#e8f2e9"; x.font = "34px sans-serif";
+  const lines = [
+    "of 652 sampled pools are zombies",
+    "(<$1k reserve, <$100/day volume)",
+    "",
+    "Median pool reserve: $1.7k · Top 1% hold 38.3% of reserve",
+    "Pools able to absorb a $1k sell: 25.5%",
+  ];
+  lines.forEach((l, i) => x.fillText(l, 60, 340 + i * 48));
+  x.fillStyle = "#9db8a4"; x.font = "24px sans-serif";
+  x.fillText("Stratified CoinGecko onchain snapshot · Sat, 12 Dec 2026 12:03:02 UTC · sample, not census", 60, 580);
+  const a = document.createElement("a");
+  a.download = "zombie-index-card.png"; a.href = c.toDataURL("image/png"); a.click();
+};
+</script></body></html>
