@@ -1,6 +1,6 @@
 # Draf submission Superteam — Long Tail, Analytics, Data & Media
 # (BELUM di-submit; menunggu tinjauan Zul + video ≤3 menit)
-# Deadline: 16 Des 2026 06:59 WIB. Listing 459 submission per 12 Des 18:55 WIB.
+# Deadline: 16 Des 2026 06:59 WIB. Listing 494 submission per 13 Des 05:25 WIB.
 
 ## Title
 Long Tail Liquidity Census — Solana Zombie Index
@@ -17,7 +17,9 @@ https://mohamad824.github.io/longtail-zombie-index/
 https://github.com/mohamad824/longtail-zombie-index
 
 ## Video
-(BELUM DIBUAT — ≤3 menit, publik: masalah → census → kartu laporan → metodologi jujur)
+Video 2:46 sudah dibuat memakai snapshot pertama (652 pool, Zombie 7,4%);
+Zul mengupload sendiri ke kanal Allie, link menyusul. Dashboard kini punya
+snapshot kedua (13 Des, 657 pool, Zombie 8,4%) — angka video tidak diubah.
 
 ## Description (draft)
 Everyone quotes Solana's millions of tokens. Almost nobody measures how many
@@ -41,11 +43,24 @@ sensitivity table so the headline never depends on one cutoff. A report-card
 generator exports a shareable PNG and sourced summary text from the exact
 snapshot.
 
+Update 13 Dec: a second snapshot with identical strata (657 pools, Zombie
+Index 8.4%, median reserve $1,626) adds a Liquidity Risk Heatmap (venue x
+pool-age x sell size), an Early Warning system with thresholds defined in
+advance (32 pool warnings among 384 matched pools; pumpswap sampled reserve
+-66.8% with volume -11.0%, flagged with a provider-reporting/migration
+data-quality caveat), a venue Q&A that answers "why is liquidity falling
+here?" deterministically from the two snapshots with sourced figures and
+"consistent with" language, and a transparent Zombie Risk Tier (not a
+probability) temporally validated snapshot-to-snapshot: high-tier precision
+66.7%, recall 100% on 384 matched pools, stated honestly as mostly
+persistence over an 11.9-hour gap (only 1 newly zombie pool), not early
+prediction. Two snapshots show a change, not a trend.
+
 Honest limits, stated on the page: this is a stratified sample, not a census
 of all Solana pools; volume-ranked feeds over-represent active pools, so the
 true zombie share is very likely higher. Definitions are operational and
 published; every number is computed from the recorded snapshot by tested
-code (8 unit tests). Read-only measurement — no token is scored or
+code (13 unit tests). Read-only measurement — no token is scored or
 recommended. This is a separate project from my AI Agents track entry: that
 agent judges one token; this census measures the whole sampled market.
 

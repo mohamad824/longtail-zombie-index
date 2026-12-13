@@ -11,7 +11,15 @@ recommend any individual token.
 ![Dashboard](screenshots/dashboard-hero.png)
 ![Charts](screenshots/dashboard-charts.png)
 
-## Headline findings (snapshot 12 Dec 2026, 12:03 UTC, 652 pools)
+## Headline findings (snapshot 1: 12 Dec 2026, 12:03 UTC, 652 pools)
+
+A second snapshot with identical strata was recorded 13 Dec 2026, 00:00 UTC
+(657 pools, 11.9 hours later): Zombie Index **8.4%** (55/657), median
+reserve **$1,626**, exit capacity at $1,000 **24.8%**, sampled reserve
+$146.01M. The dashboard headline now shows snapshot 2; the findings below
+are snapshot 1 as originally published (and as used in the demo video).
+Two snapshots show a change, not a trend, and sample composition churns
+between feeds (384 pools matched by address).
 
 - **Zombie Index: 7.4%** — 48 of 652 sampled pools hold under $1,000 reserve
   *and* traded under $100 in 24h.
@@ -82,13 +90,52 @@ wallet, no signing, no trading.
 ## Run it
 
 ```bash
-npm test            # 8 unit tests for definitions/aggregation
+npm test            # 13 unit tests for definitions/aggregation
 npm run snapshot    # record a fresh snapshot into data/ (paced, ~4 min keyless)
 npm run build       # regenerate docs/index.html + data/summary.json
 ```
 
 No dependencies, no API key. Node ≥ 20. `.env.example` documents that no key
 is required.
+
+## Liquidity Risk Heatmap, Early Warning, venue Q&A, Zombie Risk Tier
+
+Added 13 Dec 2026 on top of the two snapshots (`src/features.mjs`, tested):
+
+- **Liquidity Risk Heatmap** — venue × pool-age cohort × sell size
+  ($100/$1k/$10k): each cell is the share of that cell's pools able to
+  absorb the sell under the stated 20× reserve model, with zombie share and
+  median reserve on hover. Cells under 5 pools are flagged †; venues under
+  10 sampled pools are grouped as "other venues". Reading it: launchpad
+  venues' young cohorts (pump-fun <1d, meteora-dbc, raydium-launchlab) sit
+  at 0% able to absorb $1k, mature venues' 90d+ cohorts (orca, raydium,
+  meteora) at 83–92%, and the dead tail concentrates in old small venues
+  (dexlab 90d+ 89% zombie, saros-amm 80%, fluxbeam 60%).
+- **Early Warning** — thresholds defined in advance: pool reserve −50%+
+  from ≥$1k, 24h volume −70%+ from ≥$1k, or activity from ≥100 tx/24h to
+  dormant (<10); venue sampled reserve −30%+ or volume −50%+. Between the
+  two snapshots: **32 pool warnings** among 384 matched pools (15
+  reserve-collapse, 18 volume-collapse, 0 went-dormant, 0 newly zombie)
+  and **7 venue warnings**, led by pumpswap sampled reserve −66.8% with
+  volume only −11.0% and meteora reserve −38.8% / volume −50.8%.
+  Reserve collapses with volume intact can be provider reserve-reporting
+  changes or pool migrations, not only withdrawals — the dashboard flags
+  near-zero-reserve/high-volume decliners as a data-quality check.
+- **Venue Q&A** — pick a venue, get a deterministic structured answer to
+  "why is liquidity falling here?" from the two snapshots: sampled
+  reserve/volume/pool counts with both timestamps, largest decliners, and
+  "consistent with" interpretation. No external cause is asserted; this
+  data shows what moved, not why actors moved it.
+- **Zombie Risk Tier** — transparent points from reserve/volume/activity/
+  age (low/moderate/elevated/high), a descriptive tier of the stratified
+  sample, **not a probability**. Snapshot-2 distribution: low 148,
+  moderate 335, elevated 56, high 118. Temporal validation (tier at
+  snapshot 1 vs zombie label at snapshot 2, 384 matched pools): high-tier
+  precision **66.7%** (42/63), recall **100%** (42/42) — with the honest
+  caveat that 41 of those 63 were already zombies at snapshot 1 and only
+  1 matched pool newly became a zombie in 11.9 hours, so this mostly
+  measures persistence over a short gap, not early prediction. Same-
+  snapshot validation would be circular and is not reported.
 
 ## Report card generator
 
@@ -101,6 +148,8 @@ The dashboard generates a shareable report card from the exact snapshot:
 - `scripts/snapshot.mjs` — re-runnable snapshot pipeline with provenance
 - `src/census.mjs` — pure aggregation: definitions, cohorts, concentration,
   exit capacity, sensitivity
+- `src/features.mjs` — heatmap, early warning, venue Q&A, zombie risk tier
+  + temporal validation
 - `scripts/build-site.mjs` — static dashboard generator (GitHub Pages)
 - `data/` — recorded snapshots + computed summary
 - `test/` — unit tests

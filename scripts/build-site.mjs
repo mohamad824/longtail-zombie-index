@@ -4,13 +4,29 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { summarize, zombieSensitivity, DEFINITIONS } from "../src/census.mjs";
+import { summarize, zombieSensitivity, DEFINITIONS, AGE_COHORTS } from "../src/census.mjs";
+import { heatmap, earlyWarnings, venueReport, tierDistribution, tierValidation, EARLY_WARNING } from "../src/features.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const snap = JSON.parse(readFileSync(join(ROOT, "data/latest.json"), "utf8"));
 const nowMs = Date.parse(snap.recordedAt);
 const s = summarize(snap.pools, nowMs);
 const sens = zombieSensitivity(snap.pools);
+// Previous snapshot (first census) for change / early-warning / tier validation.
+let prevSnap = null;
+try { prevSnap = JSON.parse(readFileSync(join(ROOT, "data/snapshot-2026-12-12.json"), "utf8")); } catch {}
+const prevMs = prevSnap ? Date.parse(prevSnap.recordedAt) : null;
+const prevSummary = prevSnap ? summarize(prevSnap.pools, prevMs) : null;
+const hm = heatmap(snap.pools, nowMs);
+const ew = prevSnap ? earlyWarnings(prevSnap.pools, snap.pools) : null;
+const tierDist = tierDistribution(snap.pools, nowMs);
+const tierVal = prevSnap ? tierValidation(prevSnap.pools, snap.pools, prevMs) : null;
+const venueReports = prevSnap
+  ? [...new Set(snap.pools.map((p) => p.dex))].sort()
+      .map((dex) => venueReport(prevSnap.pools, snap.pools, dex, prevSnap.recordedAt, snap.recordedAt))
+      .filter(Boolean)
+  : [];
+const gapHours = prevSnap ? ((nowMs - prevMs) / 3600000).toFixed(1) : null;
 
 const pct = (x, d = 1) => (x == null ? "—" : `${(x * 100).toFixed(d)}%`);
 const usd = (x) => {
@@ -50,6 +66,60 @@ const cardText = [
   `Sample: stratified CoinGecko onchain (GeckoTerminal) snapshot, not a census of all pools. Methodology + data: repo README.`,
 ].join("\n");
 
+const signedPct = (x) => (x == null ? "—" : `${x >= 0 ? "+" : ""}${(x * 100).toFixed(1)}%`);
+const heatColor = (share) => {
+  if (share == null) return "background:#182118;color:var(--muted)";
+  const hue = Math.round(share * 120); // red (0% able) -> green (100% able)
+  return `background:hsl(${hue} 45% 22%);color:#e8f2e9`;
+};
+function heatTable(size) {
+  const head = AGE_COHORTS.map((c) => `<th>${esc(c.label)}</th>`).join("");
+  const rows = hm.map((r) => `<tr><td>${esc(r.dex)}<br><span class="note">${r.pools} pools</span></td>` +
+    r.cells.map((c) => c.pools === 0
+      ? `<td style="${heatColor(null)}">—</td>`
+      : `<td style="${heatColor(c.shareAble[size])}" title="zombie ${pct(c.zombieShare)} · median reserve ${usd(c.medianReserveUsd)}">${pct(c.shareAble[size], 0)}<br><span class="note">n=${c.pools}${c.smallN ? " †" : ""}</span></td>`).join("") +
+    "</tr>").join("");
+  return `<table class="heat"><tr><th>Venue \\ age</th>${head}</tr>${rows}</table>`;
+}
+const featureSections = prevSnap ? `
+<h2>Snapshot change — early warning</h2>
+<div class="card">
+<p>Second snapshot recorded <strong>${dateLabel}</strong> (${s.pools} pools), ${gapHours} hours after the first (${new Date(prevSnap.recordedAt).toUTCString().replace("GMT", "UTC")}, ${prevSummary.pools} pools), same strata. Zombie Index ${pct(prevSummary.zombie.share)} → <strong>${pct(s.zombie.share)}</strong>; median reserve ${usd(prevSummary.medianReserveUsd)} → ${usd(s.medianReserveUsd)}; sampled reserve ${usd(prevSummary.totalReserveUsd)} → ${usd(s.totalReserveUsd)}. <strong>Two snapshots show a change, not a trend</strong>, and sample composition churns between feeds (${ew.matched} pools matched by address).</p>
+<p class="note">Early-warning thresholds, defined in advance: pool reserve fell ≥${EARLY_WARNING.reserveDropPct * 100}% from ≥$${EARLY_WARNING.reserveFloorUsd.toLocaleString("en-US")}, or 24h volume fell ≥${EARLY_WARNING.volumeDropPct * 100}% from ≥$${EARLY_WARNING.volumeFloorUsd.toLocaleString("en-US")}, or activity fell from ≥${EARLY_WARNING.dormantFromTxAtLeast} tx/24h to dormant (&lt;${EARLY_WARNING.dormantTxBelow}). Venue warnings: sampled reserve −${EARLY_WARNING.venueReserveDropPct * 100}%+ or volume −${EARLY_WARNING.venueVolumeDropPct * 100}%+.</p>
+<p><strong>${ew.warnings.length} pool warnings</strong> among ${ew.matched} matched pools; <strong>${ew.venueWarnings.length} venue warnings</strong>. Reserve collapses with volume intact can also be provider reserve-reporting changes or pool migrations — flagged in the venue answers below; verify onchain before treating them as exits.</p>
+<table><tr><th>Pool</th><th>Venue</th><th>Warning</th><th>Reserve</th><th>24h volume</th></tr>
+${ew.warnings.slice(0, 12).map((w) => `<tr><td>${esc(w.name || w.address)}</td><td>${esc(w.dex)}</td><td>${esc(w.kinds.join(", "))}</td><td>${usd(w.prev.reserveUsd)} → ${usd(w.curr.reserveUsd)} (${signedPct(w.reserveChangePct)})</td><td>${usd(w.prev.volume24hUsd)} → ${usd(w.curr.volume24hUsd)} (${signedPct(w.volumeChangePct)})</td></tr>`).join("")}
+</table>
+<table style="margin-top:14px"><tr><th>Venue warning</th><th>Kind</th><th>Sampled reserve</th><th>Sampled volume</th></tr>
+${ew.venueWarnings.map((w) => `<tr><td>${esc(w.dex)}</td><td>${esc(w.kinds.join(", "))}</td><td>${usd(w.prev.reserveUsd)} → ${usd(w.curr.reserveUsd)} (${signedPct(w.reserveChangePct)})</td><td>${usd(w.prev.volume24hUsd)} → ${usd(w.curr.volume24hUsd)} (${signedPct(w.volumeChangePct)})</td></tr>`).join("")}
+</table></div>
+
+<h2>Liquidity Risk Heatmap — venue × pool age × sell size</h2>
+<div class="card">
+<p class="note">Cell = share of that venue-age cell's pools able to absorb the selected sell at roughly ≤5% impact under the stated 20× reserve model. Hover a cell for zombie share and median reserve. † = small cell (under 5 pools) — read with care. Venues with under 10 sampled pools are grouped as "other venues".</p>
+<p><button class="secondary heatBtn" data-size="100">Sell $100</button><button class="secondary heatBtn" data-size="1000">Sell $1,000</button><button class="secondary heatBtn" data-size="10000">Sell $10,000</button></p>
+<div id="heat-100" class="heatWrap" hidden>${heatTable(100)}</div>
+<div id="heat-1000" class="heatWrap">${heatTable(1000)}</div>
+<div id="heat-10000" class="heatWrap" hidden>${heatTable(10000)}</div>
+</div>
+
+<h2>Ask the census — why is liquidity on a venue falling?</h2>
+<div class="card">
+<p class="note">Deterministic answer from the two recorded snapshots: every figure carries its source snapshot, and interpretation says "consistent with" — this data shows what moved, not why actors moved it.</p>
+<p><label>Venue <select id="venueSelect">${venueReports.map((r) => `<option value="${esc(r.dex)}">${esc(r.dex)}</option>`).join("")}</select></label></p>
+<div id="venueAnswer"></div>
+</div>
+
+<h2>Zombie Risk Tier — transparent rules, temporally validated</h2>
+<div class="card">
+<p>Points from reserve, 24h volume, activity, and age (rules in <code>src/features.mjs</code>): low 0–1, moderate 2–3, elevated 4–5, high 6+. This is a <strong>descriptive risk tier of the stratified sample, not a probability</strong> — no calibrated probability is claimed.</p>
+<p>Current snapshot distribution: low ${tierDist.low} · moderate ${tierDist.moderate} · elevated ${tierDist.elevated} · <strong>high ${tierDist.high}</strong> of ${s.pools} pools.</p>
+<p>Temporal validation — tier from snapshot 1 vs the defined zombie label in snapshot 2, ${tierVal.matched} matched pools: high tier precision <strong>${pct(tierVal.highOnly.precision)}</strong> (${tierVal.highOnly.tp}/${tierVal.highOnly.tp + tierVal.highOnly.fp}), recall <strong>${pct(tierVal.highOnly.recall)}</strong> (${tierVal.highOnly.tp}/${tierVal.highOnly.tp + tierVal.highOnly.fn}). Honest reading: ${tierVal.highAlreadyZombieAtT1} of the high-tier pools were already zombies at snapshot 1 and only ${tierVal.becameZombie} matched pool newly became a zombie in ${gapHours} hours, so this mostly measures <em>persistence</em> over a short gap, not early prediction. Validating against the same snapshot's label would be circular (tier and label both use reserve/volume) and is not reported.</p>
+<table><tr><th>Tier at snapshot 1</th><th>Matched pools</th><th>Zombie at snapshot 2</th><th>Share</th></tr>
+${["low", "moderate", "elevated", "high"].map((t) => `<tr><td>${t}</td><td>${tierVal.byTier[t].pools}</td><td>${tierVal.byTier[t].zombieAtT2}</td><td>${pct(tierVal.byTier[t].zombieShareAtT2)}</td></tr>`).join("")}
+</table></div>
+` : "";
+
 const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Long Tail Liquidity Census — Solana Zombie Index</title>
@@ -79,6 +149,8 @@ th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:
 button{background:var(--accent);color:#06130a;border:0;border-radius:9px;padding:10px 16px;font-weight:700;cursor:pointer;margin-right:8px}
 button.secondary{background:transparent;color:var(--accent);border:1px solid var(--accent)}
 a{color:var(--accent)}code{background:#1b2a1f;padding:1px 6px;border-radius:5px}
+table.heat td{text-align:center}table.heat th{text-align:center}table.heat td:first-child,table.heat th:first-child{text-align:left}
+select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
 footer{margin-top:44px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
 </style></head><body><div class="wrap">
 <div class="kicker">Long Tail Liquidity Census · Solana</div>
@@ -133,6 +205,7 @@ ${dexRows.map((d) => `<tr><td>${esc(d.dex)}</td><td>${d.pools}</td><td>${usd(d.r
 ${sens.map((r) => `<tr><td>reserve &lt; ${usd(r.reserveBelowUsd)} and 24h volume &lt; ${usd(r.volume24hBelowUsd)}</td><td>${r.pools}</td><td>${pct(r.share)}</td></tr>`).join("")}
 </table><p class="note">The story does not hinge on one cutoff: even the strictest definition leaves a large dead tail, and loosening it only grows.</p></div>
 
+${featureSections}
 <h2>Share this census</h2>
 <div class="card">
 <p class="note">Generate a report card from this exact snapshot.</p>
@@ -179,9 +252,37 @@ document.getElementById("pngBtn").onclick = () => {
   const a = document.createElement("a");
   a.download = "zombie-index-card.png"; a.href = c.toDataURL("image/png"); a.click();
 };
+document.querySelectorAll(".heatBtn").forEach((b) => {
+  b.onclick = () => {
+    document.querySelectorAll(".heatWrap").forEach((w) => { w.hidden = w.id !== "heat-" + b.dataset.size; });
+  };
+});
+const venueReports = ${JSON.stringify(Object.fromEntries(venueReports.map((r) => [r.dex, r])))};
+const venueSelect = document.getElementById("venueSelect");
+function renderVenue() {
+  const r = venueReports[venueSelect.value];
+  if (!r) return;
+  const escH = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const usdH = (x) => x == null ? "—" : "$" + Math.round(x).toLocaleString("en-US");
+  let h = "<p><strong>Why is liquidity on " + escH(r.dex) + " falling?</strong></p>" +
+    r.lines.map((l) => "<p>" + escH(l) + "</p>").join("");
+  if (r.decliners.length) {
+    h += "<table><tr><th>Largest sampled reserve declines</th><th>Reserve before</th><th>Reserve after</th><th>Change</th></tr>" +
+      r.decliners.map((d) => "<tr><td>" + escH(d.name || d.address) + "</td><td>" + usdH(d.prevReserveUsd) + "</td><td>" + usdH(d.currReserveUsd) + "</td><td>" + (d.reserveChangePct == null ? "—" : (d.reserveChangePct * 100).toFixed(1) + "%") + "</td></tr>").join("") +
+      "</table>";
+  }
+  h += '<p class="note">Source: GeckoTerminal public API (CoinGecko onchain data, keyless), snapshots ' + escH(r.prevAt) + " and " + escH(r.currAt) + "; " + r.matchedPools + " pools matched by address on this venue.</p>";
+  document.getElementById("venueAnswer").innerHTML = h;
+}
+if (venueSelect) { venueSelect.onchange = renderVenue; renderVenue(); }
 </script></body></html>`;
 
 mkdirSync(join(ROOT, "docs"), { recursive: true });
 writeFileSync(join(ROOT, "docs/index.html"), html);
-writeFileSync(join(ROOT, "data/summary.json"), JSON.stringify({ recordedAt: snap.recordedAt, summary: s, sensitivity: sens, insight, cardText }, null, 1));
+writeFileSync(join(ROOT, "data/summary.json"), JSON.stringify({
+  recordedAt: snap.recordedAt, summary: s, sensitivity: sens, insight, cardText,
+  previousSnapshot: prevSnap ? { recordedAt: prevSnap.recordedAt, summary: prevSummary } : null,
+  heatmap: hm, earlyWarning: ew, tierDistribution: tierDist, tierValidation: tierVal,
+  venueReports,
+}, null, 1));
 console.log(`Built docs/index.html — ${s.pools} pools, zombie ${pct(s.zombie.share)}, median reserve ${usd(s.medianReserveUsd)}`);
