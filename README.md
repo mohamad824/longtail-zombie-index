@@ -16,10 +16,22 @@ recommend any individual token.
 A second snapshot with identical strata was recorded 13 Dec 2026, 00:00 UTC
 (657 pools, 11.9 hours later): Zombie Index **8.4%** (55/657), median
 reserve **$1,626**, exit capacity at $1,000 **24.8%**, sampled reserve
-$146.01M. The dashboard headline now shows snapshot 2; the findings below
+$146.01M. The findings below
 are snapshot 1 as originally published (and as used in the demo video).
 Two snapshots show a change, not a trend, and sample composition churns
 between feeds (384 pools matched by address).
+
+A third snapshot with identical strata was recorded 13 Dec 2026, 10:53 UTC
+(661 pools, 10.9 hours after snapshot 2, 0 failed endpoints): Zombie Index
+**7.7%** (51/661), median reserve **$1,680**, exit capacity at $1,000
+**24.4%** ($100: 43.1%, $10,000: 12.3%), sampled reserve $146.99M, sampled
+24h volume $718.58M. Early warnings snapshot 2 → 3: **44 pool warnings**
+among 431 matched pools (29 volume-collapse, 16 reserve-collapse; a pool can
+carry both) and **0 venue warnings**, versus 32 pool + 7 venue warnings
+snapshot 1 → 2. Tier validation snapshot 2 → 3: high-tier precision 57.7%
+(41/71), recall 100% (41/41), with 0 newly zombie matched pools — again
+mostly persistence. The dashboard headline now shows snapshot 3. Three
+snapshots show changes, not a trend.
 
 - **Zombie Index: 7.4%** — 48 of 652 sampled pools hold under $1,000 reserve
   *and* traded under $100 in 24h.

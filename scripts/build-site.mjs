@@ -12,9 +12,9 @@ const snap = JSON.parse(readFileSync(join(ROOT, "data/latest.json"), "utf8"));
 const nowMs = Date.parse(snap.recordedAt);
 const s = summarize(snap.pools, nowMs);
 const sens = zombieSensitivity(snap.pools);
-// Previous snapshot (first census) for change / early-warning / tier validation.
+// Previous snapshot (second census) for change / early-warning / tier validation.
 let prevSnap = null;
-try { prevSnap = JSON.parse(readFileSync(join(ROOT, "data/snapshot-2026-12-12.json"), "utf8")); } catch {}
+try { prevSnap = JSON.parse(readFileSync(join(ROOT, "data/snapshot-2026-12-13.json"), "utf8")); } catch {}
 const prevMs = prevSnap ? Date.parse(prevSnap.recordedAt) : null;
 const prevSummary = prevSnap ? summarize(prevSnap.pools, prevMs) : null;
 const hm = heatmap(snap.pools, nowMs);
@@ -84,7 +84,7 @@ function heatTable(size) {
 const featureSections = prevSnap ? `
 <h2>Snapshot change — early warning</h2>
 <div class="card">
-<p>Second snapshot recorded <strong>${dateLabel}</strong> (${s.pools} pools), ${gapHours} hours after the first (${new Date(prevSnap.recordedAt).toUTCString().replace("GMT", "UTC")}, ${prevSummary.pools} pools), same strata. Zombie Index ${pct(prevSummary.zombie.share)} → <strong>${pct(s.zombie.share)}</strong>; median reserve ${usd(prevSummary.medianReserveUsd)} → ${usd(s.medianReserveUsd)}; sampled reserve ${usd(prevSummary.totalReserveUsd)} → ${usd(s.totalReserveUsd)}. <strong>Two snapshots show a change, not a trend</strong>, and sample composition churns between feeds (${ew.matched} pools matched by address).</p>
+<p>Third snapshot recorded <strong>${dateLabel}</strong> (${s.pools} pools), ${gapHours} hours after the second (${new Date(prevSnap.recordedAt).toUTCString().replace("GMT", "UTC")}, ${prevSummary.pools} pools), same strata. Zombie Index ${pct(prevSummary.zombie.share)} → <strong>${pct(s.zombie.share)}</strong>; median reserve ${usd(prevSummary.medianReserveUsd)} → ${usd(s.medianReserveUsd)}; sampled reserve ${usd(prevSummary.totalReserveUsd)} → ${usd(s.totalReserveUsd)}. <strong>Three snapshots show changes, not a trend</strong>, and sample composition churns between feeds (${ew.matched} pools matched by address).</p>
 <p class="note">Early-warning thresholds, defined in advance: pool reserve fell ≥${EARLY_WARNING.reserveDropPct * 100}% from ≥$${EARLY_WARNING.reserveFloorUsd.toLocaleString("en-US")}, or 24h volume fell ≥${EARLY_WARNING.volumeDropPct * 100}% from ≥$${EARLY_WARNING.volumeFloorUsd.toLocaleString("en-US")}, or activity fell from ≥${EARLY_WARNING.dormantFromTxAtLeast} tx/24h to dormant (&lt;${EARLY_WARNING.dormantTxBelow}). Venue warnings: sampled reserve −${EARLY_WARNING.venueReserveDropPct * 100}%+ or volume −${EARLY_WARNING.venueVolumeDropPct * 100}%+.</p>
 <p><strong>${ew.warnings.length} pool warnings</strong> among ${ew.matched} matched pools; <strong>${ew.venueWarnings.length} venue warnings</strong>. Reserve collapses with volume intact can also be provider reserve-reporting changes or pool migrations — flagged in the venue answers below; verify onchain before treating them as exits.</p>
 <table><tr><th>Pool</th><th>Venue</th><th>Warning</th><th>Reserve</th><th>24h volume</th></tr>
@@ -105,7 +105,7 @@ ${ew.venueWarnings.map((w) => `<tr><td>${esc(w.dex)}</td><td>${esc(w.kinds.join(
 
 <h2>Ask the census — why is liquidity on a venue falling?</h2>
 <div class="card">
-<p class="note">Deterministic answer from the two recorded snapshots: every figure carries its source snapshot, and interpretation says "consistent with" — this data shows what moved, not why actors moved it.</p>
+<p class="note">Deterministic answer from the second and third recorded snapshots: every figure carries its source snapshot, and interpretation says "consistent with" — this data shows what moved, not why actors moved it.</p>
 <p><label>Venue <select id="venueSelect">${venueReports.map((r) => `<option value="${esc(r.dex)}">${esc(r.dex)}</option>`).join("")}</select></label></p>
 <div id="venueAnswer"></div>
 </div>
@@ -114,8 +114,8 @@ ${ew.venueWarnings.map((w) => `<tr><td>${esc(w.dex)}</td><td>${esc(w.kinds.join(
 <div class="card">
 <p>Points from reserve, 24h volume, activity, and age (rules in <code>src/features.mjs</code>): low 0–1, moderate 2–3, elevated 4–5, high 6+. This is a <strong>descriptive risk tier of the stratified sample, not a probability</strong> — no calibrated probability is claimed.</p>
 <p>Current snapshot distribution: low ${tierDist.low} · moderate ${tierDist.moderate} · elevated ${tierDist.elevated} · <strong>high ${tierDist.high}</strong> of ${s.pools} pools.</p>
-<p>Temporal validation — tier from snapshot 1 vs the defined zombie label in snapshot 2, ${tierVal.matched} matched pools: high tier precision <strong>${pct(tierVal.highOnly.precision)}</strong> (${tierVal.highOnly.tp}/${tierVal.highOnly.tp + tierVal.highOnly.fp}), recall <strong>${pct(tierVal.highOnly.recall)}</strong> (${tierVal.highOnly.tp}/${tierVal.highOnly.tp + tierVal.highOnly.fn}). Honest reading: ${tierVal.highAlreadyZombieAtT1} of the high-tier pools were already zombies at snapshot 1 and only ${tierVal.becameZombie} matched pool newly became a zombie in ${gapHours} hours, so this mostly measures <em>persistence</em> over a short gap, not early prediction. Validating against the same snapshot's label would be circular (tier and label both use reserve/volume) and is not reported.</p>
-<table><tr><th>Tier at snapshot 1</th><th>Matched pools</th><th>Zombie at snapshot 2</th><th>Share</th></tr>
+<p>Temporal validation — tier from snapshot 2 vs the defined zombie label in snapshot 3, ${tierVal.matched} matched pools: high tier precision <strong>${pct(tierVal.highOnly.precision)}</strong> (${tierVal.highOnly.tp}/${tierVal.highOnly.tp + tierVal.highOnly.fp}), recall <strong>${pct(tierVal.highOnly.recall)}</strong> (${tierVal.highOnly.tp}/${tierVal.highOnly.tp + tierVal.highOnly.fn}). Honest reading: ${tierVal.highAlreadyZombieAtT1} of the high-tier pools were already zombies at snapshot 2 and only ${tierVal.becameZombie} matched pool newly became a zombie in ${gapHours} hours, so this mostly measures <em>persistence</em> over a short gap, not early prediction. Validating against the same snapshot's label would be circular (tier and label both use reserve/volume) and is not reported.</p>
+<table><tr><th>Tier at snapshot 2</th><th>Matched pools</th><th>Zombie at snapshot 3</th><th>Share</th></tr>
 ${["low", "moderate", "elevated", "high"].map((t) => `<tr><td>${t}</td><td>${tierVal.byTier[t].pools}</td><td>${tierVal.byTier[t].zombieAtT2}</td><td>${pct(tierVal.byTier[t].zombieShareAtT2)}</td></tr>`).join("")}
 </table></div>
 ` : "";

@@ -1,49 +1,49 @@
 {
- "recordedAt": "2026-12-13T00:00:23.818Z",
+ "recordedAt": "2026-12-13T10:53:06.285Z",
  "summary": {
-  "pools": 657,
-  "totalReserveUsd": 146009477.6038601,
-  "totalVolume24hUsd": 788767372.1756285,
-  "medianReserveUsd": 1625.5974,
-  "p25ReserveUsd": 127.4582,
-  "p75ReserveUsd": 19248.4803,
-  "medianVolume24hUsd": 55944.050238993,
+  "pools": 661,
+  "totalReserveUsd": 146992377.58120826,
+  "totalVolume24hUsd": 718582931.6705613,
+  "medianReserveUsd": 1680.3428,
+  "p25ReserveUsd": 128.6577,
+  "p75ReserveUsd": 18187.7555,
+  "medianVolume24hUsd": 53990.6975828818,
   "zombie": {
-   "pools": 55,
-   "share": 0.0837138508371385
+   "pools": 51,
+   "share": 0.07715582450832073
   },
   "thin": {
-   "pools": 466,
-   "share": 0.7092846270928462
+   "pools": 470,
+   "share": 0.7110438729198184
   },
   "dormant": {
-   "pools": 70,
-   "share": 0.106544901065449
+   "pools": 74,
+   "share": 0.11195158850226929
   },
   "concentration": {
-   "top1PctShare": 0.3846955905581225,
-   "top5PctShare": 0.7926092085377087,
-   "top10PctShare": 0.9346286723101875,
-   "giniReserve": 0.9330687668020459
+   "top1PctShare": 0.36381641773196777,
+   "top5PctShare": 0.7652826183749065,
+   "top10PctShare": 0.9318551489203963,
+   "giniReserve": 0.9283352397659359
   },
   "exitCapacity": [
    {
     "sizeUsd": 100,
     "reserveNeededUsd": 2000,
-    "poolsAble": 278,
-    "shareAble": 0.4231354642313546
+    "poolsAble": 285,
+    "shareAble": 0.43116490166414523
    },
    {
     "sizeUsd": 1000,
     "reserveNeededUsd": 20000,
-    "poolsAble": 163,
-    "shareAble": 0.2480974124809741
+    "poolsAble": 161,
+    "shareAble": 0.24357034795763993
    },
    {
     "sizeUsd": 10000,
     "reserveNeededUsd": 200000,
-    "poolsAble": 76,
-    "shareAble": 0.1156773211567732
+    "poolsAble": 81,
+    "shareAble": 0.12254160363086233
    }
   ],
   "cohorts": [
@@ -51,248 +51,239 @@
     "id": "<1d",
     "label": "Under 1 day",
     "maxDays": 1,
-    "pools": 348,
-    "share": 0.5296803652968036,
-    "zombieShare": 0.022988505747126436,
-    "medianReserveUsd": 1218.9406,
-    "reserveUsd": 2428176.8598416527
+    "pools": 319,
+    "share": 0.4826021180030257,
+    "zombieShare": 0.01567398119122257,
+    "medianReserveUsd": 1192.7207,
+    "reserveUsd": 8009654.284021476
    },
    {
     "id": "1-7d",
     "label": "1-7 days",
     "maxDays": 7,
-    "pools": 77,
-    "share": 0.1171993911719939,
+    "pools": 103,
+    "share": 0.15582450832072617,
     "zombieShare": 0,
-    "medianReserveUsd": 3029.482,
-    "reserveUsd": 4544100.610071928
+    "medianReserveUsd": 1855.7601,
+    "reserveUsd": 7935892.900040227
    },
    {
     "id": "7-30d",
     "label": "7-30 days",
     "maxDays": 30,
-    "pools": 22,
-    "share": 0.0334855403348554,
-    "zombieShare": 0.045454545454545456,
-    "medianReserveUsd": 14809.259900000001,
-    "reserveUsd": 4368137.438
+    "pools": 32,
+    "share": 0.048411497730711045,
+    "zombieShare": 0.03125,
+    "medianReserveUsd": 3273.29635,
+    "reserveUsd": 4196851.968399999
    },
    {
     "id": "30-90d",
     "label": "30-90 days",
     "maxDays": 90,
-    "pools": 22,
-    "share": 0.0334855403348554,
-    "zombieShare": 0.045454545454545456,
-    "medianReserveUsd": 25536.305099999998,
-    "reserveUsd": 1369612.1643000003
+    "pools": 17,
+    "share": 0.025718608169440244,
+    "zombieShare": 0.058823529411764705,
+    "medianReserveUsd": 20899.1211,
+    "reserveUsd": 1026930.2823
    },
    {
     "id": "90d+",
     "label": "90+ days",
     "maxDays": null,
-    "pools": 188,
-    "share": 0.2861491628614916,
-    "zombieShare": 0.2393617021276596,
-    "medianReserveUsd": 32275.36415,
-    "reserveUsd": 133299450.5316466
+    "pools": 190,
+    "share": 0.2874432677760968,
+    "zombieShare": 0.23157894736842105,
+    "medianReserveUsd": 27334.0347,
+    "reserveUsd": 125823048.1464466
    }
   ],
   "dexes": [
    {
     "dex": "raydium",
     "pools": 40,
-    "reserveUsd": 48571364.08730002,
-    "volume24hUsd": 13931492.213502357,
+    "reserveUsd": 42979125.26140001,
+    "volume24hUsd": 8600384.789009392,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.3326589813510566
+    "reserveShare": 0.2923901631406398
    },
    {
     "dex": "orca",
     "pools": 40,
-    "reserveUsd": 42610239.157200016,
-    "volume24hUsd": 70426396.97784853,
+    "reserveUsd": 42850455.153400004,
+    "volume24hUsd": 72894702.31483878,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.29183200882894955
+    "reserveShare": 0.29151481089369136
    },
    {
     "dex": "raydium-clmm",
     "pools": 40,
-    "reserveUsd": 32694435.053899996,
-    "volume24hUsd": 23469906.514841095,
+    "reserveUsd": 33636846.6131,
+    "volume24hUsd": 21873692.23932637,
     "zombies": 1,
     "zombieShare": 0.025,
-    "reserveShare": 0.22391995088567895
+    "reserveShare": 0.22883395157355552
    },
    {
     "dex": "pumpswap",
-    "pools": 158,
-    "reserveUsd": 10469244.716565624,
-    "volume24hUsd": 591108207.2902378,
+    "pools": 170,
+    "reserveUsd": 15262716.43817378,
+    "volume24hUsd": 525751159.7907389,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.07170250101825475
+    "reserveShare": 0.1038333870730246
    },
    {
     "dex": "meteora",
     "pools": 40,
-    "reserveUsd": 8088628.185199998,
-    "volume24hUsd": 34572623.98522607,
+    "reserveUsd": 9115196.2105,
+    "volume24hUsd": 31660179.75845674,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.055397966748058254
+    "reserveShare": 0.06201135297280409
    },
    {
     "dex": "byreal",
     "pools": 3,
-    "reserveUsd": 1136728.7825,
-    "volume24hUsd": 9398309.608671635,
+    "reserveUsd": 1133326.2024,
+    "volume24hUsd": 10016906.77531856,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.007785308194746585
+    "reserveShare": 0.0077101018505117795
    },
    {
     "dex": "pancakeswap-v3-solana",
     "pools": 3,
-    "reserveUsd": 578348.6316,
-    "volume24hUsd": 3525331.6121402606,
+    "reserveUsd": 582614.0821,
+    "volume24hUsd": 3410022.17505504,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.003961034866305897
+    "reserveShare": 0.003963566626290711
    },
    {
     "dex": "fluxbeam",
     "pools": 20,
-    "reserveUsd": 441610.83300000004,
-    "volume24hUsd": 879.9727189274997,
+    "reserveUsd": 460829.4553999999,
+    "volume24hUsd": 963.1434876771001,
     "zombies": 12,
     "zombieShare": 0.6,
-    "reserveShare": 0.0030245353948744284
-   },
-   {
-    "dex": "zerofi",
-    "pools": 1,
-    "reserveUsd": 418317.0642,
-    "volume24hUsd": 2171659.471655,
-    "zombies": 0,
-    "zombieShare": 0,
-    "reserveShare": 0.002864999389525525
+    "reserveShare": 0.003135056817115618
    },
    {
     "dex": "meteora-dlmm-pro",
     "pools": 40,
-    "reserveUsd": 247032.14259999996,
-    "volume24hUsd": 6430623.4172922475,
+    "reserveUsd": 248904.72599999994,
+    "volume24hUsd": 6299799.281692495,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.0016918911474378775
+    "reserveShare": 0.001693317232470021
    },
    {
     "dex": "moonshot",
     "pools": 20,
-    "reserveUsd": 142267.8119,
-    "volume24hUsd": 13010.8416635886,
+    "reserveUsd": 143306.91519999996,
+    "volume24hUsd": 13267.630939051398,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.0009743738162394385
+    "reserveShare": 0.0009749275272510495
    },
    {
     "dex": "pump-fun",
-    "pools": 79,
-    "reserveUsd": 125542.89295176177,
-    "volume24hUsd": 1491550.4398595726,
-    "zombies": 6,
-    "zombieShare": 0.0759493670886076,
-    "reserveShare": 0.0008598270126845707
+    "pools": 72,
+    "reserveUsd": 116614.33942054208,
+    "volume24hUsd": 1229576.889243662,
+    "zombies": 3,
+    "zombieShare": 0.041666666666666664,
+    "reserveShare": 0.0007933359629897587
    },
    {
     "dex": "meteora-damm-v2",
-    "pools": 42,
-    "reserveUsd": 106134.24211322641,
-    "volume24hUsd": 12972579.09947672,
+    "pools": 43,
+    "reserveUsd": 105964.8067583495,
+    "volume24hUsd": 16980029.80869498,
     "zombies": 1,
-    "zombieShare": 0.023809523809523808,
-    "reserveShare": 0.0007268996770276816
+    "zombieShare": 0.023255813953488372,
+    "reserveShare": 0.0007208864058260951
    },
    {
     "dex": "bags-fm",
     "pools": 20,
-    "reserveUsd": 96019.13460000002,
-    "volume24hUsd": 177671.17872318605,
+    "reserveUsd": 93146.91120000002,
+    "volume24hUsd": 138297.355121534,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.0006576226158449151
+    "reserveShare": 0.0006336853157473389
    },
    {
     "dex": "humidifi",
     "pools": 1,
-    "reserveUsd": 92035.3797,
-    "volume24hUsd": 10685388.9283932,
+    "reserveUsd": 92263.3062,
+    "volume24hUsd": 14624737.7071277,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.0006303383945369779
-   },
-   {
-    "dex": "raydium-launchlab",
-    "pools": 20,
-    "reserveUsd": 57535.3895,
-    "volume24hUsd": 586533.1465132076,
-    "zombies": 0,
-    "zombieShare": 0,
-    "reserveShare": 0.00039405243032304986
+    "reserveShare": 0.0006276740856785427
    },
    {
     "dex": "letsbonk-fun",
     "pools": 20,
-    "reserveUsd": 56221.459899999994,
-    "volume24hUsd": 10553.111649490802,
+    "reserveUsd": 56305.737700000005,
+    "volume24hUsd": 8271.92659581,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.0003850534966814623
+    "reserveShare": 0.00038305209172423253
+   },
+   {
+    "dex": "raydium-launchlab",
+    "pools": 21,
+    "reserveUsd": 44504.37430901708,
+    "volume24hUsd": 575878.9416837054,
+    "zombies": 0,
+    "zombieShare": 0,
+    "reserveShare": 0.0003027665450504734
    },
    {
     "dex": "meteora-dbc",
-    "pools": 22,
-    "reserveUsd": 38891.317782959915,
-    "volume24hUsd": 255331.47823971213,
+    "pools": 21,
+    "reserveUsd": 31129.843599999997,
+    "volume24hUsd": 459059.87136736454,
     "zombies": 1,
-    "zombieShare": 0.045454545454545456,
-    "reserveShare": 0.00026636159803596017
+    "zombieShare": 0.047619047619047616,
+    "reserveShare": 0.00021177862493449242
    },
    {
     "dex": "saros-amm",
     "pools": 20,
-    "reserveUsd": 19787.377899999996,
-    "volume24hUsd": 1300.9000511275704,
-    "zombies": 16,
-    "zombieShare": 0.8,
-    "reserveShare": 0.00013552118824563804
+    "reserveUsd": 20567.6354,
+    "volume24hUsd": 1474.22818306406,
+    "zombies": 15,
+    "zombieShare": 0.75,
+    "reserveShare": 0.00013992314253599364
    },
    {
     "dex": "boop-fun",
     "pools": 6,
-    "reserveUsd": 10674.9138,
+    "reserveUsd": 10707.3048,
     "volume24hUsd": 0,
     "zombies": 0,
     "zombieShare": 0,
-    "reserveShare": 0.00007311110193108303
+    "reserveShare": 0.00007284258528361159
    },
    {
     "dex": "dexlab",
     "pools": 20,
-    "reserveUsd": 8419.029646544024,
-    "volume24hUsd": 370.73773238369995,
+    "reserveUsd": 7852.264146544021,
+    "volume24hUsd": 345.72383167109996,
     "zombies": 18,
     "zombieShare": 0.9,
-    "reserveShare": 0.00005766084356103091
+    "reserveShare": 0.00005341953287479763
    },
    {
     "dex": "manifest",
-    "pools": 2,
+    "pools": 1,
     "reserveUsd": 0,
-    "volume24hUsd": 7537651.24919232,
+    "volume24hUsd": 4044181.31984894,
     "zombies": 0,
     "zombieShare": 0,
     "reserveShare": 0
@@ -301,33 +292,33 @@
   "reserveBuckets": [
    {
     "id": "<$100",
-    "pools": 157,
-    "share": 0.2389649923896499
+    "pools": 159,
+    "share": 0.2405446293494705
    },
    {
     "id": "$100-$1k",
-    "pools": 51,
-    "share": 0.0776255707762557
+    "pools": 44,
+    "share": 0.06656580937972768
    },
    {
     "id": "$1k-$10k",
-    "pools": 258,
-    "share": 0.3926940639269406
+    "pools": 267,
+    "share": 0.4039334341906203
    },
    {
     "id": "$10k-$100k",
-    "pools": 95,
-    "share": 0.1445966514459665
+    "pools": 94,
+    "share": 0.1422087745839637
    },
    {
     "id": "$100k-$1M",
-    "pools": 60,
-    "share": 0.091324200913242
+    "pools": 56,
+    "share": 0.08472012102874432
    },
    {
     "id": "$1M+",
-    "pools": 36,
-    "share": 0.0547945205479452
+    "pools": 41,
+    "share": 0.06202723146747353
    }
   ]
  },
@@ -335,80 +326,80 @@
   {
    "reserveBelowUsd": 500,
    "volume24hBelowUsd": 50,
-   "pools": 40,
-   "share": 0.060882800608828
+   "pools": 42,
+   "share": 0.06354009077155824
   },
   {
    "reserveBelowUsd": 1000,
    "volume24hBelowUsd": 100,
-   "pools": 55,
-   "share": 0.0837138508371385
+   "pools": 51,
+   "share": 0.07715582450832073
   },
   {
    "reserveBelowUsd": 5000,
    "volume24hBelowUsd": 100,
-   "pools": 101,
-   "share": 0.1537290715372907
+   "pools": 93,
+   "share": 0.14069591527987896
   },
   {
    "reserveBelowUsd": 10000,
    "volume24hBelowUsd": 1000,
-   "pools": 142,
-   "share": 0.2161339421613394
+   "pools": 155,
+   "share": 0.2344931921331316
   }
  ],
  "insight": [
-  "The median sampled pool holds just $1.6k of reserve, and 70.9% of sampled pools are thin (under $10k reserve).",
-  "Only 24.8% of sampled pools could absorb a $1,000 sell at roughly ≤5% impact under the stated 20× reserve model; for $10,000 it is 11.6%.",
-  "Age is where death shows: 23.9% of sampled pools older than 90 days are zombies, versus 8.4% across the whole sample. The top 1% of pools hold 38.5% of sampled reserve (Gini 0.93)."
+  "The median sampled pool holds just $1.7k of reserve, and 71.1% of sampled pools are thin (under $10k reserve).",
+  "Only 24.4% of sampled pools could absorb a $1,000 sell at roughly ≤5% impact under the stated 20× reserve model; for $10,000 it is 12.3%.",
+  "Age is where death shows: 23.2% of sampled pools older than 90 days are zombies, versus 7.7% across the whole sample. The top 1% of pools hold 36.4% of sampled reserve (Gini 0.93)."
  ],
- "cardText": "🧟 Solana Long Tail Liquidity Census — Sun, 13 Dec 2026 00:00:23 UTC\n8.4% of 657 sampled pools are zombies (<$1k reserve, <$100/day volume).\nMedian pool reserve: $1.6k; 70.9% of pools are thin (<$10k). Top 1% hold 38.5% of sampled reserve.\nPools able to absorb a $1k sell (~≤5% impact model): 24.8%.\nSample: stratified CoinGecko onchain (GeckoTerminal) snapshot, not a census of all pools. Methodology + data: repo README.",
+ "cardText": "🧟 Solana Long Tail Liquidity Census — Sun, 13 Dec 2026 10:53:06 UTC\n7.7% of 661 sampled pools are zombies (<$1k reserve, <$100/day volume).\nMedian pool reserve: $1.7k; 71.1% of pools are thin (<$10k). Top 1% hold 36.4% of sampled reserve.\nPools able to absorb a $1k sell (~≤5% impact model): 24.4%.\nSample: stratified CoinGecko onchain (GeckoTerminal) snapshot, not a census of all pools. Methodology + data: repo README.",
  "previousSnapshot": {
-  "recordedAt": "2026-12-12T12:03:02.164Z",
+  "recordedAt": "2026-12-13T00:00:23.818Z",
   "summary": {
-   "pools": 652,
-   "totalReserveUsd": 170982639.22719496,
-   "totalVolume24hUsd": 966287107.4654609,
-   "medianReserveUsd": 1696.45865,
-   "p25ReserveUsd": 128.6506,
-   "p75ReserveUsd": 21482.2772,
-   "medianVolume24hUsd": 66461.44582148125,
+   "pools": 657,
+   "totalReserveUsd": 146009477.6038601,
+   "totalVolume24hUsd": 788767372.1756285,
+   "medianReserveUsd": 1625.5974,
+   "p25ReserveUsd": 127.4582,
+   "p75ReserveUsd": 19248.4803,
+   "medianVolume24hUsd": 55944.050238993,
    "zombie": {
-    "pools": 48,
-    "share": 0.0736196319018405
+    "pools": 55,
+    "share": 0.0837138508371385
    },
    "thin": {
-    "pools": 461,
-    "share": 0.7070552147239264
+    "pools": 466,
+    "share": 0.7092846270928462
    },
    "dormant": {
-    "pools": 54,
-    "share": 0.08282208588957055
+    "pools": 70,
+    "share": 0.106544901065449
    },
    "concentration": {
-    "top1PctShare": 0.3829473711415592,
-    "top5PctShare": 0.7961311095708546,
-    "top10PctShare": 0.9378288723355699,
-    "giniReserve": 0.9338051063273065
+    "top1PctShare": 0.3846955905581225,
+    "top5PctShare": 0.7926092085377087,
+    "top10PctShare": 0.9346286723101875,
+    "giniReserve": 0.9330687668020459
    },
    "exitCapacity": [
     {
      "sizeUsd": 100,
      "reserveNeededUsd": 2000,
-     "poolsAble": 297,
-     "shareAble": 0.455521472392638
+     "poolsAble": 278,
+     "shareAble": 0.4231354642313546
     },
     {
      "sizeUsd": 1000,
      "reserveNeededUsd": 20000,
-     "poolsAble": 166,
-     "shareAble": 0.254601226993865
+     "poolsAble": 163,
+     "shareAble": 0.2480974124809741
     },
     {
      "sizeUsd": 10000,
      "reserveNeededUsd": 200000,
-     "poolsAble": 79,
-     "shareAble": 0.12116564417177914
+     "poolsAble": 76,
+     "shareAble": 0.1156773211567732
     }
    ],
    "cohorts": [
@@ -416,248 +407,248 @@
      "id": "<1d",
      "label": "Under 1 day",
      "maxDays": 1,
-     "pools": 354,
-     "share": 0.5429447852760736,
-     "zombieShare": 0.014124293785310734,
-     "medianReserveUsd": 1290.18595,
-     "reserveUsd": 3199540.449648416
+     "pools": 348,
+     "share": 0.5296803652968036,
+     "zombieShare": 0.022988505747126436,
+     "medianReserveUsd": 1218.9406,
+     "reserveUsd": 2428176.8598416527
     },
     {
      "id": "1-7d",
      "label": "1-7 days",
      "maxDays": 7,
-     "pools": 63,
-     "share": 0.09662576687116564,
+     "pools": 77,
+     "share": 0.1171993911719939,
      "zombieShare": 0,
-     "medianReserveUsd": 2850.4528,
-     "reserveUsd": 24756223.9986
+     "medianReserveUsd": 3029.482,
+     "reserveUsd": 4544100.610071928
     },
     {
      "id": "7-30d",
      "label": "7-30 days",
      "maxDays": 30,
-     "pools": 25,
-     "share": 0.03834355828220859,
-     "zombieShare": 0,
-     "medianReserveUsd": 11143.9412,
-     "reserveUsd": 4315310.0627
+     "pools": 22,
+     "share": 0.0334855403348554,
+     "zombieShare": 0.045454545454545456,
+     "medianReserveUsd": 14809.259900000001,
+     "reserveUsd": 4368137.438
     },
     {
      "id": "30-90d",
      "label": "30-90 days",
      "maxDays": 90,
-     "pools": 23,
-     "share": 0.0352760736196319,
-     "zombieShare": 0.043478260869565216,
-     "medianReserveUsd": 42125.8163,
-     "reserveUsd": 2478633.829
+     "pools": 22,
+     "share": 0.0334855403348554,
+     "zombieShare": 0.045454545454545456,
+     "medianReserveUsd": 25536.305099999998,
+     "reserveUsd": 1369612.1643000003
     },
     {
      "id": "90d+",
      "label": "90+ days",
      "maxDays": null,
-     "pools": 187,
-     "share": 0.28680981595092025,
-     "zombieShare": 0.22459893048128343,
-     "medianReserveUsd": 37089.4099,
-     "reserveUsd": 136232930.8872465
+     "pools": 188,
+     "share": 0.2861491628614916,
+     "zombieShare": 0.2393617021276596,
+     "medianReserveUsd": 32275.36415,
+     "reserveUsd": 133299450.5316466
     }
    ],
    "dexes": [
     {
      "dex": "raydium",
      "pools": 40,
-     "reserveUsd": 44281577.28640001,
-     "volume24hUsd": 17559774.21426517,
+     "reserveUsd": 48571364.08730002,
+     "volume24hUsd": 13931492.213502357,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.2589828855522601
+     "reserveShare": 0.3326589813510566
     },
     {
      "dex": "orca",
      "pools": 40,
-     "reserveUsd": 42195894.71980002,
-     "volume24hUsd": 108031492.86220773,
+     "reserveUsd": 42610239.157200016,
+     "volume24hUsd": 70426396.97784853,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.24678467305520874
+     "reserveShare": 0.29183200882894955
     },
     {
      "dex": "raydium-clmm",
      "pools": 40,
-     "reserveUsd": 35850929.4671,
-     "volume24hUsd": 38793349.17727105,
-     "zombies": 0,
-     "zombieShare": 0,
-     "reserveShare": 0.20967584562467015
+     "reserveUsd": 32694435.053899996,
+     "volume24hUsd": 23469906.514841095,
+     "zombies": 1,
+     "zombieShare": 0.025,
+     "reserveShare": 0.22391995088567895
     },
     {
      "dex": "pumpswap",
-     "pools": 153,
-     "reserveUsd": 31506727.275860664,
-     "volume24hUsd": 664288587.2710574,
+     "pools": 158,
+     "reserveUsd": 10469244.716565624,
+     "volume24hUsd": 591108207.2902378,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.18426857497500534
+     "reserveShare": 0.07170250101825475
     },
     {
      "dex": "meteora",
      "pools": 40,
-     "reserveUsd": 13219212.449099997,
-     "volume24hUsd": 70241823.65411235,
+     "reserveUsd": 8088628.185199998,
+     "volume24hUsd": 34572623.98522607,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.07731318517978208
+     "reserveShare": 0.055397966748058254
     },
     {
      "dex": "byreal",
-     "pools": 2,
-     "reserveUsd": 1111326.5141999999,
-     "volume24hUsd": 7147802.389337536,
+     "pools": 3,
+     "reserveUsd": 1136728.7825,
+     "volume24hUsd": 9398309.608671635,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.006499645339567563
-    },
-    {
-     "dex": "fluxbeam",
-     "pools": 20,
-     "reserveUsd": 709165.9310999998,
-     "volume24hUsd": 411.7968182453,
-     "zombies": 11,
-     "zombieShare": 0.55,
-     "reserveShare": 0.0041475902717684
+     "reserveShare": 0.007785308194746585
     },
     {
      "dex": "pancakeswap-v3-solana",
      "pools": 3,
-     "reserveUsd": 580253.1007000001,
-     "volume24hUsd": 4944798.785926584,
+     "reserveUsd": 578348.6316,
+     "volume24hUsd": 3525331.6121402606,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.003393637525555929
+     "reserveShare": 0.003961034866305897
+    },
+    {
+     "dex": "fluxbeam",
+     "pools": 20,
+     "reserveUsd": 441610.83300000004,
+     "volume24hUsd": 879.9727189274997,
+     "zombies": 12,
+     "zombieShare": 0.6,
+     "reserveShare": 0.0030245353948744284
     },
     {
      "dex": "zerofi",
      "pools": 1,
-     "reserveUsd": 422317.008,
-     "volume24hUsd": 4213445.8829758,
+     "reserveUsd": 418317.0642,
+     "volume24hUsd": 2171659.471655,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.0024699408659778718
+     "reserveShare": 0.002864999389525525
     },
     {
      "dex": "meteora-dlmm-pro",
      "pools": 40,
-     "reserveUsd": 252631.58480000013,
-     "volume24hUsd": 7065162.207082964,
+     "reserveUsd": 247032.14259999996,
+     "volume24hUsd": 6430623.4172922475,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.0014775276948691457
+     "reserveShare": 0.0016918911474378775
     },
     {
      "dex": "moonshot",
      "pools": 20,
-     "reserveUsd": 198136.71159999998,
-     "volume24hUsd": 12270.313434307398,
+     "reserveUsd": 142267.8119,
+     "volume24hUsd": 13010.8416635886,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.0011588118682430897
-    },
-    {
-     "dex": "bags-fm",
-     "pools": 21,
-     "reserveUsd": 147508.61599999998,
-     "volume24hUsd": 280476.06450219173,
-     "zombies": 0,
-     "zombieShare": 0,
-     "reserveShare": 0.000862711072110639
+     "reserveShare": 0.0009743738162394385
     },
     {
      "dex": "pump-fun",
-     "pools": 75,
-     "reserveUsd": 143039.99977551223,
-     "volume24hUsd": 2088329.0136511484,
-     "zombies": 1,
-     "zombieShare": 0.013333333333333334,
-     "reserveShare": 0.0008365761601413015
+     "pools": 79,
+     "reserveUsd": 125542.89295176177,
+     "volume24hUsd": 1491550.4398595726,
+     "zombies": 6,
+     "zombieShare": 0.0759493670886076,
+     "reserveShare": 0.0008598270126845707
     },
     {
      "dex": "meteora-damm-v2",
      "pools": 42,
-     "reserveUsd": 94263.35217421433,
-     "volume24hUsd": 13401002.441220632,
-     "zombies": 2,
-     "zombieShare": 0.047619047619047616,
-     "reserveShare": 0.0005513036446288615
+     "reserveUsd": 106134.24211322641,
+     "volume24hUsd": 12972579.09947672,
+     "zombies": 1,
+     "zombieShare": 0.023809523809523808,
+     "reserveShare": 0.0007268996770276816
+    },
+    {
+     "dex": "bags-fm",
+     "pools": 20,
+     "reserveUsd": 96019.13460000002,
+     "volume24hUsd": 177671.17872318605,
+     "zombies": 0,
+     "zombieShare": 0,
+     "reserveShare": 0.0006576226158449151
     },
     {
      "dex": "humidifi",
      "pools": 1,
-     "reserveUsd": 92849.3577,
-     "volume24hUsd": 15164879.4416879,
+     "reserveUsd": 92035.3797,
+     "volume24hUsd": 10685388.9283932,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.0005430338315027728
-    },
-    {
-     "dex": "meteora-dbc",
-     "pools": 23,
-     "reserveUsd": 51279.25803803491,
-     "volume24hUsd": 375921.60309759167,
-     "zombies": 2,
-     "zombieShare": 0.08695652173913043,
-     "reserveShare": 0.00029990915024944174
-    },
-    {
-     "dex": "letsbonk-fun",
-     "pools": 20,
-     "reserveUsd": 42435.2848,
-     "volume24hUsd": 72812.8769266491,
-     "zombies": 0,
-     "zombieShare": 0,
-     "reserveShare": 0.00024818475718820594
+     "reserveShare": 0.0006303383945369779
     },
     {
      "dex": "raydium-launchlab",
      "pools": 20,
-     "reserveUsd": 41574.9705,
-     "volume24hUsd": 656088.9868672558,
+     "reserveUsd": 57535.3895,
+     "volume24hUsd": 586533.1465132076,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.00024315316857845918
+     "reserveShare": 0.00039405243032304986
+    },
+    {
+     "dex": "letsbonk-fun",
+     "pools": 20,
+     "reserveUsd": 56221.459899999994,
+     "volume24hUsd": 10553.111649490802,
+     "zombies": 0,
+     "zombieShare": 0,
+     "reserveShare": 0.0003850534966814623
+    },
+    {
+     "dex": "meteora-dbc",
+     "pools": 22,
+     "reserveUsd": 38891.317782959915,
+     "volume24hUsd": 255331.47823971213,
+     "zombies": 1,
+     "zombieShare": 0.045454545454545456,
+     "reserveShare": 0.00026636159803596017
     },
     {
      "dex": "saros-amm",
      "pools": 20,
-     "reserveUsd": 20449.837800000005,
-     "volume24hUsd": 3701.2111674333,
-     "zombies": 14,
-     "zombieShare": 0.7,
-     "reserveShare": 0.00011960183731184
+     "reserveUsd": 19787.377899999996,
+     "volume24hUsd": 1300.9000511275704,
+     "zombies": 16,
+     "zombieShare": 0.8,
+     "reserveShare": 0.00013552118824563804
     },
     {
      "dex": "boop-fun",
-     "pools": 7,
-     "reserveUsd": 12532.575200000001,
-     "volume24hUsd": 4.0912875719,
+     "pools": 6,
+     "reserveUsd": 10674.9138,
+     "volume24hUsd": 0,
      "zombies": 0,
      "zombieShare": 0,
-     "reserveShare": 0.00007329735496331421
+     "reserveShare": 0.00007311110193108303
     },
     {
      "dex": "dexlab",
      "pools": 20,
-     "reserveUsd": 8533.926546544026,
-     "volume24hUsd": 494.4877300248,
+     "reserveUsd": 8419.029646544024,
+     "volume24hUsd": 370.73773238369995,
      "zombies": 18,
      "zombieShare": 0.9,
-     "reserveShare": 0.000049911070416947315
+     "reserveShare": 0.00005766084356103091
     },
     {
      "dex": "manifest",
-     "pools": 4,
+     "pools": 2,
      "reserveUsd": 0,
-     "volume24hUsd": 11944478.692833424,
+     "volume24hUsd": 7537651.24919232,
      "zombies": 0,
      "zombieShare": 0,
      "reserveShare": 0
@@ -666,33 +657,33 @@
    "reserveBuckets": [
     {
      "id": "<$100",
-     "pools": 155,
-     "share": 0.23773006134969324
+     "pools": 157,
+     "share": 0.2389649923896499
     },
     {
      "id": "$100-$1k",
-     "pools": 39,
-     "share": 0.0598159509202454
+     "pools": 51,
+     "share": 0.0776255707762557
     },
     {
      "id": "$1k-$10k",
-     "pools": 267,
-     "share": 0.40950920245398775
+     "pools": 258,
+     "share": 0.3926940639269406
     },
     {
      "id": "$10k-$100k",
-     "pools": 94,
-     "share": 0.1441717791411043
+     "pools": 95,
+     "share": 0.1445966514459665
     },
     {
      "id": "$100k-$1M",
-     "pools": 54,
-     "share": 0.08282208588957055
+     "pools": 60,
+     "share": 0.091324200913242
     },
     {
      "id": "$1M+",
-     "pools": 43,
-     "share": 0.06595092024539877
+     "pools": 36,
+     "share": 0.0547945205479452
     }
    ]
   }
@@ -700,33 +691,33 @@
  "heatmap": [
   {
    "dex": "pumpswap",
-   "pools": 158,
+   "pools": 170,
    "cells": [
     {
      "cohort": "<1d",
      "label": "Under 1 day",
-     "pools": 132,
+     "pools": 138,
      "smallN": false,
      "shareAble": {
-      "100": 0.22727272727272727,
-      "1000": 0.12121212121212122,
-      "10000": 0.007575757575757576
+      "100": 0.2246376811594203,
+      "1000": 0.13043478260869565,
+      "10000": 0.043478260869565216
      },
      "zombieShare": 0,
-     "medianReserveUsd": 1109.24465
+     "medianReserveUsd": 1118.89825
     },
     {
      "cohort": "1-7d",
      "label": "1-7 days",
-     "pools": 20,
+     "pools": 28,
      "smallN": false,
      "shareAble": {
-      "100": 0.5,
-      "1000": 0.5,
-      "10000": 0.3
+      "100": 0.6071428571428571,
+      "1000": 0.39285714285714285,
+      "10000": 0.21428571428571427
      },
      "zombieShare": 0,
-     "medianReserveUsd": 12253.65325
+     "medianReserveUsd": 4182.5496
     },
     {
      "cohort": "7-30d",
@@ -739,7 +730,7 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 42041.9098
+     "medianReserveUsd": 42598.94
     },
     {
      "cohort": "30-90d",
@@ -752,43 +743,11 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 165501.3963
+     "medianReserveUsd": 158759.5217
     },
     {
      "cohort": "90d+",
      "label": "90+ days",
-     "pools": 2,
-     "smallN": true,
-     "shareAble": {
-      "100": 1,
-      "1000": 1,
-      "10000": 1
-     },
-     "zombieShare": 0,
-     "medianReserveUsd": 2187928.32705
-    }
-   ]
-  },
-  {
-   "dex": "pump-fun",
-   "pools": 79,
-   "cells": [
-    {
-     "cohort": "<1d",
-     "label": "Under 1 day",
-     "pools": 78,
-     "smallN": false,
-     "shareAble": {
-      "100": 0.10256410256410256,
-      "1000": 0,
-      "10000": 0
-     },
-     "zombieShare": 0.07692307692307693,
-     "medianReserveUsd": 1315.2881
-    },
-    {
-     "cohort": "1-7d",
-     "label": "1-7 days",
      "pools": 0,
      "smallN": false,
      "shareAble": {
@@ -798,6 +757,38 @@
      },
      "zombieShare": null,
      "medianReserveUsd": null
+    }
+   ]
+  },
+  {
+   "dex": "pump-fun",
+   "pools": 72,
+   "cells": [
+    {
+     "cohort": "<1d",
+     "label": "Under 1 day",
+     "pools": 42,
+     "smallN": false,
+     "shareAble": {
+      "100": 0.19047619047619047,
+      "1000": 0,
+      "10000": 0
+     },
+     "zombieShare": 0.07142857142857142,
+     "medianReserveUsd": 1318.13425
+    },
+    {
+     "cohort": "1-7d",
+     "label": "1-7 days",
+     "pools": 29,
+     "smallN": false,
+     "shareAble": {
+      "100": 0.06896551724137931,
+      "1000": 0,
+      "10000": 0
+     },
+     "zombieShare": 0,
+     "medianReserveUsd": 1321.0574
     },
     {
      "cohort": "7-30d",
@@ -810,7 +801,7 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 1974.8428
+     "medianReserveUsd": 1761.3093
     },
     {
      "cohort": "30-90d",
@@ -842,33 +833,33 @@
   },
   {
    "dex": "meteora-damm-v2",
-   "pools": 42,
+   "pools": 43,
    "cells": [
     {
      "cohort": "<1d",
      "label": "Under 1 day",
-     "pools": 38,
+     "pools": 43,
      "smallN": false,
      "shareAble": {
-      "100": 0.05263157894736842,
-      "1000": 0.05263157894736842,
+      "100": 0.13953488372093023,
+      "1000": 0.06976744186046512,
       "10000": 0
      },
-     "zombieShare": 0.02631578947368421,
-     "medianReserveUsd": 0.5811
+     "zombieShare": 0.023255813953488372,
+     "medianReserveUsd": 0.8224
     },
     {
      "cohort": "1-7d",
      "label": "1-7 days",
-     "pools": 3,
-     "smallN": true,
+     "pools": 0,
+     "smallN": false,
      "shareAble": {
-      "100": 0.6666666666666666,
-      "1000": 0,
-      "10000": 0
+      "100": null,
+      "1000": null,
+      "10000": null
      },
-     "zombieShare": 0,
-     "medianReserveUsd": 4189.7702
+     "zombieShare": null,
+     "medianReserveUsd": null
     },
     {
      "cohort": "7-30d",
@@ -899,15 +890,15 @@
     {
      "cohort": "90d+",
      "label": "90+ days",
-     "pools": 1,
-     "smallN": true,
+     "pools": 0,
+     "smallN": false,
      "shareAble": {
-      "100": 1,
-      "1000": 1,
-      "10000": 0
+      "100": null,
+      "1000": null,
+      "10000": null
      },
-     "zombieShare": 0,
-     "medianReserveUsd": 23382.9337
+     "zombieShare": null,
+     "medianReserveUsd": null
     }
    ]
   },
@@ -918,20 +909,20 @@
     {
      "cohort": "<1d",
      "label": "Under 1 day",
-     "pools": 1,
-     "smallN": true,
+     "pools": 0,
+     "smallN": false,
      "shareAble": {
-      "100": 0,
-      "1000": 0,
-      "10000": 0
+      "100": null,
+      "1000": null,
+      "10000": null
      },
-     "zombieShare": 0,
-     "medianReserveUsd": 70.1851
+     "zombieShare": null,
+     "medianReserveUsd": null
     },
     {
      "cohort": "1-7d",
      "label": "1-7 days",
-     "pools": 1,
+     "pools": 2,
      "smallN": true,
      "shareAble": {
       "100": 0,
@@ -939,7 +930,7 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 163.3365
+     "medianReserveUsd": 129.06405
     },
     {
      "cohort": "7-30d",
@@ -952,33 +943,33 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 96233.3071
+     "medianReserveUsd": 95793.0816
     },
     {
      "cohort": "30-90d",
      "label": "30-90 days",
-     "pools": 5,
-     "smallN": false,
+     "pools": 4,
+     "smallN": true,
      "shareAble": {
-      "100": 1,
-      "1000": 1,
+      "100": 0.75,
+      "1000": 0.75,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 97161.3421
+     "medianReserveUsd": 40575.1544
     },
     {
      "cohort": "90d+",
      "label": "90+ days",
-     "pools": 32,
+     "pools": 33,
      "smallN": false,
      "shareAble": {
-      "100": 0.96875,
-      "1000": 0.84375,
-      "10000": 0.53125
+      "100": 1,
+      "1000": 0.8787878787878788,
+      "10000": 0.5454545454545454
      },
      "zombieShare": 0,
-     "medianReserveUsd": 345291.2639
+     "medianReserveUsd": 412245.3874
     }
    ]
   },
@@ -992,25 +983,25 @@
      "pools": 1,
      "smallN": true,
      "shareAble": {
-      "100": 0,
+      "100": 1,
       "1000": 0,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 1829.3484
+     "medianReserveUsd": 16984.0723
     },
     {
      "cohort": "1-7d",
      "label": "1-7 days",
-     "pools": 4,
-     "smallN": true,
+     "pools": 7,
+     "smallN": false,
      "shareAble": {
-      "100": 1,
-      "1000": 1,
+      "100": 0.8571428571428571,
+      "1000": 0.5714285714285714,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 52363.52605
+     "medianReserveUsd": 32020.6136
     },
     {
      "cohort": "7-30d",
@@ -1023,33 +1014,33 @@
       "10000": 0.3333333333333333
      },
      "zombieShare": 0.3333333333333333,
-     "medianReserveUsd": 2746.6755
+     "medianReserveUsd": 2764.0595
     },
     {
      "cohort": "30-90d",
      "label": "30-90 days",
-     "pools": 7,
+     "pools": 5,
      "smallN": false,
      "shareAble": {
-      "100": 0.8571428571428571,
-      "1000": 0.7142857142857143,
-      "10000": 0.14285714285714285
+      "100": 1,
+      "1000": 0.8,
+      "10000": 0.2
      },
      "zombieShare": 0,
-     "medianReserveUsd": 55332.3236
+     "medianReserveUsd": 66753.9058
     },
     {
      "cohort": "90d+",
      "label": "90+ days",
-     "pools": 25,
+     "pools": 24,
      "smallN": false,
      "shareAble": {
-      "100": 0.96,
-      "1000": 0.84,
-      "10000": 0.6
+      "100": 0.9583333333333334,
+      "1000": 0.8333333333333334,
+      "10000": 0.5833333333333334
      },
      "zombieShare": 0,
-     "medianReserveUsd": 297630.3355
+     "medianReserveUsd": 290411.04155
     }
    ]
   },
@@ -1060,28 +1051,28 @@
     {
      "cohort": "<1d",
      "label": "Under 1 day",
-     "pools": 8,
-     "smallN": false,
-     "shareAble": {
-      "100": 0.875,
-      "1000": 0.125,
-      "10000": 0
-     },
-     "zombieShare": 0,
-     "medianReserveUsd": 4697.30325
-    },
-    {
-     "cohort": "1-7d",
-     "label": "1-7 days",
      "pools": 7,
      "smallN": false,
      "shareAble": {
-      "100": 1,
+      "100": 0.8571428571428571,
       "1000": 0.14285714285714285,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 13783.9476
+     "medianReserveUsd": 4263.1356
+    },
+    {
+     "cohort": "1-7d",
+     "label": "1-7 days",
+     "pools": 6,
+     "smallN": false,
+     "shareAble": {
+      "100": 1,
+      "1000": 0.3333333333333333,
+      "10000": 0
+     },
+     "zombieShare": 0,
+     "medianReserveUsd": 16490.37135
     },
     {
      "cohort": "7-30d",
@@ -1094,7 +1085,7 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 18495.8712
+     "medianReserveUsd": 18651.8319
     },
     {
      "cohort": "30-90d",
@@ -1112,15 +1103,15 @@
     {
      "cohort": "90d+",
      "label": "90+ days",
-     "pools": 24,
+     "pools": 26,
      "smallN": false,
      "shareAble": {
       "100": 1,
-      "1000": 0.9166666666666666,
-      "10000": 0.8333333333333334
+      "1000": 0.8846153846153846,
+      "10000": 0.7692307692307693
      },
      "zombieShare": 0,
-     "medianReserveUsd": 1007571.0014
+     "medianReserveUsd": 914975.50995
     }
    ]
   },
@@ -1131,67 +1122,67 @@
     {
      "cohort": "<1d",
      "label": "Under 1 day",
-     "pools": 6,
-     "smallN": false,
+     "pools": 2,
+     "smallN": true,
      "shareAble": {
-      "100": 0.6666666666666666,
-      "1000": 0.5,
+      "100": 1,
+      "1000": 0,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 21240.19125
+     "medianReserveUsd": 5787.5549
     },
     {
      "cohort": "1-7d",
      "label": "1-7 days",
-     "pools": 1,
+     "pools": 2,
      "smallN": true,
      "shareAble": {
       "100": 1,
-      "1000": 1,
+      "1000": 0.5,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 71984.6943
+     "medianReserveUsd": 39028.1653
     },
     {
      "cohort": "7-30d",
      "label": "7-30 days",
-     "pools": 4,
-     "smallN": true,
+     "pools": 6,
+     "smallN": false,
      "shareAble": {
-      "100": 0.5,
-      "1000": 0.5,
-      "10000": 0.25
+      "100": 0.3333333333333333,
+      "1000": 0.3333333333333333,
+      "10000": 0.16666666666666666
      },
      "zombieShare": 0,
-     "medianReserveUsd": 79177.189
+     "medianReserveUsd": 503.68655
     },
     {
      "cohort": "30-90d",
      "label": "30-90 days",
-     "pools": 6,
+     "pools": 5,
      "smallN": false,
      "shareAble": {
-      "100": 0.6666666666666666,
-      "1000": 0.16666666666666666,
+      "100": 1,
+      "1000": 0.2,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 11197.5997
+     "medianReserveUsd": 13804.7219
     },
     {
      "cohort": "90d+",
      "label": "90+ days",
-     "pools": 23,
+     "pools": 25,
      "smallN": false,
      "shareAble": {
-      "100": 0.9565217391304348,
-      "1000": 0.8260869565217391,
-      "10000": 0.30434782608695654
+      "100": 0.92,
+      "1000": 0.8,
+      "10000": 0.4
      },
      "zombieShare": 0,
-     "medianReserveUsd": 89911.4419
+     "medianReserveUsd": 120810.2895
     }
    ]
   },
@@ -1202,7 +1193,78 @@
     {
      "cohort": "<1d",
      "label": "Under 1 day",
-     "pools": 15,
+     "pools": 12,
+     "smallN": false,
+     "shareAble": {
+      "100": 0,
+      "1000": 0,
+      "10000": 0
+     },
+     "zombieShare": 0,
+     "medianReserveUsd": 82.08200000000001
+    },
+    {
+     "cohort": "1-7d",
+     "label": "1-7 days",
+     "pools": 16,
+     "smallN": false,
+     "shareAble": {
+      "100": 0.375,
+      "1000": 0,
+      "10000": 0
+     },
+     "zombieShare": 0,
+     "medianReserveUsd": 1338.23945
+    },
+    {
+     "cohort": "7-30d",
+     "label": "7-30 days",
+     "pools": 12,
+     "smallN": false,
+     "shareAble": {
+      "100": 0.4166666666666667,
+      "1000": 0.16666666666666666,
+      "10000": 0
+     },
+     "zombieShare": 0,
+     "medianReserveUsd": 1707.6189
+    },
+    {
+     "cohort": "30-90d",
+     "label": "30-90 days",
+     "pools": 0,
+     "smallN": false,
+     "shareAble": {
+      "100": null,
+      "1000": null,
+      "10000": null
+     },
+     "zombieShare": null,
+     "medianReserveUsd": null
+    },
+    {
+     "cohort": "90d+",
+     "label": "90+ days",
+     "pools": 0,
+     "smallN": false,
+     "shareAble": {
+      "100": null,
+      "1000": null,
+      "10000": null
+     },
+     "zombieShare": null,
+     "medianReserveUsd": null
+    }
+   ]
+  },
+  {
+   "dex": "raydium-launchlab",
+   "pools": 21,
+   "cells": [
+    {
+     "cohort": "<1d",
+     "label": "Under 1 day",
+     "pools": 20,
      "smallN": false,
      "shareAble": {
       "100": 0.2,
@@ -1210,33 +1272,33 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 466.6653
+     "medianReserveUsd": 1695.14215450854
     },
     {
      "cohort": "1-7d",
      "label": "1-7 days",
-     "pools": 21,
-     "smallN": false,
+     "pools": 1,
+     "smallN": true,
      "shareAble": {
-      "100": 0.09523809523809523,
+      "100": 1,
       "1000": 0,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 1170.8622
+     "medianReserveUsd": 3173.8583
     },
     {
      "cohort": "7-30d",
      "label": "7-30 days",
-     "pools": 4,
-     "smallN": true,
+     "pools": 0,
+     "smallN": false,
      "shareAble": {
-      "100": 1,
-      "1000": 0.5,
-      "10000": 0
+      "100": null,
+      "1000": null,
+      "10000": null
      },
-     "zombieShare": 0,
-     "medianReserveUsd": 45305.95715
+     "zombieShare": null,
+     "medianReserveUsd": null
     },
     {
      "cohort": "30-90d",
@@ -1268,33 +1330,33 @@
   },
   {
    "dex": "meteora-dbc",
-   "pools": 22,
+   "pools": 21,
    "cells": [
     {
      "cohort": "<1d",
      "label": "Under 1 day",
-     "pools": 17,
+     "pools": 19,
      "smallN": false,
      "shareAble": {
-      "100": 0.17647058823529413,
+      "100": 0.21052631578947367,
       "1000": 0,
       "10000": 0
      },
-     "zombieShare": 0.058823529411764705,
+     "zombieShare": 0.05263157894736842,
      "medianReserveUsd": 0
     },
     {
      "cohort": "1-7d",
      "label": "1-7 days",
-     "pools": 5,
-     "smallN": false,
+     "pools": 2,
+     "smallN": true,
      "shareAble": {
-      "100": 0.8,
+      "100": 1,
       "1000": 0,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 4657.6277
+     "medianReserveUsd": 4144.8843
     },
     {
      "cohort": "7-30d",
@@ -1399,12 +1461,12 @@
      "pools": 20,
      "smallN": false,
      "shareAble": {
-      "100": 0.15,
+      "100": 0.2,
       "1000": 0.1,
       "10000": 0.1
      },
      "zombieShare": 0.6,
-     "medianReserveUsd": 666.5588
+     "medianReserveUsd": 424.07415000000003
     }
    ]
   },
@@ -1415,7 +1477,7 @@
     {
      "cohort": "<1d",
      "label": "Under 1 day",
-     "pools": 9,
+     "pools": 12,
      "smallN": false,
      "shareAble": {
       "100": 1,
@@ -1423,20 +1485,20 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 4994.3025
+     "medianReserveUsd": 5070.53795
     },
     {
      "cohort": "1-7d",
      "label": "1-7 days",
-     "pools": 5,
-     "smallN": false,
+     "pools": 2,
+     "smallN": true,
      "shareAble": {
       "100": 1,
       "1000": 0,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 5122.0361
+     "medianReserveUsd": 5002.77965
     },
     {
      "cohort": "7-30d",
@@ -1449,7 +1511,7 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 5131.9515
+     "medianReserveUsd": 5650.7822
     },
     {
      "cohort": "30-90d",
@@ -1462,7 +1524,7 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 5729.0258
+     "medianReserveUsd": 5811.0884
     },
     {
      "cohort": "90d+",
@@ -1475,7 +1537,7 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 21211.712199999998
+     "medianReserveUsd": 21118.4983
     }
    ]
   },
@@ -1486,28 +1548,28 @@
     {
      "cohort": "<1d",
      "label": "Under 1 day",
-     "pools": 16,
+     "pools": 15,
      "smallN": false,
      "shareAble": {
-      "100": 0.0625,
+      "100": 0,
       "1000": 0,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 1662.499
+     "medianReserveUsd": 1682.8307
     },
     {
      "cohort": "1-7d",
      "label": "1-7 days",
-     "pools": 4,
-     "smallN": true,
+     "pools": 5,
+     "smallN": false,
      "shareAble": {
-      "100": 1,
-      "1000": 0.25,
+      "100": 0.8,
+      "1000": 0.2,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 15889.9895
+     "medianReserveUsd": 11923.173
     },
     {
      "cohort": "7-30d",
@@ -1557,15 +1619,15 @@
     {
      "cohort": "<1d",
      "label": "Under 1 day",
-     "pools": 11,
+     "pools": 8,
      "smallN": false,
      "shareAble": {
-      "100": 0.5454545454545454,
+      "100": 0.625,
       "1000": 0,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 2032.4719
+     "medianReserveUsd": 2060.0416
     },
     {
      "cohort": "1-7d",
@@ -1578,7 +1640,7 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 2514.5506
+     "medianReserveUsd": 2547.0728
     },
     {
      "cohort": "7-30d",
@@ -1591,7 +1653,7 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 1890.7525
+     "medianReserveUsd": 1916.9727
     },
     {
      "cohort": "30-90d",
@@ -1609,86 +1671,15 @@
     {
      "cohort": "90d+",
      "label": "90+ days",
-     "pools": 5,
+     "pools": 8,
      "smallN": false,
      "shareAble": {
-      "100": 0.4,
+      "100": 0.25,
       "1000": 0,
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 1629.8414
-    }
-   ]
-  },
-  {
-   "dex": "raydium-launchlab",
-   "pools": 20,
-   "cells": [
-    {
-     "cohort": "<1d",
-     "label": "Under 1 day",
-     "pools": 16,
-     "smallN": false,
-     "shareAble": {
-      "100": 0.375,
-      "1000": 0,
-      "10000": 0
-     },
-     "zombieShare": 0,
-     "medianReserveUsd": 1813.3577500000001
-    },
-    {
-     "cohort": "1-7d",
-     "label": "1-7 days",
-     "pools": 3,
-     "smallN": true,
-     "shareAble": {
-      "100": 0.3333333333333333,
-      "1000": 0,
-      "10000": 0
-     },
-     "zombieShare": 0,
-     "medianReserveUsd": 1716.2259
-    },
-    {
-     "cohort": "7-30d",
-     "label": "7-30 days",
-     "pools": 0,
-     "smallN": false,
-     "shareAble": {
-      "100": null,
-      "1000": null,
-      "10000": null
-     },
-     "zombieShare": null,
-     "medianReserveUsd": null
-    },
-    {
-     "cohort": "30-90d",
-     "label": "30-90 days",
-     "pools": 1,
-     "smallN": true,
-     "shareAble": {
-      "100": 1,
-      "1000": 0,
-      "10000": 0
-     },
-     "zombieShare": 0,
-     "medianReserveUsd": 6731.0253
-    },
-    {
-     "cohort": "90d+",
-     "label": "90+ days",
-     "pools": 0,
-     "smallN": false,
-     "shareAble": {
-      "100": null,
-      "1000": null,
-      "10000": null
-     },
-     "zombieShare": null,
-     "medianReserveUsd": null
+     "medianReserveUsd": 1714.0976
     }
    ]
   },
@@ -1758,8 +1749,8 @@
       "1000": 0,
       "10000": 0
      },
-     "zombieShare": 0.8,
-     "medianReserveUsd": 327.1875
+     "zombieShare": 0.75,
+     "medianReserveUsd": 330.39365
     }
    ]
   },
@@ -1817,7 +1808,7 @@
       "10000": 0
      },
      "zombieShare": 1,
-     "medianReserveUsd": 11.4012
+     "medianReserveUsd": 11.5524
     },
     {
      "cohort": "90d+",
@@ -1830,13 +1821,13 @@
       "10000": 0
      },
      "zombieShare": 0.8947368421052632,
-     "medianReserveUsd": 0.0993
+     "medianReserveUsd": 0.0745
     }
    ]
   },
   {
    "dex": "other venues",
-   "pools": 16,
+   "pools": 14,
    "cells": [
     {
      "cohort": "<1d",
@@ -1875,7 +1866,7 @@
       "10000": 0
      },
      "zombieShare": 0,
-     "medianReserveUsd": 21718.9217
+     "medianReserveUsd": 21910.5944
     },
     {
      "cohort": "30-90d",
@@ -1893,12 +1884,12 @@
     {
      "cohort": "90d+",
      "label": "90+ days",
-     "pools": 15,
+     "pools": 13,
      "smallN": false,
      "shareAble": {
-      "100": 0.4666666666666667,
-      "1000": 0.4666666666666667,
-      "10000": 0.2
+      "100": 0.46153846153846156,
+      "1000": 0.46153846153846156,
+      "10000": 0.15384615384615385
      },
      "zombieShare": 0,
      "medianReserveUsd": 1849.6798
@@ -1907,259 +1898,91 @@
   }
  ],
  "earlyWarning": {
-  "matched": 384,
+  "matched": 431,
   "warnings": [
    {
-    "address": "kdWVEjZ9u84DpmpdFQ3s7S2C2oHUH146NCR4BppbUVd",
-    "name": "TA / SOL",
-    "dex": "meteora-dlmm-pro",
+    "address": "2skYEY7Ag2tEteGSP2wqV9A81j4TpocieNR7YLDKREUK",
+    "name": "AFTERSHOCK / SOL",
+    "dex": "bags-fm",
     "kinds": [
      "reserve-collapse",
      "volume-collapse"
     ],
     "prev": {
-     "reserveUsd": 1097.333,
-     "volume24hUsd": 104214.757726615,
-     "tx24h": 10144
+     "reserveUsd": 4476.6944,
+     "volume24hUsd": 40725.1561505568,
+     "tx24h": 1478
     },
     "curr": {
-     "reserveUsd": 159.6421,
-     "volume24hUsd": 23556.6569453611,
-     "tx24h": 3904
+     "reserveUsd": 1875.0985,
+     "volume24hUsd": 10175.1802541501,
+     "tx24h": 315
     },
-    "reserveChangePct": -0.8545180906798574,
-    "volumeChangePct": -0.7739604499474353,
+    "reserveChangePct": -0.5811421704371869,
+    "volumeChangePct": -0.7501500002471817,
     "becameZombie": false
    },
    {
-    "address": "GeoNJLXuviZPx8d1PHjRVqCP1Egnex8n7DnUPKym3GCh",
-    "name": "EZRA / SOL",
-    "dex": "pump-fun",
-    "kinds": [
-     "reserve-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 4767.8924,
-     "volume24hUsd": 113446.955162983,
-     "tx24h": 5603
-    },
-    "curr": {
-     "reserveUsd": 0,
-     "volume24hUsd": 154605.193981638,
-     "tx24h": 13270
-    },
-    "reserveChangePct": -1,
-    "volumeChangePct": 0.36279721002229837,
-    "becameZombie": false
-   },
-   {
-    "address": "DmwLg4yFus5MUsQ6Dtv7c6MLN8S2wrWr8gNvGyo8jVY",
-    "name": "ai18z / SOL",
-    "dex": "meteora-dbc",
-    "kinds": [
-     "reserve-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 8123.0974,
-     "volume24hUsd": 33159.5164297098,
-     "tx24h": 656
-    },
-    "curr": {
-     "reserveUsd": 0,
-     "volume24hUsd": 23275.4251708464,
-     "tx24h": 499
-    },
-    "reserveChangePct": -1,
-    "volumeChangePct": -0.2980770627284417,
-    "becameZombie": false
-   },
-   {
-    "address": "F11E44wCw9WxSieYu62NRkDVdPusgnDXSiLTgH464Fnf",
-    "name": "SirCat / SOL",
+    "address": "4VNtNxeWzJuQBdBaw1SmmfkEjBPtJyRagMA2abcMmAfW",
+    "name": "NBR / SOL",
     "dex": "pumpswap",
     "kinds": [
      "reserve-collapse"
     ],
     "prev": {
-     "reserveUsd": 187786.3405,
-     "volume24hUsd": 8130830.16979108,
-     "tx24h": 23063
+     "reserveUsd": 139867.7445,
+     "volume24hUsd": 9303474.55024016,
+     "tx24h": 22194
     },
     "curr": {
-     "reserveUsd": 0.001740225429,
-     "volume24hUsd": 18635222.1403514,
-     "tx24h": 49510
+     "reserveUsd": 0.002317477535,
+     "volume24hUsd": 13824443.8097075,
+     "tx24h": 35027
     },
-    "reserveChangePct": -0.99999999073295,
-    "volumeChangePct": 1.291921212373598,
+    "reserveChangePct": -0.9999999834309365,
+    "volumeChangePct": 0.485944174410692,
     "becameZombie": false
    },
    {
-    "address": "4P1nKjnW8enijMRD7r9ueJT4ZuKrfRddC7K5boqTdyUy",
-    "name": "PREDICT / SOL",
+    "address": "4QNPHRToed63LdB5WzM1uBcZvPpsTXKj7wJ3ohgmV9Rb",
+    "name": "TOWN / SOL",
     "dex": "pumpswap",
     "kinds": [
      "reserve-collapse"
     ],
     "prev": {
-     "reserveUsd": 137431.2655,
-     "volume24hUsd": 38187480.521679,
-     "tx24h": 141427
+     "reserveUsd": 47719.1877,
+     "volume24hUsd": 8196192.70086924,
+     "tx24h": 163509
     },
     "curr": {
-     "reserveUsd": 0.0057,
-     "volume24hUsd": 20870237.5891122,
-     "tx24h": 87459
+     "reserveUsd": 0.0174,
+     "volume24hUsd": 6670755.42946735,
+     "tx24h": 133746
     },
-    "reserveChangePct": -0.9999999585247216,
-    "volumeChangePct": -0.45347958796956545,
+    "reserveChangePct": -0.9999996353668024,
+    "volumeChangePct": -0.18611534978187017,
     "becameZombie": false
    },
    {
-    "address": "5tNgffifq3QdEHjMhzXvg6WDkwp5ccTMWyPmJPEWwKpA",
-    "name": "DOOMPAUSE / SOL",
-    "dex": "pumpswap",
+    "address": "A3FS6WZcfjGYqCbQFeksauJbHAjUggwCf2pgwRg5hJmg",
+    "name": "RETURN / SOL",
+    "dex": "meteora-damm-v2",
     "kinds": [
      "reserve-collapse"
     ],
     "prev": {
-     "reserveUsd": 45582.5733,
-     "volume24hUsd": 397637.21022496,
-     "tx24h": 49113
+     "reserveUsd": 1316.5657,
+     "volume24hUsd": 22.1349741471,
+     "tx24h": 24
     },
     "curr": {
-     "reserveUsd": 0.3089,
-     "volume24hUsd": 536896.962920335,
-     "tx24h": 70306
+     "reserveUsd": 0.8224,
+     "volume24hUsd": 21509.2703200469,
+     "tx24h": 9159
     },
-    "reserveChangePct": -0.9999932232873741,
-    "volumeChangePct": 0.35021811116869556,
-    "becameZombie": false
-   },
-   {
-    "address": "31vNW5aHHeN1F7EGEATGPuWcv4xhPMAijhqDE7S2itHj",
-    "name": "QOGE / SOL",
-    "dex": "pumpswap",
-    "kinds": [
-     "reserve-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 53048.1719,
-     "volume24hUsd": 1373426.64936674,
-     "tx24h": 87701
-    },
-    "curr": {
-     "reserveUsd": 0.7151,
-     "volume24hUsd": 1935295.32719234,
-     "tx24h": 120204
-    },
-    "reserveChangePct": -0.999986519799375,
-    "volumeChangePct": 0.40909988027730987,
-    "becameZombie": false
-   },
-   {
-    "address": "A8VhhAW1csun1CSdoeRYH8giZu8ZU8h4Swdj9cbjVGuP",
-    "name": "UOF / SOL",
-    "dex": "pumpswap",
-    "kinds": [
-     "reserve-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 4714290.4302,
-     "volume24hUsd": 3080251.96766173,
-     "tx24h": 175462
-    },
-    "curr": {
-     "reserveUsd": 1832.1331,
-     "volume24hUsd": 4408711.8125506,
-     "tx24h": 111778
-    },
-    "reserveChangePct": -0.9996113660948287,
-    "volumeChangePct": 0.4312828492070814,
-    "becameZombie": false
-   },
-   {
-    "address": "8LRRZjca6D91B2zovK24AHcSzoJSF6Ny5eReBeMeBZJF",
-    "name": "AU79 / SOL",
-    "dex": "pumpswap",
-    "kinds": [
-     "reserve-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 1111294.087,
-     "volume24hUsd": 179949.19705804,
-     "tx24h": 57712
-    },
-    "curr": {
-     "reserveUsd": 1418.0163,
-     "volume24hUsd": 679861.062451314,
-     "tx24h": 43676
-    },
-    "reserveChangePct": -0.9987239954602584,
-    "volumeChangePct": 2.778072220194651,
-    "becameZombie": false
-   },
-   {
-    "address": "x3XWNByWbgyPm5BzbuXizEzXJptKmzzYQnKFooncAtS",
-    "name": "CLAVICULAR / SOL",
-    "dex": "pumpswap",
-    "kinds": [
-     "reserve-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 35293.3692,
-     "volume24hUsd": 420396.484463789,
-     "tx24h": 96030
-    },
-    "curr": {
-     "reserveUsd": 1395.4923,
-     "volume24hUsd": 645094.337995877,
-     "tx24h": 202020
-    },
-    "reserveChangePct": -0.9604602130192773,
-    "volumeChangePct": 0.5344903248148891,
-    "becameZombie": false
-   },
-   {
-    "address": "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
-    "name": "cbLTC / USDC",
-    "dex": "meteora",
-    "kinds": [
-     "reserve-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 2778.9248,
-     "volume24hUsd": 292672.214336477,
-     "tx24h": 10524
-    },
-    "curr": {
-     "reserveUsd": 323.1246,
-     "volume24hUsd": 298588.241587115,
-     "tx24h": 10987
-    },
-    "reserveChangePct": -0.8837231579638283,
-    "volumeChangePct": 0.020213832953190798,
-    "becameZombie": false
-   },
-   {
-    "address": "42LmYa7n7Nn7qF5upEMU2BkuLsehQwH6p9WzHwmL4wen",
-    "name": "TA / SOL",
-    "dex": "meteora-dlmm-pro",
-    "kinds": [
-     "reserve-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 1094.6947,
-     "volume24hUsd": 122224.438884403,
-     "tx24h": 10065
-    },
-    "curr": {
-     "reserveUsd": 237.2945,
-     "volume24hUsd": 38843.6303592878,
-     "tx24h": 4697
-    },
-    "reserveChangePct": -0.7832322564455643,
-    "volumeChangePct": -0.6821942427076699,
+    "reserveChangePct": -0.9993753445042659,
+    "volumeChangePct": 970.7323443481376,
     "becameZombie": false
    },
    {
@@ -2170,248 +1993,773 @@
      "reserve-collapse"
     ],
     "prev": {
-     "reserveUsd": 3433907.4102,
-     "volume24hUsd": 798484.497779914,
-     "tx24h": 66168
-    },
-    "curr": {
      "reserveUsd": 996306.0334,
      "volume24hUsd": 2253210.41775241,
      "tx24h": 66486
     },
-    "reserveChangePct": -0.7098622896934857,
-    "volumeChangePct": 1.8218586885746422,
+    "curr": {
+     "reserveUsd": 1467.902,
+     "volume24hUsd": 1989758.4476861,
+     "tx24h": 44012
+    },
+    "reserveChangePct": -0.9985266555146809,
+    "volumeChangePct": -0.11692293271442653,
     "becameZombie": false
    },
    {
-    "address": "DrrbeDfeLt9e1aFMXxZMQeHyMqPePNUzvNcXsngLX3TK",
-    "name": "UOF / SOL",
+    "address": "BRYMedvYCpZtps3xdzrU3dWsi37eTZeqw6bZkAWvGNWU",
+    "name": "NBR / SOL",
     "dex": "pumpswap",
     "kinds": [
      "reserve-collapse"
     ],
     "prev": {
-     "reserveUsd": 1172110.411,
-     "volume24hUsd": 761966.445407237,
-     "tx24h": 24613
+     "reserveUsd": 762164.2894,
+     "volume24hUsd": 175073.995672879,
+     "tx24h": 124401
     },
     "curr": {
-     "reserveUsd": 356642.0261,
-     "volume24hUsd": 878342.826856762,
-     "tx24h": 43952
+     "reserveUsd": 1442.5119,
+     "volume24hUsd": 485463.732421722,
+     "tx24h": 118852
     },
-    "reserveChangePct": -0.6957265947363043,
-    "volumeChangePct": 0.15273163556083763,
+    "reserveChangePct": -0.9981073478250527,
+    "volumeChangePct": 1.7729059964382017,
     "becameZombie": false
    },
    {
-    "address": "AV3uusRwX13kvqN83FKW89jVTJCpuooWeURPHo29JDXS",
-    "name": "CASH / USDC",
+    "address": "2FDTLpcBne9SdxFQJDJmaoYyiX5n9J5SpZP8dg9eBPH1",
+    "name": "UOX / SOL",
+    "dex": "pumpswap",
+    "kinds": [
+     "reserve-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 558019.7074,
+     "volume24hUsd": 522393.8681453,
+     "tx24h": 24149
+    },
+    "curr": {
+     "reserveUsd": 1162.3681,
+     "volume24hUsd": 275575.423712714,
+     "tx24h": 34960
+    },
+    "reserveChangePct": -0.9979169766146507,
+    "volumeChangePct": -0.4724757687315259,
+    "becameZombie": false
+   },
+   {
+    "address": "26WeTC3TRPT86PQVge6A1yTRQvmxDnhfQ7T2HV7Qf5HP",
+    "name": "briefed / SOL",
+    "dex": "pumpswap",
+    "kinds": [
+     "reserve-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 187920.3808,
+     "volume24hUsd": 2322090.93042943,
+     "tx24h": 36886
+    },
+    "curr": {
+     "reserveUsd": 1807.4302,
+     "volume24hUsd": 2322118.68276236,
+     "tx24h": 36934
+    },
+    "reserveChangePct": -0.9903819362630836,
+    "volumeChangePct": 0.00001195144107679502,
+    "becameZombie": false
+   },
+   {
+    "address": "AoDhuwdX8SuoN4UjzLtiwT6PWhWGkd2AbmF2U2KkqcQQ",
+    "name": "BEATCAT / SOL",
+    "dex": "pumpswap",
+    "kinds": [
+     "reserve-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 71938.9159,
+     "volume24hUsd": 930693.934045526,
+     "tx24h": 22492
+    },
+    "curr": {
+     "reserveUsd": 1295.2407,
+     "volume24hUsd": 1380355.9309824,
+     "tx24h": 108405
+    },
+    "reserveChangePct": -0.9819952707961228,
+    "volumeChangePct": 0.4831470158855449,
+    "becameZombie": false
+   },
+   {
+    "address": "GukiWrNgWFWiHSy3gqtc3TihKAw2FQczwjoHXruqGMpC",
+    "name": "OPENAI / SOL",
+    "dex": "meteora",
+    "kinds": [
+     "reserve-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 39074.7306,
+     "volume24hUsd": 337885.426648665,
+     "tx24h": 9067
+    },
+    "curr": {
+     "reserveUsd": 4771.8924,
+     "volume24hUsd": 211480.29809844,
+     "tx24h": 6284
+    },
+    "reserveChangePct": -0.8778777914338328,
+    "volumeChangePct": -0.37410648279205516,
+    "becameZombie": false
+   },
+   {
+    "address": "DywHTFngVpfgkob3QBpfywZc9BVdn2XGYuSN7P2xFtwg",
+    "name": "CONCENTRIC / SOL",
     "dex": "meteora-dlmm-pro",
     "kinds": [
      "reserve-collapse"
     ],
     "prev": {
-     "reserveUsd": 2558.5697,
-     "volume24hUsd": 843928.803097196,
-     "tx24h": 9009
+     "reserveUsd": 2463.8054,
+     "volume24hUsd": 44571.5495691831,
+     "tx24h": 3086
     },
     "curr": {
-     "reserveUsd": 1062.4245,
-     "volume24hUsd": 353018.994944419,
-     "tx24h": 4211
+     "reserveUsd": 797.0122,
+     "volume24hUsd": 72967.301762731,
+     "tx24h": 6390
     },
-    "reserveChangePct": -0.5847584296804578,
-    "volumeChangePct": -0.5816957619542682,
+    "reserveChangePct": -0.6765117082704665,
+    "volumeChangePct": 0.6370824543461869,
     "becameZombie": false
    },
    {
-    "address": "29qMgxKzUeRRewhYk1UvGrwuU5wF3X5NR1YLLogwKGc3",
+    "address": "BbcZZ8rLrVuGuptoyXa2pot9nZ6WeuUgqz16HMTRX5uk",
+    "name": "GULP / SOL",
+    "dex": "pumpswap",
+    "kinds": [
+     "reserve-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 6744.7523,
+     "volume24hUsd": 302446.515488557,
+     "tx24h": 25232
+    },
+    "curr": {
+     "reserveUsd": 2524.5024,
+     "volume24hUsd": 311021.496131519,
+     "tx24h": 27914
+    },
+    "reserveChangePct": -0.6257086564913585,
+    "volumeChangePct": 0.028352056326753784,
+    "becameZombie": false
+   },
+   {
+    "address": "4g8vMgxki4ZSBZM2moaUf8qLuoyr3VxEtHL3wWSpos7y",
     "name": "CALYPSO / SOL",
+    "dex": "meteora-dlmm-pro",
+    "kinds": [
+     "reserve-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 7842.7469,
+     "volume24hUsd": 94937.9013285486,
+     "tx24h": 7583
+    },
+    "curr": {
+     "reserveUsd": 3140.8105,
+     "volume24hUsd": 63542.9013982011,
+     "tx24h": 4701
+    },
+    "reserveChangePct": -0.5995267295952137,
+    "volumeChangePct": -0.3306898455833757,
+    "becameZombie": false
+   },
+   {
+    "address": "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
+    "name": "ANT / USDC",
+    "dex": "meteora",
+    "kinds": [
+     "reserve-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 158086.0802,
+     "volume24hUsd": 5044923.17631363,
+     "tx24h": 59957
+    },
+    "curr": {
+     "reserveUsd": 64645.4135,
+     "volume24hUsd": 3831062.98966378,
+     "tx24h": 49571
+    },
+    "reserveChangePct": -0.5910746005074267,
+    "volumeChangePct": -0.24061024206454387,
+    "becameZombie": false
+   },
+   {
+    "address": "CsTn58M46DZUBofUBwspqkjCQLGvyZSyXdbhxHZcAm5o",
+    "name": "GAS / SOL",
+    "dex": "pumpswap",
+    "kinds": [
+     "reserve-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 11963.2562,
+     "volume24hUsd": 1111182.43271963,
+     "tx24h": 34614
+    },
+    "curr": {
+     "reserveUsd": 4980.2864,
+     "volume24hUsd": 1151992.8334952,
+     "tx24h": 36673
+    },
+    "reserveChangePct": -0.5837014340627429,
+    "volumeChangePct": 0.036727003211962324,
+    "becameZombie": false
+   },
+   {
+    "address": "2yAWrnLhNdUqm3bz2JRYY3CrY8jMoDdzxWf1EG2ZdcsV",
+    "name": "FRONTIER / SOL",
+    "dex": "meteora",
+    "kinds": [
+     "reserve-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 15045.1715,
+     "volume24hUsd": 1058167.15532361,
+     "tx24h": 22239
+    },
+    "curr": {
+     "reserveUsd": 6875.0435,
+     "volume24hUsd": 494849.615015835,
+     "tx24h": 8686
+    },
+    "reserveChangePct": -0.5430398716292466,
+    "volumeChangePct": -0.5323521312051124,
+    "becameZombie": false
+   },
+   {
+    "address": "CafyeumkoFbtwUVMmxxW3jBUXXUKcbyWaVXB7ABGNr5S",
+    "name": "SINU / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1974.8428,
+     "volume24hUsd": 53228.1778449469,
+     "tx24h": 21094
+    },
+    "curr": {
+     "reserveUsd": 1761.3093,
+     "volume24hUsd": 5515.4188545189,
+     "tx24h": 10718
+    },
+    "reserveChangePct": -0.10812683419662568,
+    "volumeChangePct": -0.8963815956543683,
+    "becameZombie": false
+   },
+   {
+    "address": "3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+    "name": "cbLTC / bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins",
+    "dex": "raydium",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 8471.2921,
+     "volume24hUsd": 820008.919620915,
+     "tx24h": 22509
+    },
+    "curr": {
+     "reserveUsd": 7802.6234,
+     "volume24hUsd": 81574.8013175915,
+     "tx24h": 2624
+    },
+    "reserveChangePct": -0.07893349587130871,
+    "volumeChangePct": -0.9005196170850154,
+    "becameZombie": false
+   },
+   {
+    "address": "GWoATTXFxo2aLHoUSaEpfM4vfhon61CWwAVDCSdninES",
+    "name": "LIQUITITTY / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1535.9099,
+     "volume24hUsd": 10974.9294434326,
+     "tx24h": 14930
+    },
+    "curr": {
+     "reserveUsd": 1421.7534,
+     "volume24hUsd": 823.1634648038,
+     "tx24h": 7624
+    },
+    "reserveChangePct": -0.0743249978400426,
+    "volumeChangePct": -0.9249960130453156,
+    "becameZombie": false
+   },
+   {
+    "address": "Ay5nrB54nHnfdMMNWzGX53aXLT9ENqWsfPf3Ps2MTU3X",
+    "name": "LIQUITTY / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1548.2185,
+     "volume24hUsd": 11134.9482089686,
+     "tx24h": 13310
+    },
+    "curr": {
+     "reserveUsd": 1440.3787,
+     "volume24hUsd": 602.9818318701,
+     "tx24h": 6349
+    },
+    "reserveChangePct": -0.06965412181807669,
+    "volumeChangePct": -0.945847809926549,
+    "becameZombie": false
+   },
+   {
+    "address": "BDkN3Eg292YDq42KBJcUuJnrG6EAseDvwdHtd18mt2CX",
+    "name": "HEART / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1763.5449,
+     "volume24hUsd": 16207.8471833163,
+     "tx24h": 17106
+    },
+    "curr": {
+     "reserveUsd": 1672.5712,
+     "volume24hUsd": 1788.3860764481,
+     "tx24h": 8671
+    },
+    "reserveChangePct": -0.05158570105019725,
+    "volumeChangePct": -0.889659246152753,
+    "becameZombie": false
+   },
+   {
+    "address": "Cc3FnnR8HSRN42VDv6Z8kUNGuWn3W4C1SbCRjZ2MSdT5",
+    "name": "VCAT / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1398.5137,
+     "volume24hUsd": 69597.9477148502,
+     "tx24h": 21364
+    },
+    "curr": {
+     "reserveUsd": 1355.6173,
+     "volume24hUsd": 7550.6918358149,
+     "tx24h": 9767
+    },
+    "reserveChangePct": -0.030672849325680603,
+    "volumeChangePct": -0.8915098493025851,
+    "becameZombie": false
+   },
+   {
+    "address": "CoqYNCGKpiGgLJJ6DntdbcvKmqTZBrxdvQDrxDCfb9GH",
+    "name": "OPENAI / SOL",
+    "dex": "meteora",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 9966.0169,
+     "volume24hUsd": 249405.060579413,
+     "tx24h": 14905
+    },
+    "curr": {
+     "reserveUsd": 9689.3174,
+     "volume24hUsd": 43796.980426006,
+     "tx24h": 4132
+    },
+    "reserveChangePct": -0.027764301704124205,
+    "volumeChangePct": -0.8243941789943728,
+    "becameZombie": false
+   },
+   {
+    "address": "9SvPWcKSMUDsWpzLHjWrY3YBHZnv5BQ3G264Gf9Yt83i",
+    "name": "VI / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1336.9003,
+     "volume24hUsd": 6452.9014098744,
+     "tx24h": 14669
+    },
+    "curr": {
+     "reserveUsd": 1302.9818,
+     "volume24hUsd": 197.5845105073,
+     "tx24h": 6831
+    },
+    "reserveChangePct": -0.025371001861544944,
+    "volumeChangePct": -0.9693805161496887,
+    "becameZombie": false
+   },
+   {
+    "address": "H9q3dxJ2FeP5NH8goSQjPDKtnv2XJhH71UM2mh43GF4Q",
+    "name": "HI / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1344.6981,
+     "volume24hUsd": 47554.9941167233,
+     "tx24h": 9309
+    },
+    "curr": {
+     "reserveUsd": 1321.0574,
+     "volume24hUsd": 1059.9400172573,
+     "tx24h": 6587
+    },
+    "reserveChangePct": -0.01758067479979346,
+    "volumeChangePct": -0.9777112785535061,
+    "becameZombie": false
+   },
+   {
+    "address": "3nVwqtBiJqi482yfSQhRBpZc6KhN1FdJjPzxckqikabB",
+    "name": "HEARING / SOL",
+    "dex": "bags-fm",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 11948.4299,
+     "volume24hUsd": 8390.0747851486,
+     "tx24h": 2914
+    },
+    "curr": {
+     "reserveUsd": 11923.173,
+     "volume24hUsd": 2468.8851549367,
+     "tx24h": 1399
+    },
+    "reserveChangePct": -0.002113825850875896,
+    "volumeChangePct": -0.7057374078110827,
+    "becameZombie": false
+   },
+   {
+    "address": "EJZRYjSJHgW55HyHVH6H5ErYfrgDDkeh6KhT7sjhW3ip",
+    "name": "FAUCAT / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1676.6974,
+     "volume24hUsd": 136171.649925009,
+     "tx24h": 27525
+    },
+    "curr": {
+     "reserveUsd": 1680.3428,
+     "volume24hUsd": 27754.2489496251,
+     "tx24h": 15394
+    },
+    "reserveChangePct": 0.002174154978709862,
+    "volumeChangePct": -0.7961818854004514,
+    "becameZombie": false
+   },
+   {
+    "address": "wfZvkxvqgQGkkc4Hkia1j8ZfuvNzQuTmFPdt1DEMyGC",
+    "name": "FART / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1332.7518,
+     "volume24hUsd": 37935.8144984541,
+     "tx24h": 8676
+    },
+    "curr": {
+     "reserveUsd": 1338.6038,
+     "volume24hUsd": 1264.1419127842,
+     "tx24h": 6030
+    },
+    "reserveChangePct": 0.0043909150976198935,
+    "volumeChangePct": -0.9666768216394638,
+    "becameZombie": false
+   },
+   {
+    "address": "HozMC4EJjKP5ZNZyjs4hwUvCKXXn7GjRVAoFEZpd9dfA",
+    "name": "BURN / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1272.5227,
+     "volume24hUsd": 3160.4206726941,
+     "tx24h": 7123
+    },
+    "curr": {
+     "reserveUsd": 1279.5724,
+     "volume24hUsd": 105.5833151894,
+     "tx24h": 5525
+    },
+    "reserveChangePct": 0.005539940466287973,
+    "volumeChangePct": -0.9665920058992035,
+    "becameZombie": false
+   },
+   {
+    "address": "EQk18jDhTRXEea7hW6iqZCCDeDWKzREfrLzRaZeftkr8",
+    "name": "DEADBEAT / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1271.0638,
+     "volume24hUsd": 4204.4383104932,
+     "tx24h": 10413
+    },
+    "curr": {
+     "reserveUsd": 1279.6588,
+     "volume24hUsd": 263.4955265035,
+     "tx24h": 6803
+    },
+    "reserveChangePct": 0.006762052384781966,
+    "volumeChangePct": -0.937329196662041,
+    "becameZombie": false
+   },
+   {
+    "address": "35temoD8yCCPD99nGkq6vVbc7DQAg33qmWHxsfAumi2V",
+    "name": "VI / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1324.7335,
+     "volume24hUsd": 31665.5893619662,
+     "tx24h": 8068
+    },
+    "curr": {
+     "reserveUsd": 1333.7662,
+     "volume24hUsd": 1003.6637424151,
+     "tx24h": 6047
+    },
+    "reserveChangePct": 0.0068185034952312875,
+    "volumeChangePct": -0.9683042772094869,
+    "becameZombie": false
+   },
+   {
+    "address": "C8qzmGYgK4j7iqJYBS2FhPQAoRP4XXhdjokUwLeGdxtt",
+    "name": "MM / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1270.1999,
+     "volume24hUsd": 2477.1927563613,
+     "tx24h": 7508
+    },
+    "curr": {
+     "reserveUsd": 1278.9531,
+     "volume24hUsd": 105.3995106776,
+     "tx24h": 5624
+    },
+    "reserveChangePct": 0.006891198779026733,
+    "volumeChangePct": -0.9574520350073931,
+    "becameZombie": false
+   },
+   {
+    "address": "GGyDV7UXzpCg3UBH5d5zLfS15zPJqQrKNod7gpsbFjJ4",
+    "name": "MOTION / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1272.2538,
+     "volume24hUsd": 4024.5978630087,
+     "tx24h": 7312
+    },
+    "curr": {
+     "reserveUsd": 1281.0716,
+     "volume24hUsd": 130.5718128795,
+     "tx24h": 5976
+    },
+    "reserveChangePct": 0.006930849803710576,
+    "volumeChangePct": -0.967556556624048,
+    "becameZombie": false
+   },
+   {
+    "address": "3cpJdAduEXDu8mb58KA3TDMhwbv1PU8qPc1xq4HxksfS",
+    "name": "PUMP / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1274.1168,
+     "volume24hUsd": 5533.3880033869,
+     "tx24h": 8524
+    },
+    "curr": {
+     "reserveUsd": 1283.0664,
+     "volume24hUsd": 156.4762025138,
+     "tx24h": 5660
+    },
+    "reserveChangePct": 0.007024159794455201,
+    "volumeChangePct": -0.971721447616176,
+    "becameZombie": false
+   },
+   {
+    "address": "4ANenU52HMcWMUp2FEptJRRhYGnRZ5RTvhMMTgpyFveh",
+    "name": "MM / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1271.5215,
+     "volume24hUsd": 2469.6301441832,
+     "tx24h": 7132
+    },
+    "curr": {
+     "reserveUsd": 1280.5536,
+     "volume24hUsd": 105.1513481524,
+     "tx24h": 5598
+    },
+    "reserveChangePct": 0.00710337969118092,
+    "volumeChangePct": -0.9574222284255535,
+    "becameZombie": false
+   },
+   {
+    "address": "FmU88eAWrorSFXLyKRGc8jykvTbiMc8vpvDqFFySwJDN",
+    "name": "FAUCAT / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1279.4517,
+     "volume24hUsd": 15606.1299248899,
+     "tx24h": 16929
+    },
+    "curr": {
+     "reserveUsd": 1288.5711,
+     "volume24hUsd": 270.3789153108,
+     "tx24h": 7104
+    },
+    "reserveChangePct": 0.00712758441760624,
+    "volumeChangePct": -0.982674826070775,
+    "becameZombie": false
+   },
+   {
+    "address": "5Zn24qKwba3uD4bG84eBEVBz2DL8eLWHTAKEbE8xn7F1",
+    "name": "ALIVE / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1271.824,
+     "volume24hUsd": 4096.7536697688,
+     "tx24h": 7398
+    },
+    "curr": {
+     "reserveUsd": 1281.8871,
+     "volume24hUsd": 111.2944724439,
+     "tx24h": 5465
+    },
+    "reserveChangePct": 0.007912336927121873,
+    "volumeChangePct": -0.9728334966133854,
+    "becameZombie": false
+   },
+   {
+    "address": "5qbtFw64Sr2mR6yubM9xBaABkGB6nhNcCr6kkXGtQynq",
+    "name": "MM / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1320.3214,
+     "volume24hUsd": 35045.3636612125,
+     "tx24h": 9282
+    },
+    "curr": {
+     "reserveUsd": 1335.7102,
+     "volume24hUsd": 4396.2503909201,
+     "tx24h": 6345
+    },
+    "reserveChangePct": 0.011655343918533734,
+    "volumeChangePct": -0.8745554352518881,
+    "becameZombie": false
+   },
+   {
+    "address": "42LmYa7n7Nn7qF5upEMU2BkuLsehQwH6p9WzHwmL4wen",
+    "name": "TA / SOL",
     "dex": "meteora-dlmm-pro",
     "kinds": [
      "volume-collapse"
     ],
     "prev": {
-     "reserveUsd": 1015.8125,
-     "volume24hUsd": 198812.907203955,
-     "tx24h": 10589
+     "reserveUsd": 237.2945,
+     "volume24hUsd": 38843.6303592878,
+     "tx24h": 4697
     },
     "curr": {
-     "reserveUsd": 754.365,
-     "volume24hUsd": 7960.5747767126,
-     "tx24h": 3001
+     "reserveUsd": 240.1375,
+     "volume24hUsd": 6583.4100216541,
+     "tx24h": 1314
     },
-    "reserveChangePct": -0.2573777148834061,
-    "volumeChangePct": -0.9599594669749176,
+    "reserveChangePct": 0.01198089294105,
+    "volumeChangePct": -0.8305150687317269,
     "becameZombie": false
    },
    {
-    "address": "DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
-    "name": "PUNCH / STONK",
-    "dex": "raydium",
+    "address": "4twYP3faCa2iR8zJGovRH2e3trkf848iXGk6WLCEKZxZ",
+    "name": "PERPSMODE / SOL",
+    "dex": "bags-fm",
     "kinds": [
      "volume-collapse"
     ],
     "prev": {
-     "reserveUsd": 21805.0257,
-     "volume24hUsd": 518685.084370253,
-     "tx24h": 8718
+     "reserveUsd": 31644.3401,
+     "volume24hUsd": 9456.4633468691,
+     "tx24h": 3062
     },
     "curr": {
-     "reserveUsd": 19051.7383,
-     "volume24hUsd": 139782.883603615,
-     "tx24h": 2722
+     "reserveUsd": 32060.8329,
+     "volume24hUsd": 1367.5259118771,
+     "tx24h": 322
     },
-    "reserveChangePct": -0.12626847763816199,
-    "volumeChangePct": -0.730505295379125,
+    "reserveChangePct": 0.013161683848796707,
+    "volumeChangePct": -0.8553871715338622,
     "becameZombie": false
    },
    {
-    "address": "83v8iPyZihDEjDdY8RdZddyZNyUtXngz69Lgo9Kt5d6d",
-    "name": "SOL / USDC",
-    "dex": "orca",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 19593.3985,
-     "volume24hUsd": 398005.198080784,
-     "tx24h": 89454
-    },
-    "curr": {
-     "reserveUsd": 18084.6876,
-     "volume24hUsd": 94615.2126093544,
-     "tx24h": 49288
-    },
-    "reserveChangePct": -0.07700098071296811,
-    "volumeChangePct": -0.7622764399419976,
-    "becameZombie": false
-   },
-   {
-    "address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
-    "name": "SPCX / USDC",
-    "dex": "raydium-clmm",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 2752518.8591,
-     "volume24hUsd": 3190994.58450334,
-     "tx24h": 22404
-    },
-    "curr": {
-     "reserveUsd": 2542853.8667,
-     "volume24hUsd": 953170.189259344,
-     "tx24h": 15542
-    },
-    "reserveChangePct": -0.07617204572707441,
-    "volumeChangePct": -0.7012936988710998,
-    "becameZombie": false
-   },
-   {
-    "address": "AsVSzvh75VV5MqcQsxr3X4rqzVoUHfzdvpahpw61v2du",
-    "name": "GRAND / SOL",
-    "dex": "raydium",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 19120.4971,
-     "volume24hUsd": 6413.092420327,
-     "tx24h": 3299
-    },
-    "curr": {
-     "reserveUsd": 18495.8712,
-     "volume24hUsd": 497.0413044822,
-     "tx24h": 3244
-    },
-    "reserveChangePct": -0.032667869288816716,
-    "volumeChangePct": -0.9224958457004654,
-    "becameZombie": false
-   },
-   {
-    "address": "HCFEit8q3xkxj1GV6qRUMDLreWHHy3njtyEFQb3KEeLr",
-    "name": "CALYPSO / SOL",
+    "address": "4P1nKjnW8enijMRD7r9ueJT4ZuKrfRddC7K5boqTdyUy",
+    "name": "PREDICT / SOL",
     "dex": "pumpswap",
     "kinds": [
      "volume-collapse"
     ],
     "prev": {
-     "reserveUsd": 1367.0116,
-     "volume24hUsd": 1449538.24123303,
-     "tx24h": 112504
+     "reserveUsd": 0.0057,
+     "volume24hUsd": 20870237.5891122,
+     "tx24h": 87459
     },
     "curr": {
-     "reserveUsd": 1337.0855,
-     "volume24hUsd": 338999.281536219,
-     "tx24h": 65178
+     "reserveUsd": 0.0058,
+     "volume24hUsd": 6163650.90810211,
+     "tx24h": 23801
     },
-    "reserveChangePct": -0.02189162110987217,
-    "volumeChangePct": -0.7661329160603215,
-    "becameZombie": false
-   },
-   {
-    "address": "HnDFHm47cLddwxveSMtLwv7SAtqdfqHKy9vm75rvWAaN",
-    "name": "ECAT / WBTC",
-    "dex": "meteora-dbc",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 2167.6929,
-     "volume24hUsd": 3169.6567363683,
-     "tx24h": 1841
-    },
-    "curr": {
-     "reserveUsd": 2125.7964,
-     "volume24hUsd": 857.4251888017,
-     "tx24h": 617
-    },
-    "reserveChangePct": -0.019327691667025266,
-    "volumeChangePct": -0.729489575649093,
-    "becameZombie": false
-   },
-   {
-    "address": "7EFmig3Jb9j1kJ7ppaUs5iY8P5pBnRdQXUR4q9vSCY37",
-    "name": "SAROS / USDC",
-    "dex": "saros-amm",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 9448.9095,
-     "volume24hUsd": 2092.4093128863,
-     "tx24h": 402
-    },
-    "curr": {
-     "reserveUsd": 9269.9904,
-     "volume24hUsd": 519.1728062841,
-     "tx24h": 270
-    },
-    "reserveChangePct": -0.018935423182960865,
-    "volumeChangePct": -0.7518779891263505,
-    "becameZombie": false
-   },
-   {
-    "address": "ASAxmEaTT1HFe3mVC3zbKDE4tuB28W7732XQrEMBM5W2",
-    "name": "SPCXx / USDC",
-    "dex": "orca",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 165065.5316,
-     "volume24hUsd": 1129761.68074034,
-     "tx24h": 11843
-    },
-    "curr": {
-     "reserveUsd": 162051.4041,
-     "volume24hUsd": 325098.623950517,
-     "tx24h": 5380
-    },
-    "reserveChangePct": -0.018260187155874845,
-    "volumeChangePct": -0.7122414138374051,
+    "reserveChangePct": 0.017543859649122702,
+    "volumeChangePct": -0.7046679089404508,
     "becameZombie": false
    },
    {
@@ -2422,341 +2770,108 @@
      "volume-collapse"
     ],
     "prev": {
-     "reserveUsd": 20642.3768,
-     "volume24hUsd": 203228.329330209,
-     "tx24h": 9714
-    },
-    "curr": {
      "reserveUsd": 20294.6859,
      "volume24hUsd": 54113.7749074673,
      "tx24h": 7327
     },
-    "reserveChangePct": -0.016843549721464138,
-    "volumeChangePct": -0.7337291750327668,
-    "becameZombie": false
-   },
-   {
-    "address": "JC2gsnVbfHzk6PfrSsGVEMEvfmiLbhwhad5T6W63Squi",
-    "name": "BELLA / USDC",
-    "dex": "moonshot",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 5072.503,
-     "volume24hUsd": 4196.421265352,
-     "tx24h": 48
-    },
     "curr": {
-     "reserveUsd": 4987.3033,
-     "volume24hUsd": 19.4640922777,
-     "tx24h": 2
+     "reserveUsd": 20899.1211,
+     "volume24hUsd": 13552.8058012973,
+     "tx24h": 7370
     },
-    "reserveChangePct": -0.016796382377694034,
-    "volumeChangePct": -0.9953617401478716,
+    "reserveChangePct": 0.029782929530335813,
+    "volumeChangePct": -0.7495497990211895,
     "becameZombie": false
    },
    {
-    "address": "8g3PDfTfaek9qmNt5V2knvJoYzgEbPxeM4YgUWQcVAdd",
-    "name": "JLP / USDC",
-    "dex": "meteora-dlmm-pro",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 1080.2714,
-     "volume24hUsd": 203989.99049038,
-     "tx24h": 15526
-    },
-    "curr": {
-     "reserveUsd": 1062.1271,
-     "volume24hUsd": 48867.2068716467,
-     "tx24h": 5133
-    },
-    "reserveChangePct": -0.01679605699086374,
-    "volumeChangePct": -0.7604431141245078,
-    "becameZombie": false
-   },
-   {
-    "address": "C9bsdC2mJNTRV3cyfjJGwogNdBhqQVFkzm45NqcoUp8w",
-    "name": "BITCARVE / SOL",
-    "dex": "raydium-launchlab",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 0,
-     "volume24hUsd": 49174.2534803127,
-     "tx24h": 1570
-    },
-    "curr": {
-     "reserveUsd": 0,
-     "volume24hUsd": 14379.7555384479,
-     "tx24h": 484
-    },
-    "reserveChangePct": null,
-    "volumeChangePct": -0.7075755192866334,
-    "becameZombie": false
-   },
-   {
-    "address": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
-    "name": "USD1 / USDC",
-    "dex": "raydium-clmm",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 9894685.8724,
-     "volume24hUsd": 1845616.02079661,
-     "tx24h": 12070
-    },
-    "curr": {
-     "reserveUsd": 9926825.0751,
-     "volume24hUsd": 239484.003875508,
-     "tx24h": 11084
-    },
-    "reserveChangePct": 0.0032481276429044315,
-    "volumeChangePct": -0.870241696443369,
-    "becameZombie": false
-   },
-   {
-    "address": "BCv5Ggg5563AYfkrErdXok2hKfjgUNtQ1A4yKuNbTjQ9",
-    "name": "SKR / SOL",
-    "dex": "meteora",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 2097.867,
-     "volume24hUsd": 5680.3224701334,
-     "tx24h": 7175
-    },
-    "curr": {
-     "reserveUsd": 2116.0052,
-     "volume24hUsd": 1053.6482725978,
-     "tx24h": 6334
-    },
-    "reserveChangePct": 0.008646019981247557,
-    "volumeChangePct": -0.8145090744164994,
-    "becameZombie": false
-   },
-   {
-    "address": "6UKnbDsSUSUVAHJ7JKVK1kUJW5TEQiu77HR6vrPb2NcX",
-    "name": "FRONTIER / ASI",
-    "dex": "raydium",
-    "kinds": [
-     "volume-collapse"
-    ],
-    "prev": {
-     "reserveUsd": 10092.4533,
-     "volume24hUsd": 600875.28533599,
-     "tx24h": 14831
-    },
-    "curr": {
-     "reserveUsd": 10219.2658,
-     "volume24hUsd": 167651.09151338,
-     "tx24h": 4350
-    },
-    "reserveChangePct": 0.012565081673451986,
-    "volumeChangePct": -0.7209885385456736,
-    "becameZombie": false
-   },
-   {
-    "address": "AdWdbAR8iHr4JiPwj3DnUh3drWADyfW4N6ZHiMTpwQtD",
-    "name": "TRUMP / SOL",
+    "address": "E1QkF21u9Ngc5FwWzARNPZ5yxNbCGs53yhsbLfM7gwK2",
+    "name": "NBR / SOL",
     "dex": "pumpswap",
     "kinds": [
      "volume-collapse"
     ],
     "prev": {
-     "reserveUsd": 1512.683,
-     "volume24hUsd": 880059.11941281,
-     "tx24h": 86602
+     "reserveUsd": 64693.5131,
+     "volume24hUsd": 27470.6910259101,
+     "tx24h": 45819
     },
     "curr": {
-     "reserveUsd": 1562.5818,
-     "volume24hUsd": 75440.439195787,
-     "tx24h": 27134
+     "reserveUsd": 67301.1613,
+     "volume24hUsd": 5506.8625468999,
+     "tx24h": 55444
     },
-    "reserveChangePct": 0.032986951000308684,
-    "volumeChangePct": -0.9142779870900922,
+    "reserveChangePct": 0.040307722908311354,
+    "volumeChangePct": -0.7995368029982981,
+    "becameZombie": false
+   },
+   {
+    "address": "8Cr6KHiEKcnUVCN3VsEA7vUBwJP2ETxDgLKqoiXkXEE8",
+    "name": "ILY / SOL",
+    "dex": "pump-fun",
+    "kinds": [
+     "volume-collapse"
+    ],
+    "prev": {
+     "reserveUsd": 1708.4346,
+     "volume24hUsd": 24414.5989970624,
+     "tx24h": 19171
+    },
+    "curr": {
+     "reserveUsd": 1823.7286,
+     "volume24hUsd": 2635.7145569492,
+     "tx24h": 8574
+    },
+    "reserveChangePct": 0.06748517034248772,
+    "volumeChangePct": -0.8920435040826871,
     "becameZombie": false
    }
   ],
-  "venueWarnings": [
-   {
-    "dex": "pumpswap",
-    "kinds": [
-     "venue-reserve-drop"
-    ],
-    "prev": {
-     "pools": 153,
-     "reserveUsd": 31506727.275860664,
-     "volume24hUsd": 664288587.2710574
-    },
-    "curr": {
-     "pools": 158,
-     "reserveUsd": 10469244.716565624,
-     "volume24hUsd": 591108207.2902378
-    },
-    "reserveChangePct": -0.6677139893045385,
-    "volumeChangePct": -0.11016353642541046
-   },
-   {
-    "dex": "meteora",
-    "kinds": [
-     "venue-reserve-drop",
-     "venue-volume-drop"
-    ],
-    "prev": {
-     "pools": 40,
-     "reserveUsd": 13219212.449099997,
-     "volume24hUsd": 70241823.65411235
-    },
-    "curr": {
-     "pools": 40,
-     "reserveUsd": 8088628.185199998,
-     "volume24hUsd": 34572623.98522607
-    },
-    "reserveChangePct": -0.38811572804772526,
-    "volumeChangePct": -0.5078057176381127
-   },
-   {
-    "dex": "fluxbeam",
-    "kinds": [
-     "venue-reserve-drop"
-    ],
-    "prev": {
-     "pools": 20,
-     "reserveUsd": 709165.9310999998,
-     "volume24hUsd": 411.7968182453
-    },
-    "curr": {
-     "pools": 20,
-     "reserveUsd": 441610.83300000004,
-     "volume24hUsd": 879.9727189274997
-    },
-    "reserveChangePct": -0.3772813757211804,
-    "volumeChangePct": 1.1369099515560503
-   },
-   {
-    "dex": "bags-fm",
-    "kinds": [
-     "venue-reserve-drop"
-    ],
-    "prev": {
-     "pools": 21,
-     "reserveUsd": 147508.61599999998,
-     "volume24hUsd": 280476.06450219173
-    },
-    "curr": {
-     "pools": 20,
-     "reserveUsd": 96019.13460000002,
-     "volume24hUsd": 177671.17872318605
-    },
-    "reserveChangePct": -0.34906083994442716,
-    "volumeChangePct": -0.36653710883126833
-   },
-   {
-    "dex": "boop-fun",
-    "kinds": [
-     "venue-volume-drop"
-    ],
-    "prev": {
-     "pools": 7,
-     "reserveUsd": 12532.575200000001,
-     "volume24hUsd": 4.0912875719
-    },
-    "curr": {
-     "pools": 6,
-     "reserveUsd": 10674.9138,
-     "volume24hUsd": 0
-    },
-    "reserveChangePct": -0.14822663102791522,
-    "volumeChangePct": -1
-   },
-   {
-    "dex": "saros-amm",
-    "kinds": [
-     "venue-volume-drop"
-    ],
-    "prev": {
-     "pools": 20,
-     "reserveUsd": 20449.837800000005,
-     "volume24hUsd": 3701.2111674333
-    },
-    "curr": {
-     "pools": 20,
-     "reserveUsd": 19787.377899999996,
-     "volume24hUsd": 1300.9000511275704
-    },
-    "reserveChangePct": -0.0323943840767289,
-    "volumeChangePct": -0.6485204458005261
-   },
-   {
-    "dex": "letsbonk-fun",
-    "kinds": [
-     "venue-volume-drop"
-    ],
-    "prev": {
-     "pools": 20,
-     "reserveUsd": 42435.2848,
-     "volume24hUsd": 72812.8769266491
-    },
-    "curr": {
-     "pools": 20,
-     "reserveUsd": 56221.459899999994,
-     "volume24hUsd": 10553.111649490802
-    },
-    "reserveChangePct": 0.3248752816194129,
-    "volumeChangePct": -0.855065311316817
-   }
-  ]
+  "venueWarnings": []
  },
  "tierDistribution": {
-  "low": 148,
-  "moderate": 335,
-  "elevated": 56,
-  "high": 118
+  "low": 147,
+  "moderate": 332,
+  "elevated": 60,
+  "high": 122
  },
  "tierValidation": {
-  "matched": 384,
+  "matched": 431,
   "highAlreadyZombieAtT1": 41,
-  "highNonZombieAtT1": 22,
-  "becameZombie": 1,
+  "highNonZombieAtT1": 30,
+  "becameZombie": 0,
   "recovered": 0,
-  "zombieAtT2": 42,
+  "zombieAtT2": 41,
   "byTier": {
    "low": {
-    "pools": 122,
+    "pools": 123,
     "zombieAtT2": 0,
     "zombieShareAtT2": 0
    },
    "moderate": {
-    "pools": 176,
+    "pools": 207,
     "zombieAtT2": 0,
     "zombieShareAtT2": 0
    },
    "elevated": {
-    "pools": 23,
+    "pools": 30,
     "zombieAtT2": 0,
     "zombieShareAtT2": 0
    },
    "high": {
-    "pools": 63,
-    "zombieAtT2": 42,
-    "zombieShareAtT2": 0.6666666666666666
+    "pools": 71,
+    "zombieAtT2": 41,
+    "zombieShareAtT2": 0.5774647887323944
    }
   },
   "highOnly": {
    "flagTiers": [
     "high"
    ],
-   "tp": 42,
-   "fp": 21,
+   "tp": 41,
+   "fp": 30,
    "fn": 0,
-   "tn": 321,
-   "precision": 0.6666666666666666,
+   "tn": 360,
+   "precision": 0.5774647887323944,
    "recall": 1
   },
   "highOrElevated": {
@@ -2764,31 +2879,20 @@
     "high",
     "elevated"
    ],
-   "tp": 42,
-   "fp": 44,
+   "tp": 41,
+   "fp": 60,
    "fn": 0,
-   "tn": 298,
-   "precision": 0.4883720930232558,
+   "tn": 330,
+   "precision": 0.40594059405940597,
    "recall": 1
   }
  },
  "venueReports": [
   {
    "dex": "bags-fm",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "bags-fm",
-    "pools": 21,
-    "reserveUsd": 147508.61599999998,
-    "volume24hUsd": 280476.06450219173,
-    "tx24h": 23699,
-    "zombies": 0,
-    "dormant": 1,
-    "zombieShare": 0,
-    "dormantShare": 0.047619047619047616
-   },
-   "curr": {
     "dex": "bags-fm",
     "pools": 20,
     "reserveUsd": 96019.13460000002,
@@ -2799,84 +2903,74 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "matchedPools": 10,
-   "reserveChangePct": -0.34906083994442716,
-   "volumeChangePct": -0.36653710883126833,
+   "curr": {
+    "dex": "bags-fm",
+    "pools": 20,
+    "reserveUsd": 93146.91120000002,
+    "volume24hUsd": 138297.355121534,
+    "tx24h": 23162,
+    "zombies": 0,
+    "dormant": 0,
+    "zombieShare": 0,
+    "dormantShare": 0
+   },
+   "matchedPools": 18,
+   "reserveChangePct": -0.029913031521948356,
+   "volumeChangePct": -0.22161063986071128,
    "decliners": [
-    {
-     "address": "453R5gUDeGTUqAGKJMJcLooUZP1pxVwtuQvN7Ziu9Csp",
-     "name": "CLOUDFLARE / SOL",
-     "prevReserveUsd": 21316.8345,
-     "currReserveUsd": 19831.5491,
-     "reserveChangePct": -0.06967663984068556,
-     "reserveChangeUsd": -1485.2854000000007,
-     "prevVolume24hUsd": 14436.2015833117,
-     "currVolume24hUsd": 16212.817623644
-    },
     {
      "address": "2skYEY7Ag2tEteGSP2wqV9A81j4TpocieNR7YLDKREUK",
      "name": "AFTERSHOCK / SOL",
-     "prevReserveUsd": 5650.3576,
-     "currReserveUsd": 4476.6944,
-     "reserveChangePct": -0.20771485330415193,
-     "reserveChangeUsd": -1173.6632,
-     "prevVolume24hUsd": 33296.1593498929,
-     "currVolume24hUsd": 40725.1561505568
+     "prevReserveUsd": 4476.6944,
+     "currReserveUsd": 1875.0985,
+     "reserveChangePct": -0.5811421704371869,
+     "reserveChangeUsd": -2601.5959000000003,
+     "prevVolume24hUsd": 40725.1561505568,
+     "currVolume24hUsd": 10175.1802541501
+    },
+    {
+     "address": "453R5gUDeGTUqAGKJMJcLooUZP1pxVwtuQvN7Ziu9Csp",
+     "name": "CLOUDFLARE / SOL",
+     "prevReserveUsd": 19831.5491,
+     "currReserveUsd": 19012.8687,
+     "reserveChangePct": -0.04128171712012155,
+     "reserveChangeUsd": -818.6804000000011,
+     "prevVolume24hUsd": 16212.817623644,
+     "currVolume24hUsd": 7378.3846764279
+    },
+    {
+     "address": "d87afFnhxEU6W5k18VJhz9i2obVc7dkMtWTusmVebo5",
+     "name": "CALYPSO / SOL",
+     "prevReserveUsd": 3028.4897,
+     "currReserveUsd": 2873.5395,
+     "reserveChangePct": -0.05116418259570116,
+     "reserveChangeUsd": -154.95020000000022,
+     "prevVolume24hUsd": 42261.2207378358,
+     "currVolume24hUsd": 41541.2565054577
     },
     {
      "address": "3nVwqtBiJqi482yfSQhRBpZc6KhN1FdJjPzxckqikabB",
      "name": "HEARING / SOL",
-     "prevReserveUsd": 12898.6592,
-     "currReserveUsd": 11948.4299,
-     "reserveChangePct": -0.07366884303757719,
-     "reserveChangeUsd": -950.2293000000009,
-     "prevVolume24hUsd": 11475.2198981655,
-     "currVolume24hUsd": 8390.0747851486
-    },
-    {
-     "address": "6283k44nFxRadsYRnQUiQDZeZpfPX8mC8JGej5ZQPS6M",
-     "name": "APE / SOL",
-     "prevReserveUsd": 1722.3898,
-     "currReserveUsd": 1689.9529,
-     "reserveChangePct": -0.018832496569591812,
-     "reserveChangeUsd": -32.43689999999992,
-     "prevVolume24hUsd": 1552.3016038107,
-     "currVolume24hUsd": 1552.8595913276
-    },
-    {
-     "address": "2vU4VbNPshoUWTD7JiiWXZCFL6cZprYarkMKC4iBrERc",
-     "name": "NIGGLY / SOL",
-     "prevReserveUsd": 1753.2607,
-     "currReserveUsd": 1725.4374,
-     "reserveChangePct": -0.01586945968731291,
-     "reserveChangeUsd": -27.823300000000017,
-     "prevVolume24hUsd": 476.4784806876,
-     "currVolume24hUsd": 476.4784806876
+     "prevReserveUsd": 11948.4299,
+     "currReserveUsd": 11923.173,
+     "reserveChangePct": -0.002113825850875896,
+     "reserveChangeUsd": -25.256899999998495,
+     "prevVolume24hUsd": 8390.0747851486,
+     "currVolume24hUsd": 2468.8851549367
     }
    ],
    "lines": [
-    "Sampled reserve on bags-fm moved from $147,509 (21 pools, 2026-12-12T12:03:02.164Z) to $96,019 (20 pools, 2026-12-13T00:00:23.818Z), a change of -34.9%. Sampled 24h volume moved -36.7% over the same interval.",
-    "Reserve and volume fell together — consistent with both liquidity and trading activity leaving the sampled pools on this venue.",
-    "The largest single sampled decline was CLOUDFLARE / SOL (-7.0% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "Sampled reserve on bags-fm moved from $96,019 (20 pools, 2026-12-13T00:00:23.818Z) to $93,147 (20 pools, 2026-12-13T10:53:06.285Z), a change of -3.0%. Sampled 24h volume moved -22.2% over the same interval.",
+    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
+    "The largest single sampled decline was AFTERSHOCK / SOL (-58.1% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "boop-fun",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "boop-fun",
-    "pools": 7,
-    "reserveUsd": 12532.575200000001,
-    "volume24hUsd": 4.0912875719,
-    "tx24h": 2,
-    "zombies": 0,
-    "dormant": 7,
-    "zombieShare": 0,
-    "dormantShare": 1
-   },
-   "curr": {
     "dex": "boop-fun",
     "pools": 6,
     "reserveUsd": 10674.9138,
@@ -2887,54 +2981,32 @@
     "zombieShare": 0,
     "dormantShare": 1
    },
+   "curr": {
+    "dex": "boop-fun",
+    "pools": 6,
+    "reserveUsd": 10707.3048,
+    "volume24hUsd": 0,
+    "tx24h": 0,
+    "zombies": 0,
+    "dormant": 6,
+    "zombieShare": 0,
+    "dormantShare": 1
+   },
    "matchedPools": 6,
-   "reserveChangePct": -0.14822663102791522,
-   "volumeChangePct": -1,
-   "decliners": [
-    {
-     "address": "CFVLyvrrbPmhSXAUZyuTF7HRkKfhS9gbq9APbfxNNjan",
-     "name": "DONTBUY / SOL",
-     "prevReserveUsd": 1743.7639,
-     "currReserveUsd": 1714.3404,
-     "reserveChangePct": -0.01687355725164392,
-     "reserveChangeUsd": -29.423499999999876,
-     "prevVolume24hUsd": 0,
-     "currVolume24hUsd": 0
-    },
-    {
-     "address": "5jxvb5U4WEKnsqNRLhfSHxTqA7tRHdH33fLiSPPerKk",
-     "name": "PARADE / SOL",
-     "prevReserveUsd": 1731.3865,
-     "currReserveUsd": 1702.1719,
-     "reserveChangePct": -0.01687352881635615,
-     "reserveChangeUsd": -29.21460000000002,
-     "prevVolume24hUsd": 4.0912875719,
-     "currVolume24hUsd": 0
-    }
-   ],
+   "reserveChangePct": 0.0030343102161630216,
+   "volumeChangePct": null,
+   "decliners": [],
    "lines": [
-    "Sampled reserve on boop-fun moved from $12,533 (7 pools, 2026-12-12T12:03:02.164Z) to $10,675 (6 pools, 2026-12-13T00:00:23.818Z), a change of -14.8%. Sampled 24h volume moved -100.0% over the same interval.",
-    "Reserve and volume fell together — consistent with both liquidity and trading activity leaving the sampled pools on this venue.",
-    "The largest single sampled decline was DONTBUY / SOL (-1.7% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "Sampled reserve on boop-fun moved from $10,675 (6 pools, 2026-12-13T00:00:23.818Z) to $10,707 (6 pools, 2026-12-13T10:53:06.285Z), a change of 0.3%. Sampled 24h volume moved n/a over the same interval.",
+    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "byreal",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "byreal",
-    "pools": 2,
-    "reserveUsd": 1111326.5141999999,
-    "volume24hUsd": 7147802.389337536,
-    "tx24h": 100605,
-    "zombies": 0,
-    "dormant": 0,
-    "zombieShare": 0,
-    "dormantShare": 0
-   },
-   "curr": {
     "dex": "byreal",
     "pools": 3,
     "reserveUsd": 1136728.7825,
@@ -2945,44 +3017,44 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "matchedPools": 2,
-   "reserveChangePct": 0.022857610230136733,
-   "volumeChangePct": 0.31485302709140484,
+   "curr": {
+    "dex": "byreal",
+    "pools": 3,
+    "reserveUsd": 1133326.2024,
+    "volume24hUsd": 10016906.77531856,
+    "tx24h": 105825,
+    "zombies": 0,
+    "dormant": 0,
+    "zombieShare": 0,
+    "dormantShare": 0
+   },
+   "matchedPools": 3,
+   "reserveChangePct": -0.0029933086523212978,
+   "volumeChangePct": 0.06582004556182704,
    "decliners": [
     {
-     "address": "DyzGYEhdgSn5EEUt4XXviavZ7v7SV2YGrYV8HX3Aw5XT",
-     "name": "SOL / USD1",
-     "prevReserveUsd": 23442.7935,
-     "currReserveUsd": 23272.4092,
-     "reserveChangePct": -0.007268088591916383,
-     "reserveChangeUsd": -170.38430000000153,
-     "prevVolume24hUsd": 80695.2996275861,
-     "currVolume24hUsd": 55944.050238993
+     "address": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+     "name": "USDT / USDC",
+     "prevReserveUsd": 1088857.4267,
+     "currReserveUsd": 1085245.6865,
+     "reserveChangePct": -0.00331700010619938,
+     "reserveChangeUsd": -3611.7401999998838,
+     "prevVolume24hUsd": 9331840.9874402,
+     "currVolume24hUsd": 9950438.55713907
     }
    ],
    "lines": [
-    "Sampled reserve on byreal moved from $1,111,327 (2 pools, 2026-12-12T12:03:02.164Z) to $1,136,729 (3 pools, 2026-12-13T00:00:23.818Z), a change of 2.3%. Sampled 24h volume moved 31.5% over the same interval.",
+    "Sampled reserve on byreal moved from $1,136,729 (3 pools, 2026-12-13T00:00:23.818Z) to $1,133,326 (3 pools, 2026-12-13T10:53:06.285Z), a change of -0.3%. Sampled 24h volume moved 6.6% over the same interval.",
     "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "The largest single sampled decline was SOL / USD1 (-0.7% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "The largest single sampled decline was USDT / USDC (-0.3% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "dexlab",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "dexlab",
-    "pools": 20,
-    "reserveUsd": 8533.926546544026,
-    "volume24hUsd": 494.4877300248,
-    "tx24h": 2110,
-    "zombies": 18,
-    "dormant": 13,
-    "zombieShare": 0.9,
-    "dormantShare": 0.65
-   },
-   "curr": {
     "dex": "dexlab",
     "pools": 20,
     "reserveUsd": 8419.029646544024,
@@ -2993,84 +3065,32 @@
     "zombieShare": 0.9,
     "dormantShare": 0.75
    },
-   "matchedPools": 20,
-   "reserveChangePct": -0.013463544521194784,
-   "volumeChangePct": -0.2502589854654101,
-   "decliners": [
-    {
-     "address": "8HPj4GEEWmebi8mhuaZW9CSiBRbfus7TcKegqxWSXr1R",
-     "name": "DXL / SOL",
-     "prevReserveUsd": 565.301,
-     "currReserveUsd": 519.5804,
-     "reserveChangePct": -0.08087832853647878,
-     "reserveChangeUsd": -45.72059999999999,
-     "prevVolume24hUsd": 7.499324618,
-     "currVolume24hUsd": 23.7138479951
-    },
-    {
-     "address": "4KizLX56YSbTtc8NJQWDBz3iiwSTpJRHFUXAvB4v6MM3",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 4518.4233,
-     "currReserveUsd": 4479.7342,
-     "reserveChangePct": -0.008562522240888874,
-     "reserveChangeUsd": -38.68910000000051,
-     "prevVolume24hUsd": 360.0057177274,
-     "currVolume24hUsd": 185.7153726819
-    },
-    {
-     "address": "H1nKwcDLhcZMU7jw47M3N8FBgMjmDVxbFakeJq2pBfoa",
-     "name": "RCPU / USDC",
-     "prevReserveUsd": 1391.9606,
-     "currReserveUsd": 1363.4164,
-     "reserveChangePct": -0.020506471232016224,
-     "reserveChangeUsd": -28.544200000000046,
-     "prevVolume24hUsd": 4.6200783144,
-     "currVolume24hUsd": 3.1632256797
-    },
-    {
-     "address": "HMAnHLYJficVmtzPh8zogVCNQFXWfAe8FYzB2AFW3jDL",
-     "name": "$BTC25 / SOL",
-     "prevReserveUsd": 796.146,
-     "currReserveUsd": 783.6754,
-     "reserveChangePct": -0.015663709922551883,
-     "reserveChangeUsd": -12.47059999999999,
-     "prevVolume24hUsd": 3.4123403943,
-     "currVolume24hUsd": 1.3379523881
-    },
-    {
-     "address": "sSvr6BvvRzgkmAKWPFDbiSqC6h2Eo1z5dfaobrz9CYh",
-     "name": "VCT / SOL",
-     "prevReserveUsd": 653.3688,
-     "currReserveUsd": 641.9659,
-     "reserveChangePct": -0.0174524709474954,
-     "reserveChangeUsd": -11.402899999999931,
-     "prevVolume24hUsd": 59.4449259083,
-     "currVolume24hUsd": 59.0798902094
-    }
-   ],
+   "curr": {
+    "dex": "dexlab",
+    "pools": 20,
+    "reserveUsd": 7852.264146544021,
+    "volume24hUsd": 345.72383167109996,
+    "tx24h": 2327,
+    "zombies": 18,
+    "dormant": 15,
+    "zombieShare": 0.9,
+    "dormantShare": 0.75
+   },
+   "matchedPools": 19,
+   "reserveChangePct": -0.06731957527108341,
+   "volumeChangePct": -0.06747060934901421,
+   "decliners": [],
    "lines": [
-    "Sampled reserve on dexlab moved from $8,534 (20 pools, 2026-12-12T12:03:02.164Z) to $8,419 (20 pools, 2026-12-13T00:00:23.818Z), a change of -1.3%. Sampled 24h volume moved -25.0% over the same interval.",
+    "Sampled reserve on dexlab moved from $8,419 (20 pools, 2026-12-13T00:00:23.818Z) to $7,852 (20 pools, 2026-12-13T10:53:06.285Z), a change of -6.7%. Sampled 24h volume moved -6.7% over the same interval.",
     "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "The largest single sampled decline was DXL / SOL (-8.1% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "fluxbeam",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "fluxbeam",
-    "pools": 20,
-    "reserveUsd": 709165.9310999998,
-    "volume24hUsd": 411.7968182453,
-    "tx24h": 473,
-    "zombies": 11,
-    "dormant": 0,
-    "zombieShare": 0.55,
-    "dormantShare": 0
-   },
-   "curr": {
     "dex": "fluxbeam",
     "pools": 20,
     "reserveUsd": 441610.83300000004,
@@ -3081,85 +3101,54 @@
     "zombieShare": 0.6,
     "dormantShare": 0.25
    },
-   "matchedPools": 14,
-   "reserveChangePct": -0.3772813757211804,
-   "volumeChangePct": 1.1369099515560503,
+   "curr": {
+    "dex": "fluxbeam",
+    "pools": 20,
+    "reserveUsd": 460829.4553999999,
+    "volume24hUsd": 963.1434876771001,
+    "tx24h": 415,
+    "zombies": 12,
+    "dormant": 5,
+    "zombieShare": 0.6,
+    "dormantShare": 0.25
+   },
+   "matchedPools": 16,
+   "reserveChangePct": 0.043519363575032305,
+   "volumeChangePct": 0.09451516730083168,
    "decliners": [
-    {
-     "address": "Ebbpz3PWLaQxj2oyK967RgEPbcPypjQCoZ3tpB4fwLsk",
-     "name": "BERN / SOL",
-     "prevReserveUsd": 231758.8489,
-     "currReserveUsd": 227941.9083,
-     "reserveChangePct": -0.01646944924915012,
-     "reserveChangeUsd": -3816.9406000000017,
-     "prevVolume24hUsd": 51.6960853642,
-     "currVolume24hUsd": 54.1137713849
-    },
-    {
-     "address": "4G2u4fo1iLCu7kvbiaiNSdA9GtbAPbfj7kR6vaDsCQcy",
-     "name": "$CWIF / SOL",
-     "prevReserveUsd": 203126.4496,
-     "currReserveUsd": 200853.3155,
-     "reserveChangePct": -0.0111907341681809,
-     "reserveChangeUsd": -2273.1340999999957,
-     "prevVolume24hUsd": 135.5835974089,
-     "currVolume24hUsd": 723.8586411317
-    },
-    {
-     "address": "CfGzeP1oTcUZA9116tJTsCbC6ihy531ep3W1PCi3Mpas",
-     "name": "USDT / DOMI",
-     "prevReserveUsd": 943.924,
-     "currReserveUsd": 928.1909,
-     "reserveChangePct": -0.016667761387569258,
-     "reserveChangeUsd": -15.733099999999922,
-     "prevVolume24hUsd": 5.293942328,
-     "currVolume24hUsd": 2.0815026838
-    },
-    {
-     "address": "EvkDVKJVYuBjUsosdnuq4Xj6GMt4r582ZckXS6N7dzvn",
-     "name": "FO$T / SOL",
-     "prevReserveUsd": 1377.1157,
-     "currReserveUsd": 1364.3948,
-     "reserveChangePct": -0.0092373502095721,
-     "reserveChangeUsd": -12.720900000000029,
-     "prevVolume24hUsd": 19.7710244218,
-     "currVolume24hUsd": 9.6685878261
-    },
     {
      "address": "HDedgrwyqAeAmWqDJH45MAYiBe5kS7k3UxF1Zy3PXyHm",
      "name": "FO$T / USDC",
-     "prevReserveUsd": 1900.9486,
-     "currReserveUsd": 1891.3569,
-     "reserveChangePct": -0.0050457440038094385,
-     "reserveChangeUsd": -9.591699999999946,
-     "prevVolume24hUsd": 23.415006168,
-     "currVolume24hUsd": 9.9878606438
+     "prevReserveUsd": 1891.3569,
+     "currReserveUsd": 1886.7085,
+     "reserveChangePct": -0.0024577064223045572,
+     "reserveChangeUsd": -4.648400000000038,
+     "prevVolume24hUsd": 9.9878606438,
+     "currVolume24hUsd": 9.4606935763
+    },
+    {
+     "address": "9eroJWRUMYmaJMToLh27J1oYnc4kiWThyaXMDLqrBFP2",
+     "name": "FO$T / Fartcoin",
+     "prevReserveUsd": 131.9402,
+     "currReserveUsd": 131.3931,
+     "reserveChangePct": -0.0041465754940495795,
+     "reserveChangeUsd": -0.5471000000000004,
+     "prevVolume24hUsd": 2.7819728742,
+     "currVolume24hUsd": 3.5086230857
     }
    ],
    "lines": [
-    "Sampled reserve on fluxbeam moved from $709,166 (20 pools, 2026-12-12T12:03:02.164Z) to $441,611 (20 pools, 2026-12-13T00:00:23.818Z), a change of -37.7%. Sampled 24h volume moved 113.7% over the same interval.",
-    "Reserve fell while trading held up — consistent with liquidity being withdrawn or migrating while activity stayed, rather than traders leaving first.",
-    "Zombie share on fluxbeam rose from 55.0% to 60.0% of sampled pools — consistent with the tail of this venue going quiet, not only its large pools shrinking.",
-    "The largest single sampled decline was BERN / SOL (-1.6% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "Sampled reserve on fluxbeam moved from $441,611 (20 pools, 2026-12-13T00:00:23.818Z) to $460,829 (20 pools, 2026-12-13T10:53:06.285Z), a change of 4.4%. Sampled 24h volume moved 9.5% over the same interval.",
+    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
+    "The largest single sampled decline was FO$T / USDC (-0.2% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "humidifi",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "humidifi",
-    "pools": 1,
-    "reserveUsd": 92849.3577,
-    "volume24hUsd": 15164879.4416879,
-    "tx24h": 36954,
-    "zombies": 0,
-    "dormant": 0,
-    "zombieShare": 0,
-    "dormantShare": 0
-   },
-   "curr": {
     "dex": "humidifi",
     "pools": 1,
     "reserveUsd": 92035.3797,
@@ -3170,44 +3159,32 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "matchedPools": 1,
-   "reserveChangePct": -0.00876665192052253,
-   "volumeChangePct": -0.2953858308283471,
-   "decliners": [
-    {
-     "address": "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 92849.3577,
-     "currReserveUsd": 92035.3797,
-     "reserveChangePct": -0.00876665192052253,
-     "reserveChangeUsd": -813.9779999999882,
-     "prevVolume24hUsd": 15164879.4416879,
-     "currVolume24hUsd": 10685388.9283932
-    }
-   ],
-   "lines": [
-    "Sampled reserve on humidifi moved from $92,849 (1 pools, 2026-12-12T12:03:02.164Z) to $92,035 (1 pools, 2026-12-13T00:00:23.818Z), a change of -0.9%. Sampled 24h volume moved -29.5% over the same interval.",
-    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "The largest single sampled decline was SOL / USDC (-0.9% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
-   ]
-  },
-  {
-   "dex": "letsbonk-fun",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
-   "prev": {
-    "dex": "letsbonk-fun",
-    "pools": 20,
-    "reserveUsd": 42435.2848,
-    "volume24hUsd": 72812.8769266491,
-    "tx24h": 1825,
+   "curr": {
+    "dex": "humidifi",
+    "pools": 1,
+    "reserveUsd": 92263.3062,
+    "volume24hUsd": 14624737.7071277,
+    "tx24h": 48408,
     "zombies": 0,
     "dormant": 0,
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "curr": {
+   "matchedPools": 1,
+   "reserveChangePct": 0.002476509585150344,
+   "volumeChangePct": 0.3686668594969779,
+   "decliners": [],
+   "lines": [
+    "Sampled reserve on humidifi moved from $92,035 (1 pools, 2026-12-13T00:00:23.818Z) to $92,263 (1 pools, 2026-12-13T10:53:06.285Z), a change of 0.2%. Sampled 24h volume moved 36.9% over the same interval.",
+    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
+   ]
+  },
+  {
+   "dex": "letsbonk-fun",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
+   "prev": {
     "dex": "letsbonk-fun",
     "pools": 20,
     "reserveUsd": 56221.459899999994,
@@ -3218,64 +3195,54 @@
     "zombieShare": 0,
     "dormantShare": 0.45
    },
-   "matchedPools": 4,
-   "reserveChangePct": 0.3248752816194129,
-   "volumeChangePct": -0.855065311316817,
+   "curr": {
+    "dex": "letsbonk-fun",
+    "pools": 20,
+    "reserveUsd": 56305.737700000005,
+    "volume24hUsd": 8271.92659581,
+    "tx24h": 257,
+    "zombies": 0,
+    "dormant": 11,
+    "zombieShare": 0,
+    "dormantShare": 0.55
+   },
+   "matchedPools": 16,
+   "reserveChangePct": 0.0014990325784836258,
+   "volumeChangePct": -0.21616231585978443,
    "decliners": [
     {
      "address": "6fV1pbLRRRBT77te9VHkAi3vCp2D99S5iBfFPR9HFRBK",
      "name": "Asami / SOL",
-     "prevReserveUsd": 3540.5966,
-     "currReserveUsd": 3029.482,
-     "reserveChangePct": -0.14435832650350505,
-     "reserveChangeUsd": -511.1145999999999,
-     "prevVolume24hUsd": 330.7793950267,
-     "currVolume24hUsd": 434.5537893999
+     "prevReserveUsd": 3029.482,
+     "currReserveUsd": 2668.7047,
+     "reserveChangePct": -0.1190887749126749,
+     "reserveChangeUsd": -360.7773000000002,
+     "prevVolume24hUsd": 434.5537893999,
+     "currVolume24hUsd": 554.3003734339
     },
     {
-     "address": "CMyhWLqNQw3WaGLYhcLDB1j8agF5tcSjMZFbz2CcpPjr",
-     "name": "BONKSTORM / SOL",
-     "prevReserveUsd": 2439.5871,
-     "currReserveUsd": 2393.6783,
-     "reserveChangePct": -0.01881826641893628,
-     "reserveChangeUsd": -45.908800000000156,
-     "prevVolume24hUsd": 2123.1454426738,
-     "currVolume24hUsd": 2123.6654676068
-    },
-    {
-     "address": "7YmnMJCorBX5khyERU3oJ8Qno7bjhAvK6bN2akVZ26dL",
-     "name": "DODGY / SOL",
-     "prevReserveUsd": 1602.7166,
-     "currReserveUsd": 1578.0831,
-     "reserveChangePct": -0.015369841430481167,
-     "reserveChangeUsd": -24.633499999999913,
-     "prevVolume24hUsd": 194.6774561743,
-     "currVolume24hUsd": 194.6774561743
+     "address": "GMM1aYW5oxC1zjs9nPsFoCwajqXkeQfZJCXbtcsWPTng",
+     "name": "UNVALUE / SOL",
+     "prevReserveUsd": 3865.1479,
+     "currReserveUsd": 3850.2445,
+     "reserveChangePct": -0.0038558421011522345,
+     "reserveChangeUsd": -14.903400000000147,
+     "prevVolume24hUsd": 196.0606304848,
+     "currVolume24hUsd": 79.290007512
     }
    ],
    "lines": [
-    "Sampled reserve on letsbonk-fun moved from $42,435 (20 pools, 2026-12-12T12:03:02.164Z) to $56,221 (20 pools, 2026-12-13T00:00:23.818Z), a change of 32.5%. Sampled 24h volume moved -85.5% over the same interval.",
+    "Sampled reserve on letsbonk-fun moved from $56,221 (20 pools, 2026-12-13T00:00:23.818Z) to $56,306 (20 pools, 2026-12-13T10:53:06.285Z), a change of 0.1%. Sampled 24h volume moved -21.6% over the same interval.",
     "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "The largest single sampled decline was Asami / SOL (-14.4% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "The largest single sampled decline was Asami / SOL (-11.9% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "manifest",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "manifest",
-    "pools": 4,
-    "reserveUsd": 0,
-    "volume24hUsd": 11944478.692833424,
-    "tx24h": 168377,
-    "zombies": 0,
-    "dormant": 0,
-    "zombieShare": 0,
-    "dormantShare": 0
-   },
-   "curr": {
     "dex": "manifest",
     "pools": 2,
     "reserveUsd": 0,
@@ -3286,31 +3253,31 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "matchedPools": 2,
-   "reserveChangePct": null,
-   "volumeChangePct": -0.368942635084205,
-   "decliners": [],
-   "lines": [
-    "Sampled reserve on manifest moved from $0 (4 pools, 2026-12-12T12:03:02.164Z) to $0 (2 pools, 2026-12-13T00:00:23.818Z), a change of n/a. Sampled 24h volume moved -36.9% over the same interval.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
-   ]
-  },
-  {
-   "dex": "meteora",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
-   "prev": {
-    "dex": "meteora",
-    "pools": 40,
-    "reserveUsd": 13219212.449099997,
-    "volume24hUsd": 70241823.65411235,
-    "tx24h": 614058,
+   "curr": {
+    "dex": "manifest",
+    "pools": 1,
+    "reserveUsd": 0,
+    "volume24hUsd": 4044181.31984894,
+    "tx24h": 78310,
     "zombies": 0,
     "dormant": 0,
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "curr": {
+   "matchedPools": 1,
+   "reserveChangePct": null,
+   "volumeChangePct": -0.4634692975106423,
+   "decliners": [],
+   "lines": [
+    "Sampled reserve on manifest moved from $0 (2 pools, 2026-12-13T00:00:23.818Z) to $0 (1 pools, 2026-12-13T10:53:06.285Z), a change of n/a. Sampled 24h volume moved -46.3% over the same interval.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
+   ]
+  },
+  {
+   "dex": "meteora",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
+   "prev": {
     "dex": "meteora",
     "pools": 40,
     "reserveUsd": 8088628.185199998,
@@ -3321,84 +3288,84 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "matchedPools": 28,
-   "reserveChangePct": -0.38811572804772526,
-   "volumeChangePct": -0.5078057176381127,
+   "curr": {
+    "dex": "meteora",
+    "pools": 40,
+    "reserveUsd": 9115196.2105,
+    "volume24hUsd": 31660179.75845674,
+    "tx24h": 444199,
+    "zombies": 0,
+    "dormant": 0,
+    "zombieShare": 0,
+    "dormantShare": 0
+   },
+   "matchedPools": 31,
+   "reserveChangePct": 0.12691497269936866,
+   "volumeChangePct": -0.08424134158905344,
    "decliners": [
     {
-     "address": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 204105.4201,
-     "currReserveUsd": 138926.4743,
-     "reserveChangePct": -0.31933961267694916,
-     "reserveChangeUsd": -65178.94579999999,
-     "prevVolume24hUsd": 5874888.70797611,
-     "currVolume24hUsd": 6434228.35500304
+     "address": "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
+     "name": "ANT / USDC",
+     "prevReserveUsd": 158086.0802,
+     "currReserveUsd": 64645.4135,
+     "reserveChangePct": -0.5910746005074267,
+     "reserveChangeUsd": -93440.6667,
+     "prevVolume24hUsd": 5044923.17631363,
+     "currVolume24hUsd": 3831062.98966378
     },
     {
-     "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 2352417.6536,
-     "currReserveUsd": 2313732.635,
-     "reserveChangePct": -0.016444791825464676,
-     "reserveChangeUsd": -38685.01860000007,
-     "prevVolume24hUsd": 10629105.5216118,
-     "currVolume24hUsd": 4894590.30640962
+     "address": "GukiWrNgWFWiHSy3gqtc3TihKAw2FQczwjoHXruqGMpC",
+     "name": "OPENAI / SOL",
+     "prevReserveUsd": 39074.7306,
+     "currReserveUsd": 4771.8924,
+     "reserveChangePct": -0.8778777914338328,
+     "reserveChangeUsd": -34302.838200000006,
+     "prevVolume24hUsd": 337885.426648665,
+     "currVolume24hUsd": 211480.29809844
     },
     {
-     "address": "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss",
-     "name": "Punch / SOL",
-     "prevReserveUsd": 63946.411,
-     "currReserveUsd": 46528.7848,
-     "reserveChangePct": -0.2723784795365607,
-     "reserveChangeUsd": -17417.6262,
-     "prevVolume24hUsd": 2194630.64455771,
-     "currVolume24hUsd": 672763.744638695
+     "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+     "name": "STONK / SOL",
+     "prevReserveUsd": 423252.3489,
+     "currReserveUsd": 414739.7247,
+     "reserveChangePct": -0.020112408642559483,
+     "reserveChangeUsd": -8512.624199999962,
+     "prevVolume24hUsd": 829483.58817326,
+     "currVolume24hUsd": 903459.295889147
     },
     {
-     "address": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
-     "name": "HYPE / SOL",
-     "prevReserveUsd": 464957.9301,
-     "currReserveUsd": 448890.6609,
-     "reserveChangePct": -0.03455639351402038,
-     "reserveChangeUsd": -16067.26919999998,
-     "prevVolume24hUsd": 2719130.93131496,
-     "currVolume24hUsd": 1995562.04974122
+     "address": "2yAWrnLhNdUqm3bz2JRYY3CrY8jMoDdzxWf1EG2ZdcsV",
+     "name": "FRONTIER / SOL",
+     "prevReserveUsd": 15045.1715,
+     "currReserveUsd": 6875.0435,
+     "reserveChangePct": -0.5430398716292466,
+     "reserveChangeUsd": -8170.128000000001,
+     "prevVolume24hUsd": 1058167.15532361,
+     "currVolume24hUsd": 494849.615015835
     },
     {
-     "address": "GYqytuXSiX3GaPuCkLMY4jeRR3mAtyAuQqhD32d45g5y",
-     "name": "MET / SOL",
-     "prevReserveUsd": 67253.7336,
-     "currReserveUsd": 53124.5507,
-     "reserveChangePct": -0.21008771028289805,
-     "reserveChangeUsd": -14129.182900000007,
-     "prevVolume24hUsd": 83454.681567772,
-     "currVolume24hUsd": 100355.144169607
+     "address": "6t5fJwGxmTy2gWiq6CiLw2roZc93UanvANypMYQYHKGh",
+     "name": "xSOL / USDC",
+     "prevReserveUsd": 32803.925,
+     "currReserveUsd": 27313.5801,
+     "reserveChangePct": -0.1673685359297707,
+     "reserveChangeUsd": -5490.344900000004,
+     "prevVolume24hUsd": 259184.595482429,
+     "currVolume24hUsd": 176957.482420208
     }
    ],
    "lines": [
-    "Sampled reserve on meteora moved from $13,219,212 (40 pools, 2026-12-12T12:03:02.164Z) to $8,088,628 (40 pools, 2026-12-13T00:00:23.818Z), a change of -38.8%. Sampled 24h volume moved -50.8% over the same interval.",
-    "Reserve and volume fell together — consistent with both liquidity and trading activity leaving the sampled pools on this venue.",
-    "The largest single sampled decline was SOL / USDC (-31.9% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "Sampled reserve on meteora moved from $8,088,628 (40 pools, 2026-12-13T00:00:23.818Z) to $9,115,196 (40 pools, 2026-12-13T10:53:06.285Z), a change of 12.7%. Sampled 24h volume moved -8.4% over the same interval.",
+    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
+    "The largest single sampled decline was ANT / USDC (-59.1% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "meteora-damm-v2",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "meteora-damm-v2",
-    "pools": 42,
-    "reserveUsd": 94263.35217421433,
-    "volume24hUsd": 13401002.441220632,
-    "tx24h": 257147,
-    "zombies": 2,
-    "dormant": 1,
-    "zombieShare": 0.047619047619047616,
-    "dormantShare": 0.023809523809523808
-   },
-   "curr": {
     "dex": "meteora-damm-v2",
     "pools": 42,
     "reserveUsd": 106134.24211322641,
@@ -3409,75 +3376,45 @@
     "zombieShare": 0.023809523809523808,
     "dormantShare": 0.023809523809523808
    },
-   "matchedPools": 13,
-   "reserveChangePct": 0.12593324622142338,
-   "volumeChangePct": -0.03196949956714504,
+   "curr": {
+    "dex": "meteora-damm-v2",
+    "pools": 43,
+    "reserveUsd": 105964.8067583495,
+    "volume24hUsd": 16980029.80869498,
+    "tx24h": 289845,
+    "zombies": 1,
+    "dormant": 3,
+    "zombieShare": 0.023255813953488372,
+    "dormantShare": 0.06976744186046512
+   },
+   "matchedPools": 20,
+   "reserveChangePct": -0.0015964249756092533,
+   "volumeChangePct": 0.30891703789109387,
    "decliners": [
     {
-     "address": "EdatvWL3QkktGm4qEGNXDsKrJRMmSrsxs1oKyhicC76i",
-     "name": "2026 / SOL",
-     "prevReserveUsd": 38471.4645,
-     "currReserveUsd": 37857.8549,
-     "reserveChangePct": -0.015949733340668727,
-     "reserveChangeUsd": -613.6096000000034,
-     "prevVolume24hUsd": 645338.529786684,
-     "currVolume24hUsd": 645338.529786684
-    },
-    {
-     "address": "vXARcpVd5D4H1M6c7LhXSebdQiUiAehnftD7wcBpoKE",
-     "name": "BURN / SOL",
-     "prevReserveUsd": 33582.8828,
-     "currReserveUsd": 33066.6049,
-     "reserveChangePct": -0.01537324544395578,
-     "reserveChangeUsd": -516.277900000001,
-     "prevVolume24hUsd": 649094.078031532,
-     "currVolume24hUsd": 649094.078031532
-    },
-    {
-     "address": "6rJH5LXHu67DPvs3k7d1JR7hXa7JKtC522qExeAZo3rR",
-     "name": "COK / SOL",
-     "prevReserveUsd": 0.8541,
-     "currReserveUsd": 0.8409,
-     "reserveChangePct": -0.015454864769933251,
-     "reserveChangeUsd": -0.01319999999999999,
-     "prevVolume24hUsd": 8798.3565132217,
-     "currVolume24hUsd": 8798.3565132217
-    },
-    {
-     "address": "2KvdAXk8k7UyGPzKQDbGe2BQbnC5xtkamu817LvLyT8f",
-     "name": "SHOUTR / SOL",
-     "prevReserveUsd": 0.3545,
-     "currReserveUsd": 0.349,
-     "reserveChangePct": -0.015514809590973216,
-     "reserveChangeUsd": -0.005500000000000005,
-     "prevVolume24hUsd": 93557.9459020088,
-     "currVolume24hUsd": 47406.3715444149
+     "address": "A3FS6WZcfjGYqCbQFeksauJbHAjUggwCf2pgwRg5hJmg",
+     "name": "RETURN / SOL",
+     "prevReserveUsd": 1316.5657,
+     "currReserveUsd": 0.8224,
+     "reserveChangePct": -0.9993753445042659,
+     "reserveChangeUsd": -1315.7433,
+     "prevVolume24hUsd": 22.1349741471,
+     "currVolume24hUsd": 21509.2703200469
     }
    ],
    "lines": [
-    "Sampled reserve on meteora-damm-v2 moved from $94,263 (42 pools, 2026-12-12T12:03:02.164Z) to $106,134 (42 pools, 2026-12-13T00:00:23.818Z), a change of 12.6%. Sampled 24h volume moved -3.2% over the same interval.",
+    "Sampled reserve on meteora-damm-v2 moved from $106,134 (42 pools, 2026-12-13T00:00:23.818Z) to $105,965 (43 pools, 2026-12-13T10:53:06.285Z), a change of -0.2%. Sampled 24h volume moved 30.9% over the same interval.",
     "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
     "Data-quality flag: 1 of the largest decliners report near-zero reserve while still trading over $10k/day — consistent with a provider reserve-reporting change or pool migration as well as a genuine withdrawal. Verify onchain before treating those as liquidity exits.",
-    "The largest single sampled decline was 2026 / SOL (-1.6% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "The largest single sampled decline was RETURN / SOL (-99.9% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "meteora-dbc",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "meteora-dbc",
-    "pools": 23,
-    "reserveUsd": 51279.25803803491,
-    "volume24hUsd": 375921.60309759167,
-    "tx24h": 13825,
-    "zombies": 2,
-    "dormant": 3,
-    "zombieShare": 0.08695652173913043,
-    "dormantShare": 0.13043478260869565
-   },
-   "curr": {
     "dex": "meteora-dbc",
     "pools": 22,
     "reserveUsd": 38891.317782959915,
@@ -3488,75 +3425,54 @@
     "zombieShare": 0.045454545454545456,
     "dormantShare": 0.045454545454545456
    },
-   "matchedPools": 8,
-   "reserveChangePct": -0.24157799330650606,
-   "volumeChangePct": -0.32078530168050373,
+   "curr": {
+    "dex": "meteora-dbc",
+    "pools": 21,
+    "reserveUsd": 31129.843599999997,
+    "volume24hUsd": 459059.87136736454,
+    "tx24h": 15456,
+    "zombies": 1,
+    "dormant": 1,
+    "zombieShare": 0.047619047619047616,
+    "dormantShare": 0.047619047619047616
+   },
+   "matchedPools": 9,
+   "reserveChangePct": -0.19956830021225405,
+   "volumeChangePct": 0.7978976761196153,
    "decliners": [
     {
-     "address": "DmwLg4yFus5MUsQ6Dtv7c6MLN8S2wrWr8gNvGyo8jVY",
-     "name": "ai18z / SOL",
-     "prevReserveUsd": 8123.0974,
-     "currReserveUsd": 0,
-     "reserveChangePct": -1,
-     "reserveChangeUsd": -8123.0974,
-     "prevVolume24hUsd": 33159.5164297098,
-     "currVolume24hUsd": 23275.4251708464
+     "address": "9TbZaopWopRNRL6hQushcFr7wzwz2GhATZgcPuXbZmKU",
+     "name": "PumpFree / SOL",
+     "prevReserveUsd": 5639.5045,
+     "currReserveUsd": 3356.158,
+     "reserveChangePct": -0.4048842411598395,
+     "reserveChangeUsd": -2283.3465,
+     "prevVolume24hUsd": 37266.1937625275,
+     "currVolume24hUsd": 37325.6720754116
     },
     {
-     "address": "41dnNQ18QT1EmJgWSZE3pi1E1zSqZt6nkgAqYcpc1mCm",
-     "name": "NFEED / SOL",
-     "prevReserveUsd": 6719.6774,
-     "currReserveUsd": 4657.6277,
-     "reserveChangePct": -0.3068673653887015,
-     "reserveChangeUsd": -2062.0496999999996,
-     "prevVolume24hUsd": 34350.8479515746,
-     "currVolume24hUsd": 27593.178689094
-    },
-    {
-     "address": "GXHns77prCokrKwCPkUVAuwFDh3Ty9dzheMH33pYXEfh",
-     "name": "PUNCH / SOL",
-     "prevReserveUsd": 2900.7121,
-     "currReserveUsd": 2135.3503,
-     "reserveChangePct": -0.263853072492096,
-     "reserveChangeUsd": -765.3618000000001,
-     "prevVolume24hUsd": 16787.2781608039,
-     "currVolume24hUsd": 22759.2404060511
-    },
-    {
-     "address": "HnDFHm47cLddwxveSMtLwv7SAtqdfqHKy9vm75rvWAaN",
-     "name": "ECAT / WBTC",
-     "prevReserveUsd": 2167.6929,
-     "currReserveUsd": 2125.7964,
-     "reserveChangePct": -0.019327691667025266,
-     "reserveChangeUsd": -41.89649999999983,
-     "prevVolume24hUsd": 3169.6567363683,
-     "currVolume24hUsd": 857.4251888017
+     "address": "BbQNTSQB64csZbU2c9xdCp1x3DNk3uYaRbuqELd2dgDG",
+     "name": "XARA / SOL",
+     "prevReserveUsd": 4466.6974,
+     "currReserveUsd": 3554.7448,
+     "reserveChangePct": -0.20416708774585896,
+     "reserveChangeUsd": -911.9526000000001,
+     "prevVolume24hUsd": 12137.0813174803,
+     "currVolume24hUsd": 12768.6537985839
     }
    ],
    "lines": [
-    "Sampled reserve on meteora-dbc moved from $51,279 (23 pools, 2026-12-12T12:03:02.164Z) to $38,891 (22 pools, 2026-12-13T00:00:23.818Z), a change of -24.2%. Sampled 24h volume moved -32.1% over the same interval.",
-    "Reserve and volume fell together — consistent with both liquidity and trading activity leaving the sampled pools on this venue.",
-    "Data-quality flag: 1 of the largest decliners report near-zero reserve while still trading over $10k/day — consistent with a provider reserve-reporting change or pool migration as well as a genuine withdrawal. Verify onchain before treating those as liquidity exits.",
-    "The largest single sampled decline was ai18z / SOL (-100.0% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "Sampled reserve on meteora-dbc moved from $38,891 (22 pools, 2026-12-13T00:00:23.818Z) to $31,130 (21 pools, 2026-12-13T10:53:06.285Z), a change of -20.0%. Sampled 24h volume moved 79.8% over the same interval.",
+    "Reserve fell while trading held up — consistent with liquidity being withdrawn or migrating while activity stayed, rather than traders leaving first.",
+    "The largest single sampled decline was PumpFree / SOL (-40.5% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "meteora-dlmm-pro",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "meteora-dlmm-pro",
-    "pools": 40,
-    "reserveUsd": 252631.58480000013,
-    "volume24hUsd": 7065162.207082964,
-    "tx24h": 388437,
-    "zombies": 0,
-    "dormant": 0,
-    "zombieShare": 0,
-    "dormantShare": 0
-   },
-   "curr": {
     "dex": "meteora-dlmm-pro",
     "pools": 40,
     "reserveUsd": 247032.14259999996,
@@ -3567,84 +3483,84 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "matchedPools": 31,
-   "reserveChangePct": -0.02216445819485736,
-   "volumeChangePct": -0.08981234558982644,
+   "curr": {
+    "dex": "meteora-dlmm-pro",
+    "pools": 40,
+    "reserveUsd": 248904.72599999994,
+    "volume24hUsd": 6299799.281692495,
+    "tx24h": 278701,
+    "zombies": 0,
+    "dormant": 0,
+    "zombieShare": 0,
+    "dormantShare": 0
+   },
+   "matchedPools": 28,
+   "reserveChangePct": 0.007580322869287919,
+   "volumeChangePct": -0.02034392734737983,
    "decliners": [
     {
-     "address": "AV3uusRwX13kvqN83FKW89jVTJCpuooWeURPHo29JDXS",
-     "name": "CASH / USDC",
-     "prevReserveUsd": 2558.5697,
-     "currReserveUsd": 1062.4245,
-     "reserveChangePct": -0.5847584296804578,
-     "reserveChangeUsd": -1496.1452,
-     "prevVolume24hUsd": 843928.803097196,
-     "currVolume24hUsd": 353018.994944419
+     "address": "4g8vMgxki4ZSBZM2moaUf8qLuoyr3VxEtHL3wWSpos7y",
+     "name": "CALYPSO / SOL",
+     "prevReserveUsd": 7842.7469,
+     "currReserveUsd": 3140.8105,
+     "reserveChangePct": -0.5995267295952137,
+     "reserveChangeUsd": -4701.9364000000005,
+     "prevVolume24hUsd": 94937.9013285486,
+     "currVolume24hUsd": 63542.9013982011
     },
     {
-     "address": "5kfEHdRZJ8tJn4E6MH5CATVD7s7zVN292rxs7AnPzgyp",
-     "name": "SOL / USDT",
-     "prevReserveUsd": 86261.9799,
-     "currReserveUsd": 84964.4146,
-     "reserveChangePct": -0.01504214604747325,
-     "reserveChangeUsd": -1297.565300000002,
-     "prevVolume24hUsd": 59507.2032642146,
-     "currVolume24hUsd": 103846.639791659
+     "address": "DywHTFngVpfgkob3QBpfywZc9BVdn2XGYuSN7P2xFtwg",
+     "name": "CONCENTRIC / SOL",
+     "prevReserveUsd": 2463.8054,
+     "currReserveUsd": 797.0122,
+     "reserveChangePct": -0.6765117082704665,
+     "reserveChangeUsd": -1666.7932,
+     "prevVolume24hUsd": 44571.5495691831,
+     "currVolume24hUsd": 72967.301762731
     },
     {
-     "address": "B3XPwwAU6CMAVX3qqGBfjtSyxiFso7chTRu3aDNPSDu1",
-     "name": "FOOL / WBTC",
-     "prevReserveUsd": 4361.6613,
-     "currReserveUsd": 3411.43,
-     "reserveChangePct": -0.21785994708025586,
-     "reserveChangeUsd": -950.2312999999999,
-     "prevVolume24hUsd": 137295.507594814,
-     "currVolume24hUsd": 139898.758722544
+     "address": "5Gu2m7q3zfUhy65CXMp13c22gWW7Ca9E3P9rA1g7oDLv",
+     "name": "BEAT / SOL",
+     "prevReserveUsd": 794.094,
+     "currReserveUsd": 25.7321,
+     "reserveChangePct": -0.9675956498852781,
+     "reserveChangeUsd": -768.3619000000001,
+     "prevVolume24hUsd": 61957.7721671722,
+     "currVolume24hUsd": 68415.8461515999
     },
     {
-     "address": "kdWVEjZ9u84DpmpdFQ3s7S2C2oHUH146NCR4BppbUVd",
-     "name": "TA / SOL",
-     "prevReserveUsd": 1097.333,
-     "currReserveUsd": 159.6421,
-     "reserveChangePct": -0.8545180906798574,
-     "reserveChangeUsd": -937.6909,
-     "prevVolume24hUsd": 104214.757726615,
-     "currVolume24hUsd": 23556.6569453611
+     "address": "6xMc5SnfMh4pLBgQdudyyyuyg3e7a4Pw553PfVfRk4hD",
+     "name": "BEAT / SOL",
+     "prevReserveUsd": 683.3108,
+     "currReserveUsd": 128.6577,
+     "reserveChangePct": -0.8117142301863223,
+     "reserveChangeUsd": -554.6531,
+     "prevVolume24hUsd": 53438.4589549549,
+     "currVolume24hUsd": 53990.6975828818
     },
     {
-     "address": "AdmoAEv4VKu2nUwYt8Ps59SoPnF53yFxQgZD6sFwMZF5",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 92341.9494,
-     "currReserveUsd": 91434.2789,
-     "reserveChangePct": -0.009829449192892964,
-     "reserveChangeUsd": -907.6704999999929,
-     "prevVolume24hUsd": 211153.257202512,
-     "currVolume24hUsd": 125020.274869965
+     "address": "94S76WHYkwMTNbJ7khCTWKm9zZ1ei32rkH7cf3ZMKTTw",
+     "name": "xQc / SOL",
+     "prevReserveUsd": 1277.1986,
+     "currReserveUsd": 747.6126,
+     "reserveChangePct": -0.41464655535951883,
+     "reserveChangeUsd": -529.5859999999999,
+     "prevVolume24hUsd": 22607.0245330649,
+     "currVolume24hUsd": 26930.8767963257
     }
    ],
    "lines": [
-    "Sampled reserve on meteora-dlmm-pro moved from $252,632 (40 pools, 2026-12-12T12:03:02.164Z) to $247,032 (40 pools, 2026-12-13T00:00:23.818Z), a change of -2.2%. Sampled 24h volume moved -9.0% over the same interval.",
+    "Sampled reserve on meteora-dlmm-pro moved from $247,032 (40 pools, 2026-12-13T00:00:23.818Z) to $248,905 (40 pools, 2026-12-13T10:53:06.285Z), a change of 0.8%. Sampled 24h volume moved -2.0% over the same interval.",
     "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "The largest single sampled decline was CASH / USDC (-58.5% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "The largest single sampled decline was CALYPSO / SOL (-60.0% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "moonshot",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "moonshot",
-    "pools": 20,
-    "reserveUsd": 198136.71159999998,
-    "volume24hUsd": 12270.313434307398,
-    "tx24h": 263,
-    "zombies": 0,
-    "dormant": 13,
-    "zombieShare": 0,
-    "dormantShare": 0.65
-   },
-   "curr": {
     "dex": "moonshot",
     "pools": 20,
     "reserveUsd": 142267.8119,
@@ -3655,84 +3571,64 @@
     "zombieShare": 0,
     "dormantShare": 0.7
    },
-   "matchedPools": 13,
-   "reserveChangePct": -0.2819714693397586,
-   "volumeChangePct": 0.06035120726506543,
+   "curr": {
+    "dex": "moonshot",
+    "pools": 20,
+    "reserveUsd": 143306.91519999996,
+    "volume24hUsd": 13267.630939051398,
+    "tx24h": 347,
+    "zombies": 0,
+    "dormant": 13,
+    "zombieShare": 0,
+    "dormantShare": 0.65
+   },
+   "matchedPools": 11,
+   "reserveChangePct": 0.007303853810096863,
+   "volumeChangePct": 0.019736561407970494,
    "decliners": [
+    {
+     "address": "7WHn7pCovBeaUZ9J5PNoN8BwLpQWvVqycdFffLrtoj1c",
+     "name": "ONELOVE / USDC",
+     "prevReserveUsd": 37199.9638,
+     "currReserveUsd": 37079.4624,
+     "reserveChangePct": -0.003239288098447048,
+     "reserveChangeUsd": -120.50140000000101,
+     "prevVolume24hUsd": 417.830063069,
+     "currVolume24hUsd": 170.0611519493
+    },
     {
      "address": "Bj5V7x1KNNW4uRKvPr76WYAmNYC3F1YiE9zUbhWdTp72",
      "name": "REPTILLIAN / USDC",
-     "prevReserveUsd": 5712.4998,
-     "currReserveUsd": 5122.0361,
-     "reserveChangePct": -0.10336345219653213,
-     "reserveChangeUsd": -590.4636999999993,
-     "prevVolume24hUsd": 226.4647836011,
-     "currVolume24hUsd": 336.1365679719
+     "prevReserveUsd": 5122.0361,
+     "currReserveUsd": 5027.2439,
+     "reserveChangePct": -0.018506741879464664,
+     "reserveChangeUsd": -94.79219999999987,
+     "prevVolume24hUsd": 336.1365679719,
+     "currVolume24hUsd": 307.8899351625
     },
     {
-     "address": "G3c2oadTBZc9SsZ2kZdVSpWgHZTJVhPHVDPdvwKSX7ED",
-     "name": "HOPIUM / USDC",
-     "prevReserveUsd": 5096.522,
-     "currReserveUsd": 4930.9132,
-     "reserveChangePct": -0.0324944736822484,
-     "reserveChangeUsd": -165.60879999999997,
-     "prevVolume24hUsd": 3.0198503885,
-     "currVolume24hUsd": 2.8369037404
-    },
-    {
-     "address": "4FxGA9htRPkcJPm13Xd96S2PiNoWGPhJgWLNvdb72iYK",
-     "name": "QMC / USDC",
-     "prevReserveUsd": 5065.8105,
-     "currReserveUsd": 4936.2781,
-     "reserveChangePct": -0.025569926075994977,
-     "reserveChangeUsd": -129.53239999999914,
-     "prevVolume24hUsd": 8.7819862524,
-     "currVolume24hUsd": 12.75036368
-    },
-    {
-     "address": "E5fB6XHeEjUxpbC2GqyuT8i4JCKHD7GLyy1fG8eo5Xik",
-     "name": "TTSC / USDC",
-     "prevReserveUsd": 5242.9964,
-     "currReserveUsd": 5131.9515,
-     "reserveChangePct": -0.021179663598472023,
-     "reserveChangeUsd": -111.04489999999987,
-     "prevVolume24hUsd": 1070.5306004348,
-     "currVolume24hUsd": 681.4664301886
-    },
-    {
-     "address": "5wBUaK3YPbhRKeee2fD1CBu7RgPKo9SHGdAiP4px7a4W",
-     "name": "USDAMEME / USDC",
-     "prevReserveUsd": 5829.07,
-     "currReserveUsd": 5729.0258,
-     "reserveChangePct": -0.017162977970756804,
-     "reserveChangeUsd": -100.04419999999936,
-     "prevVolume24hUsd": 61.533596509,
-     "currVolume24hUsd": 37.3863882866
+     "address": "ByK1TRsA7qR8BrBcrFj9gBP637u2pNMdQjZyjNZdehwG",
+     "name": "MOWSER / USDC",
+     "prevReserveUsd": 5223.4606,
+     "currReserveUsd": 5157.5342,
+     "reserveChangePct": -0.012621211309605796,
+     "reserveChangeUsd": -65.92640000000029,
+     "prevVolume24hUsd": 0.2969991556,
+     "currVolume24hUsd": 0.3127354262
     }
    ],
    "lines": [
-    "Sampled reserve on moonshot moved from $198,137 (20 pools, 2026-12-12T12:03:02.164Z) to $142,268 (20 pools, 2026-12-13T00:00:23.818Z), a change of -28.2%. Sampled 24h volume moved 6.0% over the same interval.",
-    "Reserve fell while trading held up — consistent with liquidity being withdrawn or migrating while activity stayed, rather than traders leaving first.",
-    "The largest single sampled decline was REPTILLIAN / USDC (-10.3% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "Sampled reserve on moonshot moved from $142,268 (20 pools, 2026-12-13T00:00:23.818Z) to $143,307 (20 pools, 2026-12-13T10:53:06.285Z), a change of 0.7%. Sampled 24h volume moved 2.0% over the same interval.",
+    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
+    "The largest single sampled decline was ONELOVE / USDC (-0.3% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "orca",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "orca",
-    "pools": 40,
-    "reserveUsd": 42195894.71980002,
-    "volume24hUsd": 108031492.86220773,
-    "tx24h": 761064,
-    "zombies": 0,
-    "dormant": 0,
-    "zombieShare": 0,
-    "dormantShare": 0
-   },
-   "curr": {
     "dex": "orca",
     "pools": 40,
     "reserveUsd": 42610239.157200016,
@@ -3743,84 +3639,84 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "matchedPools": 33,
-   "reserveChangePct": 0.009819543824142948,
-   "volumeChangePct": -0.3480938279018678,
-   "decliners": [
-    {
-     "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 14221559.7032,
-     "currReserveUsd": 14108819.9214,
-     "reserveChangePct": -0.007927385192120127,
-     "reserveChangeUsd": -112739.7818,
-     "prevVolume24hUsd": 54209849.9186523,
-     "currVolume24hUsd": 33934921.4147319
-    },
-    {
-     "address": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
-     "name": "ZEC / USDC",
-     "prevReserveUsd": 3132057.1192,
-     "currReserveUsd": 3049692.6597,
-     "reserveChangePct": -0.026297240556403922,
-     "reserveChangeUsd": -82364.45949999988,
-     "prevVolume24hUsd": 3412934.57638355,
-     "currVolume24hUsd": 2224231.04621813
-    },
-    {
-     "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
-     "name": "ZEC / SOL",
-     "prevReserveUsd": 2860198.7788,
-     "currReserveUsd": 2809191.9261,
-     "reserveChangePct": -0.017833324410200663,
-     "reserveChangeUsd": -51006.85270000016,
-     "prevVolume24hUsd": 5022750.23111114,
-     "currVolume24hUsd": 2956474.61151893
-    },
-    {
-     "address": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
-     "name": "cbBTC / WBTC",
-     "prevReserveUsd": 1413520.3188,
-     "currReserveUsd": 1372108.027,
-     "reserveChangePct": -0.02929727379876416,
-     "reserveChangeUsd": -41412.291800000006,
-     "prevVolume24hUsd": 7076414.81608141,
-     "currVolume24hUsd": 6400108.16864578
-    },
-    {
-     "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
-     "name": "WETH / SOL",
-     "prevReserveUsd": 3059596.484,
-     "currReserveUsd": 3020405.6294,
-     "reserveChangePct": -0.01280915794123399,
-     "reserveChangeUsd": -39190.854600000195,
-     "prevVolume24hUsd": 5337454.03229561,
-     "currVolume24hUsd": 2963506.06026371
-    }
-   ],
-   "lines": [
-    "Sampled reserve on orca moved from $42,195,895 (40 pools, 2026-12-12T12:03:02.164Z) to $42,610,239 (40 pools, 2026-12-13T00:00:23.818Z), a change of 1.0%. Sampled 24h volume moved -34.8% over the same interval.",
-    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "The largest single sampled decline was SOL / USDC (-0.8% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
-   ]
-  },
-  {
-   "dex": "pancakeswap-v3-solana",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
-   "prev": {
-    "dex": "pancakeswap-v3-solana",
-    "pools": 3,
-    "reserveUsd": 580253.1007000001,
-    "volume24hUsd": 4944798.785926584,
-    "tx24h": 214783,
+   "curr": {
+    "dex": "orca",
+    "pools": 40,
+    "reserveUsd": 42850455.153400004,
+    "volume24hUsd": 72894702.31483878,
+    "tx24h": 491934,
     "zombies": 0,
     "dormant": 0,
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "curr": {
+   "matchedPools": 35,
+   "reserveChangePct": 0.005637518140036011,
+   "volumeChangePct": 0.035048013854331025,
+   "decliners": [
+    {
+     "address": "6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd",
+     "name": "JLP / SOL",
+     "prevReserveUsd": 972100.8751,
+     "currReserveUsd": 492101.3185,
+     "reserveChangePct": -0.4937754598262474,
+     "reserveChangeUsd": -479999.55659999995,
+     "prevVolume24hUsd": 722849.285455702,
+     "currVolume24hUsd": 483545.692290022
+    },
+    {
+     "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+     "name": "WETH / SOL",
+     "prevReserveUsd": 3020405.6294,
+     "currReserveUsd": 2813318.0031,
+     "reserveChangePct": -0.06856285271231528,
+     "reserveChangeUsd": -207087.62630000012,
+     "prevVolume24hUsd": 2963506.06026371,
+     "currVolume24hUsd": 2513598.59842779
+    },
+    {
+     "address": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
+     "name": "WBTC / SOL",
+     "prevReserveUsd": 1488691.4868,
+     "currReserveUsd": 1473036.0239,
+     "reserveChangePct": -0.010516257423928838,
+     "reserveChangeUsd": -15655.462900000159,
+     "prevVolume24hUsd": 3303332.17680229,
+     "currVolume24hUsd": 3746818.01095926
+    },
+    {
+     "address": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
+     "name": "cbBTC / WBTC",
+     "prevReserveUsd": 1372108.027,
+     "currReserveUsd": 1368685.539,
+     "reserveChangePct": -0.0024943283857050825,
+     "reserveChangeUsd": -3422.4879999998957,
+     "prevVolume24hUsd": 6400108.16864578,
+     "currVolume24hUsd": 6401215.38743108
+    },
+    {
+     "address": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+     "name": "JUP / SOL",
+     "prevReserveUsd": 414030.3005,
+     "currReserveUsd": 412245.3874,
+     "reserveChangePct": -0.004311068774059461,
+     "reserveChangeUsd": -1784.9131000000052,
+     "prevVolume24hUsd": 1015296.44840649,
+     "currVolume24hUsd": 798067.439254511
+    }
+   ],
+   "lines": [
+    "Sampled reserve on orca moved from $42,610,239 (40 pools, 2026-12-13T00:00:23.818Z) to $42,850,455 (40 pools, 2026-12-13T10:53:06.285Z), a change of 0.6%. Sampled 24h volume moved 3.5% over the same interval.",
+    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
+    "The largest single sampled decline was JLP / SOL (-49.4% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
+   ]
+  },
+  {
+   "dex": "pancakeswap-v3-solana",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
+   "prev": {
     "dex": "pancakeswap-v3-solana",
     "pools": 3,
     "reserveUsd": 578348.6316,
@@ -3831,44 +3727,32 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
+   "curr": {
+    "dex": "pancakeswap-v3-solana",
+    "pools": 3,
+    "reserveUsd": 582614.0821,
+    "volume24hUsd": 3410022.17505504,
+    "tx24h": 177473,
+    "zombies": 0,
+    "dormant": 0,
+    "zombieShare": 0,
+    "dormantShare": 0
+   },
    "matchedPools": 3,
-   "reserveChangePct": -0.0032821351539571424,
-   "volumeChangePct": -0.28706267640784006,
-   "decliners": [
-    {
-     "address": "DJNtGuBGEQiUCWE8F981M2C3ZghZt2XLD8f2sQdZ6rsZ",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 547174.375,
-     "currReserveUsd": 528353.8242,
-     "reserveChangePct": -0.03439589216874414,
-     "reserveChangeUsd": -18820.550799999968,
-     "prevVolume24hUsd": 4293401.72028492,
-     "currVolume24hUsd": 3003139.65081382
-    }
-   ],
+   "reserveChangePct": 0.007375223640107314,
+   "volumeChangePct": -0.032708819983949027,
+   "decliners": [],
    "lines": [
-    "Sampled reserve on pancakeswap-v3-solana moved from $580,253 (3 pools, 2026-12-12T12:03:02.164Z) to $578,349 (3 pools, 2026-12-13T00:00:23.818Z), a change of -0.3%. Sampled 24h volume moved -28.7% over the same interval.",
+    "Sampled reserve on pancakeswap-v3-solana moved from $578,349 (3 pools, 2026-12-13T00:00:23.818Z) to $582,614 (3 pools, 2026-12-13T10:53:06.285Z), a change of 0.7%. Sampled 24h volume moved -3.3% over the same interval.",
     "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "The largest single sampled decline was SOL / USDC (-3.4% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "pump-fun",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "pump-fun",
-    "pools": 75,
-    "reserveUsd": 143039.99977551223,
-    "volume24hUsd": 2088329.0136511484,
-    "tx24h": 347079,
-    "zombies": 1,
-    "dormant": 16,
-    "zombieShare": 0.013333333333333334,
-    "dormantShare": 0.21333333333333335
-   },
-   "curr": {
     "dex": "pump-fun",
     "pools": 79,
     "reserveUsd": 125542.89295176177,
@@ -3879,85 +3763,84 @@
     "zombieShare": 0.0759493670886076,
     "dormantShare": 0.24050632911392406
    },
-   "matchedPools": 29,
-   "reserveChangePct": -0.12232317429537558,
-   "volumeChangePct": -0.28576846363312874,
+   "curr": {
+    "dex": "pump-fun",
+    "pools": 72,
+    "reserveUsd": 116614.33942054208,
+    "volume24hUsd": 1229576.889243662,
+    "tx24h": 313017,
+    "zombies": 3,
+    "dormant": 18,
+    "zombieShare": 0.041666666666666664,
+    "dormantShare": 0.25
+   },
+   "matchedPools": 27,
+   "reserveChangePct": -0.07111954584836888,
+   "volumeChangePct": -0.17563841196049335,
    "decliners": [
     {
-     "address": "GeoNJLXuviZPx8d1PHjRVqCP1Egnex8n7DnUPKym3GCh",
-     "name": "EZRA / SOL",
-     "prevReserveUsd": 4767.8924,
-     "currReserveUsd": 0,
-     "reserveChangePct": -1,
-     "reserveChangeUsd": -4767.8924,
-     "prevVolume24hUsd": 113446.955162983,
-     "currVolume24hUsd": 154605.193981638
+     "address": "6ne91nhK8dr6LxwTYWnTmMkZp76HZCdPrYWqfJzcJn1S",
+     "name": "ROBUX / RBLX",
+     "prevReserveUsd": 4797.6261,
+     "currReserveUsd": 4367.3267,
+     "reserveChangePct": -0.0896900656764396,
+     "reserveChangeUsd": -430.2994000000008,
+     "prevVolume24hUsd": 219556.004169625,
+     "currVolume24hUsd": 221423.564260139
+    },
+    {
+     "address": "2aaN61xtzQifx7paAPYmZr7CUo2uFpUyRYGx1R8HAB1y",
+     "name": "BEATDOG / BEAT",
+     "prevReserveUsd": 9121.0001,
+     "currReserveUsd": 8756.3563,
+     "reserveChangePct": -0.03997848876243296,
+     "reserveChangeUsd": -364.6437999999998,
+     "prevVolume24hUsd": 69540.8528334199,
+     "currVolume24hUsd": 51308.9996565941
+    },
+    {
+     "address": "CafyeumkoFbtwUVMmxxW3jBUXXUKcbyWaVXB7ABGNr5S",
+     "name": "SINU / SOL",
+     "prevReserveUsd": 1974.8428,
+     "currReserveUsd": 1761.3093,
+     "reserveChangePct": -0.10812683419662568,
+     "reserveChangeUsd": -213.5335,
+     "prevVolume24hUsd": 53228.1778449469,
+     "currVolume24hUsd": 5515.4188545189
     },
     {
      "address": "GWoATTXFxo2aLHoUSaEpfM4vfhon61CWwAVDCSdninES",
      "name": "LIQUITITTY / SOL",
-     "prevReserveUsd": 1852.4795,
-     "currReserveUsd": 1535.9099,
-     "reserveChangePct": -0.17088966436605632,
-     "reserveChangeUsd": -316.5695999999998,
-     "prevVolume24hUsd": 10412.911899382,
-     "currVolume24hUsd": 10974.9294434326
-    },
-    {
-     "address": "EJZRYjSJHgW55HyHVH6H5ErYfrgDDkeh6KhT7sjhW3ip",
-     "name": "FAUCAT / SOL",
-     "prevReserveUsd": 1916.2655,
-     "currReserveUsd": 1676.6974,
-     "reserveChangePct": -0.1250182190307136,
-     "reserveChangeUsd": -239.56809999999996,
-     "prevVolume24hUsd": 117941.42956357,
-     "currVolume24hUsd": 136171.649925009
+     "prevReserveUsd": 1535.9099,
+     "currReserveUsd": 1421.7534,
+     "reserveChangePct": -0.0743249978400426,
+     "reserveChangeUsd": -114.15650000000005,
+     "prevVolume24hUsd": 10974.9294434326,
+     "currVolume24hUsd": 823.1634648038
     },
     {
      "address": "Ay5nrB54nHnfdMMNWzGX53aXLT9ENqWsfPf3Ps2MTU3X",
      "name": "LIQUITTY / SOL",
-     "prevReserveUsd": 1782.1888,
-     "currReserveUsd": 1548.2185,
-     "reserveChangePct": -0.13128255547335949,
-     "reserveChangeUsd": -233.97029999999995,
-     "prevVolume24hUsd": 10726.4237715286,
-     "currVolume24hUsd": 11134.9482089686
-    },
-    {
-     "address": "EQk18jDhTRXEea7hW6iqZCCDeDWKzREfrLzRaZeftkr8",
-     "name": "DEADBEAT / SOL",
-     "prevReserveUsd": 1489.5282,
-     "currReserveUsd": 1271.0638,
-     "reserveChangePct": -0.14666684390399595,
-     "reserveChangeUsd": -218.46440000000007,
-     "prevVolume24hUsd": 4004.847853745,
-     "currVolume24hUsd": 4204.4383104932
+     "prevReserveUsd": 1548.2185,
+     "currReserveUsd": 1440.3787,
+     "reserveChangePct": -0.06965412181807669,
+     "reserveChangeUsd": -107.83979999999997,
+     "prevVolume24hUsd": 11134.9482089686,
+     "currVolume24hUsd": 602.9818318701
     }
    ],
    "lines": [
-    "Sampled reserve on pump-fun moved from $143,040 (75 pools, 2026-12-12T12:03:02.164Z) to $125,543 (79 pools, 2026-12-13T00:00:23.818Z), a change of -12.2%. Sampled 24h volume moved -28.6% over the same interval.",
-    "Zombie share on pump-fun rose from 1.3% to 7.6% of sampled pools — consistent with the tail of this venue going quiet, not only its large pools shrinking.",
-    "Data-quality flag: 1 of the largest decliners report near-zero reserve while still trading over $10k/day — consistent with a provider reserve-reporting change or pool migration as well as a genuine withdrawal. Verify onchain before treating those as liquidity exits.",
-    "The largest single sampled decline was EZRA / SOL (-100.0% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "Sampled reserve on pump-fun moved from $125,543 (79 pools, 2026-12-13T00:00:23.818Z) to $116,614 (72 pools, 2026-12-13T10:53:06.285Z), a change of -7.1%. Sampled 24h volume moved -17.6% over the same interval.",
+    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
+    "The largest single sampled decline was ROBUX / RBLX (-9.0% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "pumpswap",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "pumpswap",
-    "pools": 153,
-    "reserveUsd": 31506727.275860664,
-    "volume24hUsd": 664288587.2710574,
-    "tx24h": 5963778,
-    "zombies": 0,
-    "dormant": 0,
-    "zombieShare": 0,
-    "dormantShare": 0
-   },
-   "curr": {
     "dex": "pumpswap",
     "pools": 158,
     "reserveUsd": 10469244.716565624,
@@ -3968,84 +3851,85 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "matchedPools": 73,
-   "reserveChangePct": -0.6677139893045385,
-   "volumeChangePct": -0.11016353642541046,
+   "curr": {
+    "dex": "pumpswap",
+    "pools": 170,
+    "reserveUsd": 15262716.43817378,
+    "volume24hUsd": 525751159.7907389,
+    "tx24h": 6219887,
+    "zombies": 0,
+    "dormant": 1,
+    "zombieShare": 0,
+    "dormantShare": 0.0058823529411764705
+   },
+   "matchedPools": 90,
+   "reserveChangePct": 0.45786222897468265,
+   "volumeChangePct": -0.11056697689769716,
    "decliners": [
-    {
-     "address": "A8VhhAW1csun1CSdoeRYH8giZu8ZU8h4Swdj9cbjVGuP",
-     "name": "UOF / SOL",
-     "prevReserveUsd": 4714290.4302,
-     "currReserveUsd": 1832.1331,
-     "reserveChangePct": -0.9996113660948287,
-     "reserveChangeUsd": -4712458.2971,
-     "prevVolume24hUsd": 3080251.96766173,
-     "currVolume24hUsd": 4408711.8125506
-    },
     {
      "address": "CFbnEbxiy5VB2d9cBz5dGKGAbuS9uP9NwoNvdrYHpYpz",
      "name": "UOF / SOL",
-     "prevReserveUsd": 3433907.4102,
-     "currReserveUsd": 996306.0334,
-     "reserveChangePct": -0.7098622896934857,
-     "reserveChangeUsd": -2437601.3767999997,
-     "prevVolume24hUsd": 798484.497779914,
-     "currVolume24hUsd": 2253210.41775241
+     "prevReserveUsd": 996306.0334,
+     "currReserveUsd": 1467.902,
+     "reserveChangePct": -0.9985266555146809,
+     "reserveChangeUsd": -994838.1314,
+     "prevVolume24hUsd": 2253210.41775241,
+     "currVolume24hUsd": 1989758.4476861
     },
     {
-     "address": "8LRRZjca6D91B2zovK24AHcSzoJSF6Ny5eReBeMeBZJF",
-     "name": "AU79 / SOL",
-     "prevReserveUsd": 1111294.087,
-     "currReserveUsd": 1418.0163,
-     "reserveChangePct": -0.9987239954602584,
-     "reserveChangeUsd": -1109876.0707,
-     "prevVolume24hUsd": 179949.19705804,
-     "currVolume24hUsd": 679861.062451314
+     "address": "BRYMedvYCpZtps3xdzrU3dWsi37eTZeqw6bZkAWvGNWU",
+     "name": "NBR / SOL",
+     "prevReserveUsd": 762164.2894,
+     "currReserveUsd": 1442.5119,
+     "reserveChangePct": -0.9981073478250527,
+     "reserveChangeUsd": -760721.7775,
+     "prevVolume24hUsd": 175073.995672879,
+     "currVolume24hUsd": 485463.732421722
     },
     {
-     "address": "DrrbeDfeLt9e1aFMXxZMQeHyMqPePNUzvNcXsngLX3TK",
-     "name": "UOF / SOL",
-     "prevReserveUsd": 1172110.411,
-     "currReserveUsd": 356642.0261,
-     "reserveChangePct": -0.6957265947363043,
-     "reserveChangeUsd": -815468.3849000001,
-     "prevVolume24hUsd": 761966.445407237,
-     "currVolume24hUsd": 878342.826856762
+     "address": "2FDTLpcBne9SdxFQJDJmaoYyiX5n9J5SpZP8dg9eBPH1",
+     "name": "UOX / SOL",
+     "prevReserveUsd": 558019.7074,
+     "currReserveUsd": 1162.3681,
+     "reserveChangePct": -0.9979169766146507,
+     "reserveChangeUsd": -556857.3393,
+     "prevVolume24hUsd": 522393.8681453,
+     "currVolume24hUsd": 275575.423712714
     },
     {
-     "address": "F11E44wCw9WxSieYu62NRkDVdPusgnDXSiLTgH464Fnf",
-     "name": "SirCat / SOL",
-     "prevReserveUsd": 187786.3405,
-     "currReserveUsd": 0.001740225429,
-     "reserveChangePct": -0.99999999073295,
-     "reserveChangeUsd": -187786.33875977458,
-     "prevVolume24hUsd": 8130830.16979108,
-     "currVolume24hUsd": 18635222.1403514
+     "address": "26WeTC3TRPT86PQVge6A1yTRQvmxDnhfQ7T2HV7Qf5HP",
+     "name": "briefed / SOL",
+     "prevReserveUsd": 187920.3808,
+     "currReserveUsd": 1807.4302,
+     "reserveChangePct": -0.9903819362630836,
+     "reserveChangeUsd": -186112.9506,
+     "prevVolume24hUsd": 2322090.93042943,
+     "currVolume24hUsd": 2322118.68276236
+    },
+    {
+     "address": "4VNtNxeWzJuQBdBaw1SmmfkEjBPtJyRagMA2abcMmAfW",
+     "name": "NBR / SOL",
+     "prevReserveUsd": 139867.7445,
+     "currReserveUsd": 0.002317477535,
+     "reserveChangePct": -0.9999999834309365,
+     "reserveChangeUsd": -139867.74218252246,
+     "prevVolume24hUsd": 9303474.55024016,
+     "currVolume24hUsd": 13824443.8097075
     }
    ],
    "lines": [
-    "Sampled reserve on pumpswap moved from $31,506,727 (153 pools, 2026-12-12T12:03:02.164Z) to $10,469,245 (158 pools, 2026-12-13T00:00:23.818Z), a change of -66.8%. Sampled 24h volume moved -11.0% over the same interval.",
+    "Sampled reserve on pumpswap moved from $10,469,245 (158 pools, 2026-12-13T00:00:23.818Z) to $15,262,716 (170 pools, 2026-12-13T10:53:06.285Z), a change of 45.8%. Sampled 24h volume moved -11.1% over the same interval.",
+    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
     "Data-quality flag: 1 of the largest decliners report near-zero reserve while still trading over $10k/day — consistent with a provider reserve-reporting change or pool migration as well as a genuine withdrawal. Verify onchain before treating those as liquidity exits.",
-    "The largest single sampled decline was UOF / SOL (-100.0% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "The largest single sampled decline was UOF / SOL (-99.9% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "raydium",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "raydium",
-    "pools": 40,
-    "reserveUsd": 44281577.28640001,
-    "volume24hUsd": 17559774.21426517,
-    "tx24h": 407197,
-    "zombies": 0,
-    "dormant": 0,
-    "zombieShare": 0,
-    "dormantShare": 0
-   },
-   "curr": {
     "dex": "raydium",
     "pools": 40,
     "reserveUsd": 48571364.08730002,
@@ -4056,84 +3940,84 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "matchedPools": 32,
-   "reserveChangePct": 0.09687520327369879,
-   "volumeChangePct": -0.20662463859104058,
-   "decliners": [
-    {
-     "address": "879F697iuDJGMevRkRcnW21fcXiAeLJK1ffsw2ATebce",
-     "name": "MEW / SOL",
-     "prevReserveUsd": 5230066.8539,
-     "currReserveUsd": 5142787.6414,
-     "reserveChangePct": -0.016687972627905754,
-     "reserveChangeUsd": -87279.21250000037,
-     "prevVolume24hUsd": 522562.492455613,
-     "currVolume24hUsd": 527211.362085761
-    },
-    {
-     "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 9406341.2113,
-     "currReserveUsd": 9324715.7498,
-     "reserveChangePct": -0.008677705780217938,
-     "reserveChangeUsd": -81625.46150000021,
-     "prevVolume24hUsd": 1923112.9981073,
-     "currVolume24hUsd": 1415622.12117603
-    },
-    {
-     "address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
-     "name": "RAY / USDC",
-     "prevReserveUsd": 5190309.2069,
-     "currReserveUsd": 5125913.2317,
-     "reserveChangePct": -0.012406963175602572,
-     "reserveChangeUsd": -64395.97519999929,
-     "prevVolume24hUsd": 312990.83258813,
-     "currVolume24hUsd": 196061.998163032
-    },
-    {
-     "address": "DSUvc5qf5LJHHV5e2tD184ixotSnCnwj7i4jJa4Xsrmt",
-     "name": "BOME / SOL",
-     "prevReserveUsd": 7997565.7911,
-     "currReserveUsd": 7952788.9671,
-     "reserveChangePct": -0.005598806583101749,
-     "reserveChangeUsd": -44776.82400000002,
-     "prevVolume24hUsd": 512473.049044246,
-     "currVolume24hUsd": 303878.507003818
-    },
-    {
-     "address": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
-     "name": "PONKE / SOL",
-     "prevReserveUsd": 863662.1549,
-     "currReserveUsd": 831942.0386,
-     "reserveChangePct": -0.03672745890280759,
-     "reserveChangeUsd": -31720.116299999994,
-     "prevVolume24hUsd": 1334235.49061753,
-     "currVolume24hUsd": 562262.582269666
-    }
-   ],
-   "lines": [
-    "Sampled reserve on raydium moved from $44,281,577 (40 pools, 2026-12-12T12:03:02.164Z) to $48,571,364 (40 pools, 2026-12-13T00:00:23.818Z), a change of 9.7%. Sampled 24h volume moved -20.7% over the same interval.",
-    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "The largest single sampled decline was MEW / SOL (-1.7% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
-   ]
-  },
-  {
-   "dex": "raydium-clmm",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
-   "prev": {
-    "dex": "raydium-clmm",
+   "curr": {
+    "dex": "raydium",
     "pools": 40,
-    "reserveUsd": 35850929.4671,
-    "volume24hUsd": 38793349.17727105,
-    "tx24h": 739926,
+    "reserveUsd": 42979125.26140001,
+    "volume24hUsd": 8600384.789009392,
+    "tx24h": 211750,
     "zombies": 0,
     "dormant": 0,
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "curr": {
+   "matchedPools": 31,
+   "reserveChangePct": -0.11513448162272669,
+   "volumeChangePct": -0.38266593002335186,
+   "decliners": [
+    {
+     "address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+     "name": "ACT / SOL",
+     "prevReserveUsd": 1233995.2997,
+     "currReserveUsd": 1046229.4598,
+     "reserveChangePct": -0.15216090364821358,
+     "reserveChangeUsd": -187765.83990000014,
+     "prevVolume24hUsd": 164100.839786367,
+     "currVolume24hUsd": 792000.009359546
+    },
+    {
+     "address": "AkwBEUv6J13ZL11W7ZQu3PhZT1yTz5z2BcVS2aJ8Z412",
+     "name": "METH / WETH",
+     "prevReserveUsd": 25853.6637,
+     "currReserveUsd": 17362.8232,
+     "reserveChangePct": -0.3284192367675921,
+     "reserveChangeUsd": -8490.840500000002,
+     "prevVolume24hUsd": 313233.724655509,
+     "currVolume24hUsd": 230764.993319351
+    },
+    {
+     "address": "5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC",
+     "name": "DOOD / USDC",
+     "prevReserveUsd": 444952.5395,
+     "currReserveUsd": 438704.733,
+     "reserveChangePct": -0.014041512173457336,
+     "reserveChangeUsd": -6247.806500000006,
+     "prevVolume24hUsd": 711220.096827911,
+     "currVolume24hUsd": 240178.3577435
+    },
+    {
+     "address": "4Lpmr8CkmHT8yXhWK4R1WeMZxAMxMQVgJXT6W9GWVPi5",
+     "name": "FRONTIER / TOKEN",
+     "prevReserveUsd": 6921.7688,
+     "currReserveUsd": 4263.1356,
+     "reserveChangePct": -0.38409737118061504,
+     "reserveChangeUsd": -2658.6332,
+     "prevVolume24hUsd": 132868.43584601,
+     "currVolume24hUsd": 141871.873929392
+    },
+    {
+     "address": "6UKnbDsSUSUVAHJ7JKVK1kUJW5TEQiu77HR6vrPb2NcX",
+     "name": "FRONTIER / ASI",
+     "prevReserveUsd": 10219.2658,
+     "currReserveUsd": 8035.5574,
+     "reserveChangePct": -0.2136854489096467,
+     "reserveChangeUsd": -2183.7083999999995,
+     "prevVolume24hUsd": 167651.09151338,
+     "currVolume24hUsd": 71965.1545272091
+    }
+   ],
+   "lines": [
+    "Sampled reserve on raydium moved from $48,571,364 (40 pools, 2026-12-13T00:00:23.818Z) to $42,979,125 (40 pools, 2026-12-13T10:53:06.285Z), a change of -11.5%. Sampled 24h volume moved -38.3% over the same interval.",
+    "Reserve and volume fell together — consistent with both liquidity and trading activity leaving the sampled pools on this venue.",
+    "The largest single sampled decline was ACT / SOL (-15.2% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
+   ]
+  },
+  {
+   "dex": "raydium-clmm",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
+   "prev": {
     "dex": "raydium-clmm",
     "pools": 40,
     "reserveUsd": 32694435.053899996,
@@ -4144,85 +4028,84 @@
     "zombieShare": 0.025,
     "dormantShare": 0
    },
-   "matchedPools": 33,
-   "reserveChangePct": -0.08804498126322459,
-   "volumeChangePct": -0.39500179766401644,
+   "curr": {
+    "dex": "raydium-clmm",
+    "pools": 40,
+    "reserveUsd": 33636846.6131,
+    "volume24hUsd": 21873692.23932637,
+    "tx24h": 557052,
+    "zombies": 1,
+    "dormant": 0,
+    "zombieShare": 0.025,
+    "dormantShare": 0
+   },
+   "matchedPools": 36,
+   "reserveChangePct": 0.02882483082048506,
+   "volumeChangePct": -0.06801110496564468,
    "decliners": [
     {
-     "address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
-     "name": "SPCX / USDC",
-     "prevReserveUsd": 2752518.8591,
-     "currReserveUsd": 2542853.8667,
-     "reserveChangePct": -0.07617204572707441,
-     "reserveChangeUsd": -209664.99239999987,
-     "prevVolume24hUsd": 3190994.58450334,
-     "currVolume24hUsd": 953170.189259344
+     "address": "4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1",
+     "name": "ANT / USDC",
+     "prevReserveUsd": 3352690.7376,
+     "currReserveUsd": 3240965.6904,
+     "reserveChangePct": -0.033323994350870995,
+     "reserveChangeUsd": -111725.04719999991,
+     "prevVolume24hUsd": 2780343.09914162,
+     "currVolume24hUsd": 2612155.47570357
     },
     {
-     "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 4638900.1754,
-     "currReserveUsd": 4587351.6274,
-     "reserveChangePct": -0.011112234808017943,
-     "reserveChangeUsd": -51548.54800000042,
-     "prevVolume24hUsd": 9729953.10637392,
-     "currVolume24hUsd": 6971215.2428432
+     "address": "89VSR1sWUCiGAQNZzwgCGME2fSSbe2pMTHgyS4NhkvLv",
+     "name": "MANIFEST / SOL",
+     "prevReserveUsd": 53265.27,
+     "currReserveUsd": 32020.6136,
+     "reserveChangePct": -0.398846310175467,
+     "reserveChangeUsd": -21244.656399999996,
+     "prevVolume24hUsd": 292263.011997339,
+     "currVolume24hUsd": 336446.287393918
     },
     {
-     "address": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
-     "name": "RAY / SOL 0.05%",
-     "prevReserveUsd": 1121074.3497,
-     "currReserveUsd": 1100525.0784,
-     "reserveChangePct": -0.01832998079520676,
-     "reserveChangeUsd": -20549.271299999906,
-     "prevVolume24hUsd": 1106479.15930709,
-     "currVolume24hUsd": 854764.058320346
+     "address": "6ftTTFWgokWdfDLoBR6Ntp6ZtJKM7K3tLc9cGgXmd1a3",
+     "name": "CBUCKS / SOL",
+     "prevReserveUsd": 51461.7821,
+     "currReserveUsd": 33905.7751,
+     "reserveChangePct": -0.341146502969628,
+     "reserveChangeUsd": -17556.006999999998,
+     "prevVolume24hUsd": 278716.271523148,
+     "currVolume24hUsd": 305666.133921272
     },
     {
-     "address": "3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF",
-     "name": "SOL / USDT 0.01%",
-     "prevReserveUsd": 468759.7917,
-     "currReserveUsd": 458977.0769,
-     "reserveChangePct": -0.0208693556341983,
-     "reserveChangeUsd": -9782.714800000016,
-     "prevVolume24hUsd": 525480.12043615,
-     "currVolume24hUsd": 382876.775090284
+     "address": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
+     "name": "USD1 / USDC",
+     "prevReserveUsd": 9926825.0751,
+     "currReserveUsd": 9912508.6146,
+     "reserveChangePct": -0.001442199332786567,
+     "reserveChangeUsd": -14316.460499998182,
+     "prevVolume24hUsd": 239484.003875508,
+     "currVolume24hUsd": 655838.251778328
     },
     {
-     "address": "2QdhepnKRTLjjSqPL1PtKNwqrUkoLee5Gqs8bvZhRdMv",
-     "name": "SOL / USDC 0.05%",
-     "prevReserveUsd": 319966.2305,
-     "currReserveUsd": 311646.519,
-     "reserveChangePct": -0.026001842403803405,
-     "reserveChangeUsd": -8319.711500000034,
-     "prevVolume24hUsd": 64742.1490626451,
-     "currVolume24hUsd": 39311.7431557169
+     "address": "2QTD9gkLVGyPZKZkLR859ucEHHpwi4xzrKNBWZmeFuZR",
+     "name": "BITPE / SOL",
+     "prevReserveUsd": 55585.1316,
+     "currReserveUsd": 45764.4438,
+     "reserveChangePct": -0.17667832237353198,
+     "reserveChangeUsd": -9820.6878,
+     "prevVolume24hUsd": 332439.800435799,
+     "currVolume24hUsd": 341913.781732654
     }
    ],
    "lines": [
-    "Sampled reserve on raydium-clmm moved from $35,850,929 (40 pools, 2026-12-12T12:03:02.164Z) to $32,694,435 (40 pools, 2026-12-13T00:00:23.818Z), a change of -8.8%. Sampled 24h volume moved -39.5% over the same interval.",
+    "Sampled reserve on raydium-clmm moved from $32,694,435 (40 pools, 2026-12-13T00:00:23.818Z) to $33,636,847 (40 pools, 2026-12-13T10:53:06.285Z), a change of 2.9%. Sampled 24h volume moved -6.8% over the same interval.",
     "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "Zombie share on raydium-clmm rose from 0.0% to 2.5% of sampled pools — consistent with the tail of this venue going quiet, not only its large pools shrinking.",
-    "The largest single sampled decline was SPCX / USDC (-7.6% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "The largest single sampled decline was ANT / USDC (-3.3% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "raydium-launchlab",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "raydium-launchlab",
-    "pools": 20,
-    "reserveUsd": 41574.9705,
-    "volume24hUsd": 656088.9868672558,
-    "tx24h": 23907,
-    "zombies": 0,
-    "dormant": 0,
-    "zombieShare": 0,
-    "dormantShare": 0
-   },
-   "curr": {
     "dex": "raydium-launchlab",
     "pools": 20,
     "reserveUsd": 57535.3895,
@@ -4233,84 +4116,54 @@
     "zombieShare": 0,
     "dormantShare": 0
    },
-   "matchedPools": 9,
-   "reserveChangePct": 0.3838948965700407,
-   "volumeChangePct": -0.10601586331477497,
+   "curr": {
+    "dex": "raydium-launchlab",
+    "pools": 21,
+    "reserveUsd": 44504.37430901708,
+    "volume24hUsd": 575878.9416837054,
+    "tx24h": 19652,
+    "zombies": 0,
+    "dormant": 1,
+    "zombieShare": 0,
+    "dormantShare": 0.047619047619047616
+   },
+   "matchedPools": 12,
+   "reserveChangePct": -0.226486955319611,
+   "volumeChangePct": -0.01816471054166116,
    "decliners": [
     {
-     "address": "4SYEnDAW6zvNz8GoLECPhshRKUqFndBU5v6XvuPXdkb4",
-     "name": "HASHCASH / SOL",
-     "prevReserveUsd": 3569.8601,
-     "currReserveUsd": 2031.8782,
-     "reserveChangePct": -0.430824137898289,
-     "reserveChangeUsd": -1537.9818999999998,
-     "prevVolume24hUsd": 32652.9329412656,
-     "currVolume24hUsd": 43335.0533181622
+     "address": "4a1ZXqwYobmzNJx5GWaSKtgsrtn3Vemc5hDUGu7p6UQC",
+     "name": "Afloat / SOL",
+     "prevReserveUsd": 15131.4662,
+     "currReserveUsd": 12297.4772,
+     "reserveChangePct": -0.18729110335652743,
+     "reserveChangeUsd": -2833.9890000000014,
+     "prevVolume24hUsd": 77110.3851407282,
+     "currVolume24hUsd": 83112.3104068795
     },
     {
-     "address": "Bddwbb8NG2kQVvQchbVXQ2tjfAbXp37AkNwrh5FuaVdx",
-     "name": "UPBEAT / SOL",
-     "prevReserveUsd": 3624.2097,
-     "currReserveUsd": 3143.4434,
-     "reserveChangePct": -0.13265410663185406,
-     "reserveChangeUsd": -480.7662999999998,
-     "prevVolume24hUsd": 4050.7016602266,
-     "currVolume24hUsd": 5339.0596424997
-    },
-    {
-     "address": "FXkPeTPipmw75nc6cdqKvam4KL36RZZQtLrEZ2NxUw2f",
-     "name": "MCAT / WETH",
-     "prevReserveUsd": 3265.0022,
-     "currReserveUsd": 3110.4719,
-     "reserveChangePct": -0.04732930960965352,
-     "reserveChangeUsd": -154.5302999999999,
-     "prevVolume24hUsd": 33473.9836396395,
-     "currVolume24hUsd": 16280.7544584681
-    },
-    {
-     "address": "muQ3a2tkdUSfL6TuBEJaNQZB2TKHutbDmFWV5MndWfE",
-     "name": "Bitpool / SOL",
-     "prevReserveUsd": 9512.532,
-     "currReserveUsd": 9361.4867,
-     "reserveChangePct": -0.015878558936779374,
-     "reserveChangeUsd": -151.04529999999977,
-     "prevVolume24hUsd": 36091.7581378895,
-     "currVolume24hUsd": 36091.7581378895
-    },
-    {
-     "address": "3JU2EtSR1aJrB8k6R1PgrsGbV7ZN8a2skxnpCRLYVisW",
-     "name": "CI / FRONTIER",
-     "prevReserveUsd": 1742.8679,
-     "currReserveUsd": 1716.2259,
-     "reserveChangePct": -0.015286299093580214,
-     "reserveChangeUsd": -26.642000000000053,
-     "prevVolume24hUsd": 65194.5758891771,
-     "currVolume24hUsd": 50375.3812107036
+     "address": "DipfK4XDo6B522QGo1ptggmgxircQiDEBLMuME78Ajzu",
+     "name": "Foids / FRONTIER",
+     "prevReserveUsd": 1654.7919,
+     "currReserveUsd": 1645.5571,
+     "reserveChangePct": -0.00558064128788638,
+     "reserveChangeUsd": -9.23479999999995,
+     "prevVolume24hUsd": 32800.8614424164,
+     "currVolume24hUsd": 32803.1819973347
     }
    ],
    "lines": [
-    "Sampled reserve on raydium-launchlab moved from $41,575 (20 pools, 2026-12-12T12:03:02.164Z) to $57,535 (20 pools, 2026-12-13T00:00:23.818Z), a change of 38.4%. Sampled 24h volume moved -10.6% over the same interval.",
-    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "The largest single sampled decline was HASHCASH / SOL (-43.1% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "Sampled reserve on raydium-launchlab moved from $57,535 (20 pools, 2026-12-13T00:00:23.818Z) to $44,504 (21 pools, 2026-12-13T10:53:06.285Z), a change of -22.6%. Sampled 24h volume moved -1.8% over the same interval.",
+    "Reserve fell while trading held up — consistent with liquidity being withdrawn or migrating while activity stayed, rather than traders leaving first.",
+    "The largest single sampled decline was Afloat / SOL (-18.7% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   },
   {
    "dex": "saros-amm",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
+   "prevAt": "2026-12-13T00:00:23.818Z",
+   "currAt": "2026-12-13T10:53:06.285Z",
    "prev": {
-    "dex": "saros-amm",
-    "pools": 20,
-    "reserveUsd": 20449.837800000005,
-    "volume24hUsd": 3701.2111674333,
-    "tx24h": 8766,
-    "zombies": 14,
-    "dormant": 0,
-    "zombieShare": 0.7,
-    "dormantShare": 0
-   },
-   "curr": {
     "dex": "saros-amm",
     "pools": 20,
     "reserveUsd": 19787.377899999996,
@@ -4321,115 +4174,77 @@
     "zombieShare": 0.8,
     "dormantShare": 0
    },
-   "matchedPools": 19,
-   "reserveChangePct": -0.0323943840767289,
-   "volumeChangePct": -0.6485204458005261,
+   "curr": {
+    "dex": "saros-amm",
+    "pools": 20,
+    "reserveUsd": 20567.6354,
+    "volume24hUsd": 1474.22818306406,
+    "tx24h": 6943,
+    "zombies": 15,
+    "dormant": 0,
+    "zombieShare": 0.75,
+    "dormantShare": 0
+   },
+   "matchedPools": 18,
+   "reserveChangePct": 0.039432081599856825,
+   "volumeChangePct": 0.13323708595925984,
    "decliners": [
     {
      "address": "7EFmig3Jb9j1kJ7ppaUs5iY8P5pBnRdQXUR4q9vSCY37",
      "name": "SAROS / USDC",
-     "prevReserveUsd": 9448.9095,
-     "currReserveUsd": 9269.9904,
-     "reserveChangePct": -0.018935423182960865,
-     "reserveChangeUsd": -178.91909999999916,
-     "prevVolume24hUsd": 2092.4093128863,
-     "currVolume24hUsd": 519.1728062841
+     "prevReserveUsd": 9269.9904,
+     "currReserveUsd": 8911.9966,
+     "reserveChangePct": -0.03861857289517799,
+     "reserveChangeUsd": -357.9938000000002,
+     "prevVolume24hUsd": 519.1728062841,
+     "currVolume24hUsd": 717.4107713422
     },
     {
-     "address": "Djxfn7zWFxFqYgwesXfq8BeAirfXwfhQmNcCousXh7G7",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 3574.8145,
-     "currReserveUsd": 3546.7032,
-     "reserveChangePct": -0.007863708732299265,
-     "reserveChangeUsd": -28.11130000000003,
-     "prevVolume24hUsd": 838.1345201905,
-     "currVolume24hUsd": 494.9751537505
+     "address": "HTz4K5w3iv6w4qUrz1j9F55xNH9mD5ijdVXQHEeJgEZG",
+     "name": "BABY / USDC",
+     "prevReserveUsd": 2580.2847,
+     "currReserveUsd": 2575.4497,
+     "reserveChangePct": -0.0018738242334266587,
+     "reserveChangeUsd": -4.835000000000036,
+     "prevVolume24hUsd": 5.3978047136,
+     "currVolume24hUsd": 7.2024052602
     },
     {
-     "address": "GyY2UoJTXtgyZTbedvw67exaLPzaYh9f26prRrtpw5wd",
-     "name": "DOBBY / SAROS",
-     "prevReserveUsd": 894.9597,
-     "currReserveUsd": 890.0509,
-     "reserveChangePct": -0.005484939712927903,
-     "reserveChangeUsd": -4.908800000000042,
-     "prevVolume24hUsd": 280.4156919974,
-     "currVolume24hUsd": 21.9842154955
+     "address": "2wUvdZA8ZsY714Y5wUL9fkFmupJGGwzui2N74zqJWgty",
+     "name": "C98 / USDC",
+     "prevReserveUsd": 603.0522,
+     "currReserveUsd": 601.8126,
+     "reserveChangePct": -0.002055543450467465,
+     "reserveChangeUsd": -1.2395999999999958,
+     "prevVolume24hUsd": 15.8111203935,
+     "currVolume24hUsd": 16.5945923504
     },
     {
-     "address": "Eutxo1jPVMh2MMxe5cMejHmM8tnf2t2psBphXT4mALPi",
-     "name": "DOBBY / C98",
-     "prevReserveUsd": 476.7001,
-     "currReserveUsd": 473.2549,
-     "reserveChangePct": -0.007227185393919573,
-     "reserveChangeUsd": -3.4452,
-     "prevVolume24hUsd": 6.4866721209,
-     "currVolume24hUsd": 3.2174735274
+     "address": "FgYcPxmhvVBeEXWJ7QskXMoWANpCNqL9gJisgfRpx1Ns",
+     "name": "SAROS / SOL",
+     "prevReserveUsd": 26.8468,
+     "currReserveUsd": 26.0335,
+     "reserveChangePct": -0.03029411326489569,
+     "reserveChangeUsd": -0.8133000000000017,
+     "prevVolume24hUsd": 4.9584636981,
+     "currVolume24hUsd": 5.2823075246
     },
     {
-     "address": "2hgQahX8WRn4QYNrp1xsyAvdhgYKk1yRF4b8gXwaVaZK",
-     "name": "C98 / SOL",
-     "prevReserveUsd": 319.1974,
-     "currReserveUsd": 315.7607,
-     "reserveChangePct": -0.010766691708641831,
-     "reserveChangeUsd": -3.4367000000000303,
-     "prevVolume24hUsd": 20.1549191919,
-     "currVolume24hUsd": 11.6291037125
+     "address": "APLx2v5Kg19U48ofcoNBDhyFxc9dGicVko2BLktuquxs",
+     "name": "SAROS / JUP",
+     "prevReserveUsd": 30.1734,
+     "currReserveUsd": 29.5971,
+     "reserveChangePct": -0.01909960428721986,
+     "reserveChangeUsd": -0.5762999999999998,
+     "prevVolume24hUsd": 2.9254622159,
+     "currVolume24hUsd": 4.4018239034
     }
    ],
    "lines": [
-    "Sampled reserve on saros-amm moved from $20,450 (20 pools, 2026-12-12T12:03:02.164Z) to $19,787 (20 pools, 2026-12-13T00:00:23.818Z), a change of -3.2%. Sampled 24h volume moved -64.9% over the same interval.",
+    "Sampled reserve on saros-amm moved from $19,787 (20 pools, 2026-12-13T00:00:23.818Z) to $20,568 (20 pools, 2026-12-13T10:53:06.285Z), a change of 3.9%. Sampled 24h volume moved 13.3% over the same interval.",
     "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "Zombie share on saros-amm rose from 70.0% to 80.0% of sampled pools — consistent with the tail of this venue going quiet, not only its large pools shrinking.",
-    "The largest single sampled decline was SAROS / USDC (-1.9% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
-   ]
-  },
-  {
-   "dex": "zerofi",
-   "prevAt": "2026-12-12T12:03:02.164Z",
-   "currAt": "2026-12-13T00:00:23.818Z",
-   "prev": {
-    "dex": "zerofi",
-    "pools": 1,
-    "reserveUsd": 422317.008,
-    "volume24hUsd": 4213445.8829758,
-    "tx24h": 25972,
-    "zombies": 0,
-    "dormant": 0,
-    "zombieShare": 0,
-    "dormantShare": 0
-   },
-   "curr": {
-    "dex": "zerofi",
-    "pools": 1,
-    "reserveUsd": 418317.0642,
-    "volume24hUsd": 2171659.471655,
-    "tx24h": 19138,
-    "zombies": 0,
-    "dormant": 0,
-    "zombieShare": 0,
-    "dormantShare": 0
-   },
-   "matchedPools": 1,
-   "reserveChangePct": -0.009471424840175867,
-   "volumeChangePct": -0.48458826054240484,
-   "decliners": [
-    {
-     "address": "BwNJma5cJzn9jobrsc4d7UuWHekjai1B7oUdRzRnVqAM",
-     "name": "SOL / USDC",
-     "prevReserveUsd": 422317.008,
-     "currReserveUsd": 418317.0642,
-     "reserveChangePct": -0.009471424840175867,
-     "reserveChangeUsd": -3999.94379999995,
-     "prevVolume24hUsd": 4213445.8829758,
-     "currVolume24hUsd": 2171659.471655
-    }
-   ],
-   "lines": [
-    "Sampled reserve on zerofi moved from $422,317 (1 pools, 2026-12-12T12:03:02.164Z) to $418,317 (1 pools, 2026-12-13T00:00:23.818Z), a change of -0.9%. Sampled 24h volume moved -48.5% over the same interval.",
-    "On this sample the venue's reserve did not fall materially between the two snapshots; a decline seen elsewhere may be pool-specific or outside the sampled strata.",
-    "The largest single sampled decline was SOL / USDC (-0.9% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
-    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Two snapshots show a change, not a trend, and this data cannot by itself establish why liquidity moved."
+    "The largest single sampled decline was SAROS / USDC (-3.9% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.",
+    "Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved."
    ]
   }
  ]
