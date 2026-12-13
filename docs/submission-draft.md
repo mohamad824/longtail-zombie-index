@@ -7,7 +7,7 @@ Long Tail Liquidity Census — Solana Zombie Index
 
 ## Pitch (one line)
 How much of Solana's long tail is actually alive? A stratified CoinGecko
-onchain snapshot of 652 pools measuring zombie share, liquidity
+onchain snapshot of 657 pools measuring zombie share, liquidity
 concentration, age cohorts, and real exit capacity.
 
 ## Live app
@@ -17,9 +17,10 @@ https://mohamad824.github.io/longtail-zombie-index/
 https://github.com/mohamad824/longtail-zombie-index
 
 ## Video
-Video 2:46 sudah dibuat memakai snapshot pertama (652 pool, Zombie 7,4%);
-Zul mengupload sendiri ke kanal Allie, link menyusul. Dashboard kini punya
-snapshot kedua (13 Des, 657 pool, Zombie 8,4%) — angka video tidak diubah.
+Video v2 2:46 sudah dibuat memakai snapshot kedua (13 Des, 657 pool,
+Zombie 8,4%) + heatmap, early warning, venue Q&A, zombie risk tier;
+Zul mengupload sendiri ke kanal Allie, link menyusul. File:
+demo/demo-v2.mp4, release GitHub demo-v2.
 
 ## Description (draft)
 Everyone quotes Solana's millions of tokens. Almost nobody measures how many
