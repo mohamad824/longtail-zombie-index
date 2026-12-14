@@ -196,7 +196,7 @@ export function venueReport(prevPools, currPools, dex, prevAt, currAt) {
       lines.push(`The largest single sampled decline was ${top.name || top.address} (${(top.reserveChangePct * 100).toFixed(1)}% reserve). Concentration of the drop in a few pools vs spread across many is visible in the table below.`);
     }
   }
-  lines.push("Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Three snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved.");
+  lines.push("Caveat: venue pool counts are sample attribution from stratified feeds, not venue totals; a pool can enter or leave the sample between snapshots. Four snapshots show changes, not a trend, and this data cannot by itself establish why liquidity moved.");
 
   return {
     dex, prevAt, currAt, prev, curr, matchedPools: matchedHere,

@@ -30,8 +30,20 @@ among 431 matched pools (29 volume-collapse, 16 reserve-collapse; a pool can
 carry both) and **0 venue warnings**, versus 32 pool + 7 venue warnings
 snapshot 1 → 2. Tier validation snapshot 2 → 3: high-tier precision 57.7%
 (41/71), recall 100% (41/41), with 0 newly zombie matched pools — again
-mostly persistence. The dashboard headline now shows snapshot 3. Three
+mostly persistence. The dashboard headline then showed snapshot 3. Three
 snapshots show changes, not a trend.
+
+A fourth snapshot with identical strata was recorded 14 Dec 2026, 23:02 UTC
+(649 pools, 36.2 hours after snapshot 3, 0 failed endpoints): Zombie Index
+**7.6%** (49/649), median reserve **$1,827**, exit capacity at $1,000
+**28.4%** ($100: 48.1%, $10,000: 12.6%), sampled reserve $152.20M, sampled
+24h volume $675.08M. Early warnings snapshot 3 → 4: **16 pool warnings**
+among 209 matched pools and **3 venue warnings**, versus 44 pool + 0 venue
+warnings snapshot 2 → 3. Tier validation snapshot 3 → 4: high-tier precision
+69.0% (40/58), recall 100% (40/40), with 1 newly zombie matched pool — again
+mostly persistence (39 of 40 were already zombies at snapshot 3). The
+dashboard headline now shows snapshot 4. Four snapshots show changes, not a
+trend.
 
 - **Zombie Index: 7.4%** — 48 of 652 sampled pools hold under $1,000 reserve
   *and* traded under $100 in 24h.

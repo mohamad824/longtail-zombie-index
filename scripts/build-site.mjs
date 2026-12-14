@@ -12,9 +12,9 @@ const snap = JSON.parse(readFileSync(join(ROOT, "data/latest.json"), "utf8"));
 const nowMs = Date.parse(snap.recordedAt);
 const s = summarize(snap.pools, nowMs);
 const sens = zombieSensitivity(snap.pools);
-// Previous snapshot (second census) for change / early-warning / tier validation.
+// Previous snapshot (third census) for change / early-warning / tier validation.
 let prevSnap = null;
-try { prevSnap = JSON.parse(readFileSync(join(ROOT, "data/snapshot-2026-12-13.json"), "utf8")); } catch {}
+try { prevSnap = JSON.parse(readFileSync(join(ROOT, "data/snapshot-2026-12-13-1053utc.json"), "utf8")); } catch {}
 const prevMs = prevSnap ? Date.parse(prevSnap.recordedAt) : null;
 const prevSummary = prevSnap ? summarize(prevSnap.pools, prevMs) : null;
 const hm = heatmap(snap.pools, nowMs);
@@ -84,7 +84,7 @@ function heatTable(size) {
 const featureSections = prevSnap ? `
 <h2>Snapshot change — early warning</h2>
 <div class="card">
-<p>Third snapshot recorded <strong>${dateLabel}</strong> (${s.pools} pools), ${gapHours} hours after the second (${new Date(prevSnap.recordedAt).toUTCString().replace("GMT", "UTC")}, ${prevSummary.pools} pools), same strata. Zombie Index ${pct(prevSummary.zombie.share)} → <strong>${pct(s.zombie.share)}</strong>; median reserve ${usd(prevSummary.medianReserveUsd)} → ${usd(s.medianReserveUsd)}; sampled reserve ${usd(prevSummary.totalReserveUsd)} → ${usd(s.totalReserveUsd)}. <strong>Three snapshots show changes, not a trend</strong>, and sample composition churns between feeds (${ew.matched} pools matched by address).</p>
+<p>Fourth snapshot recorded <strong>${dateLabel}</strong> (${s.pools} pools), ${gapHours} hours after the third (${new Date(prevSnap.recordedAt).toUTCString().replace("GMT", "UTC")}, ${prevSummary.pools} pools), same strata. Zombie Index ${pct(prevSummary.zombie.share)} → <strong>${pct(s.zombie.share)}</strong>; median reserve ${usd(prevSummary.medianReserveUsd)} → ${usd(s.medianReserveUsd)}; sampled reserve ${usd(prevSummary.totalReserveUsd)} → ${usd(s.totalReserveUsd)}. <strong>Four snapshots show changes, not a trend</strong>, and sample composition churns between feeds (${ew.matched} pools matched by address).</p>
 <p class="note">Early-warning thresholds, defined in advance: pool reserve fell ≥${EARLY_WARNING.reserveDropPct * 100}% from ≥$${EARLY_WARNING.reserveFloorUsd.toLocaleString("en-US")}, or 24h volume fell ≥${EARLY_WARNING.volumeDropPct * 100}% from ≥$${EARLY_WARNING.volumeFloorUsd.toLocaleString("en-US")}, or activity fell from ≥${EARLY_WARNING.dormantFromTxAtLeast} tx/24h to dormant (&lt;${EARLY_WARNING.dormantTxBelow}). Venue warnings: sampled reserve −${EARLY_WARNING.venueReserveDropPct * 100}%+ or volume −${EARLY_WARNING.venueVolumeDropPct * 100}%+.</p>
 <p><strong>${ew.warnings.length} pool warnings</strong> among ${ew.matched} matched pools; <strong>${ew.venueWarnings.length} venue warnings</strong>. Reserve collapses with volume intact can also be provider reserve-reporting changes or pool migrations — flagged in the venue answers below; verify onchain before treating them as exits.</p>
 <table><tr><th>Pool</th><th>Venue</th><th>Warning</th><th>Reserve</th><th>24h volume</th></tr>
